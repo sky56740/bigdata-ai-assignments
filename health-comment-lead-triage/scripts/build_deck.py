@@ -58,7 +58,7 @@ s01 = f"""<Slide style={{{{ width: 1280, height: 720, background: '#FFFFFF', pad
     <Text style={{{{ fontSize: 58, color: '#0E3F8C', fontWeight: 'bold', lineHeight: 1.22, marginTop: 24 }}}}>健康养生评论{'\n'}「线索价值」分诊分类器</Text>
     <Text style={{{{ fontSize: 23, color: '#334155', marginTop: 24, lineHeight: 1.5 }}}}>600 条公开评论 · 按视频/商户分组切分 · 三档阶梯对照{'\n'}分组误差审计 · 20 条匿名盲测</Text>
     <Box style={{{{ width: 110, height: 5, background: '#FFC107', marginTop: 26 }}}} />
-    <Text style={{{{ fontSize: 19, color: '#4A5568', marginTop: 22, lineHeight: 1.6 }}}}>对标岗位：医疗健康新媒体运营专员（评论线索分诊）{'\n'}GitHub：sky56740 ｜ 2026 年 12 月 31 日</Text>
+    <Text style={{{{ fontSize: 19, color: '#4A5568', marginTop: 22, lineHeight: 1.6 }}}}>对标岗位：医疗健康新媒体运营专员（评论线索分诊）{'\n'}GitHub：sky56740/bigdata-ai-assignments ｜ 2026 年 12 月 31 日</Text>
   </Box>
   <Box style={{{{ position: 'absolute', top: 116, left: 930, width: 320, alignItems: 'center' }}}}>
     <Text style={{{{ fontSize: 14, color: '#C9D8F2', letterSpacing: 1 }}}}>锁定测试集 Macro-F1</Text>
@@ -441,12 +441,12 @@ s12 = slide("10 / 复现与协作", "一键复算、单人组 PR 留痕与答辩
       <Text style={{{{ fontSize: 16, color: '#1A2230', lineHeight: 1.6 }}}}>Issue #1：防泄漏切分与数据卡（数据）</Text>
       <Text style={{{{ fontSize: 16, color: '#1A2230', lineHeight: 1.6 }}}}>Issue #2：三档阶梯与阈值审计（建模）</Text>
       <Text style={{{{ fontSize: 16, color: '#1A2230', lineHeight: 1.6 }}}}>Issue #3：盲测表单与错例归因（审计）</Text>
-      <Text style={{{{ fontSize: 16, color: '#1A2230', lineHeight: 1.6 }}}}>分支 <b>feat/group-split-v2</b> → PR #1 / #2 / #3</Text>
+      <Text style={{{{ fontSize: 16, color: '#1A2230', lineHeight: 1.6 }}}}>分支 <b>feat/group-split-v2</b> → PR #4 / #5 / #6（已合并）</Text>
       <Text style={{{{ fontSize: 16, color: '#1A2230', lineHeight: 1.6 }}}}>PR 下记录<b>自我复查与取舍理由</b>（例：为何放弃随机切分、为何阈值取 0.44 而非 0.5、为何点评单独审计）</Text>
       <Text style={{{{ fontSize: 16, color: '#1A2230', lineHeight: 1.6 }}}}>12 月 31 日答辩后修订 PR 于 2027-01-01 18:00 前合入 main</Text>
     </Box>
     <Box style={{{{ background: '#FFF8E1', borderLeft: '4px solid #FFC107', borderRadius: 8, padding: '10px 14px', marginTop: 10 }}}}>
-      <Text style={{{{ fontSize: 15.5, color: '#5B4A00', lineHeight: 1.45 }}}}><b>答辩前待办：</b>①组员本人用 blind_test_form.html 重做 20 条盲测并替换记录与报告中该节数字；②填写姓名/学号/组号；③推送 GitHub 并建 Issue/PR；④核对仓库无 API Key、Cookie、原始用户名与大文件。</Text>
+      <Text style={{{{ fontSize: 15.5, color: '#5B4A00', lineHeight: 1.45 }}}}><b>答辩前待办：</b>①组员本人用 blind_test_form.html 重做 20 条盲测；②填写姓名/学号/组号；③仓库无 API Key、Cookie、原始用户名与大文件（已核对）。</Text>
     </Box>
   </Box>
 """, 12)
@@ -459,7 +459,7 @@ s13 = f"""<Slide style={{{{ width: 1280, height: 720, background: '#0E3F8C', pad
     <Text style={{{{ fontSize: 56, color: '#FFFFFF', fontWeight: 'bold', marginTop: 14 }}}}>谢谢，欢迎提问</Text>
     <Box style={{{{ width: 110, height: 5, background: '#FFC107', marginTop: 24 }}}} />
     <Text style={{{{ fontSize: 22, color: '#D9E5FA', lineHeight: 1.65, marginTop: 24 }}}}>三句话复盘：分组切分防泄漏；文本特征有增益但有限；{'\n'}短评论与低体量视频的系统性漏报，必须用人工兜底与专项补样解决。</Text>
-    <Text style={{{{ fontSize: 18, color: '#9DBBF0', marginTop: 40 }}}}>GitHub：github.com/sky56740 ｜ 报告 PDF · DATA_CARD · MODEL_CARD 均在仓库</Text>
+    <Text style={{{{ fontSize: 18, color: '#9DBBF0', marginTop: 40 }}}}>GitHub：github.com/sky56740/bigdata-ai-assignments/tree/main/health-comment-lead-triage</Text>
   </Box>
 </Slide>
 """

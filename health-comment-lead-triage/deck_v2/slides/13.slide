@@ -6,6 +6,6 @@
     <Box style={{ width: 110, height: 5, background: '#FFC107', marginTop: 24 }} />
     <Text style={{ fontSize: 22, color: '#D9E5FA', lineHeight: 1.65, marginTop: 24 }}>三句话复盘：分组切分防泄漏；文本特征有增益但有限；
 短评论与低体量视频的系统性漏报，必须用人工兜底与专项补样解决。</Text>
-    <Text style={{ fontSize: 18, color: '#9DBBF0', marginTop: 40 }}>GitHub：github.com/sky56740 ｜ 报告 PDF · DATA_CARD · MODEL_CARD 均在仓库</Text>
+    <Text style={{ fontSize: 18, color: '#9DBBF0', marginTop: 40 }}>GitHub：github.com/sky56740/bigdata-ai-assignments/tree/main/health-comment-lead-triage</Text>
   </Box>
 </Slide>
