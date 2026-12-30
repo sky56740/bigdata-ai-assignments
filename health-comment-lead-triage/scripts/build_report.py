@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """Generate the self-contained HTML report and print it to PDF with Edge."""
-import base64, json, subprocess, sys
+import base64, json, os, subprocess, sys, time
 from pathlib import Path
 import pandas as pd
 
@@ -110,7 +110,7 @@ ul, ol {{ margin: 4px 0 8px 18px; padding:0; }} li {{ margin: 2px 0; }}
     <b>项目名称</b>：健康养生评论线索分诊分类器（单人组，组号待填）<br>
     <b>成员</b>：sky56740（学号待填）<br>
     <b>对标岗位</b>：医疗健康新媒体运营专员（BOSS 直聘招聘启事，检索 2026-12-30）<br>
-    <b>GitHub</b>：https://github.com/sky56740 （仓库名待建）｜<b>日期</b>：2026 年 12 月 30 日
+    <b>GitHub</b>：https://github.com/sky56740/bigdata-ai-assignments/tree/main/health-comment-lead-triage ｜<b>日期</b>：2026 年 12 月 30 日
   </div>
 </div>
 
@@ -196,7 +196,7 @@ ul, ol {{ margin: 4px 0 8px 18px; padding:0; }} li {{ margin: 2px 0; }}
 <p class="note">读法：若运营人力紧张、更怕打扰复核，可将阈值上调到 0.47–0.53（P≈0.70–0.73、R≈0.54–0.58）；若近期投诉高发、宁可多复核，可下调到 0.22–0.30（R≈0.70–0.81，但 P 降至 0.53 左右，约一半复核是误报）。阈值选择应与运营每天可承受的复核量一起定，而非追求单一 F1 最高。</p>
 
 <h2>6　分组算法审计（至少一个维度；本报告做三个）</h2>
-<img src="{img64(RES/'fig_group_audit.png')}" style="width:100%"><div class="cap">图 4　测试集各子群体的漏报率 FNR 与误报率 FPR（最终模型，阈值 0.44）</div>
+<img src="{img64(RES/'fig_group_audit.png')}" style="width:82%;display:block;margin:0 auto"><div class="cap">图 4　测试集各子群体的漏报率 FNR 与误报率 FPR（最终模型，阈值 0.44）</div>
 <table><thead><tr><th>维度</th><th>子群体</th><th>n</th><th>worthy / insuff</th><th>TP / FP / FN / TN</th><th>误报率 FPR</th><th>漏报率 FNR</th><th>Precision</th><th>Recall</th><th>Macro-F1</th></tr></thead><tbody>
 {''.join(f"<tr><td>{r.dimension}</td><td>{r.subgroup}</td><td>{r.n}</td><td>{r.n_worthy} / {r.n_insufficient}</td><td>{r.tp} / {r.fp} / {r.fn} / {r.tn}</td><td>{'—' if pd.isna(r.fpr) else f'{r.fpr:.3f}'}</td><td>{'—' if pd.isna(r.fnr) else f'{r.fnr:.3f}'}</td><td>{r.precision:.3f}</td><td>{r.recall:.3f}</td><td>{r.macro_f1:.3f}</td></tr>" for r in audit.itertuples())}
 </tbody></table>
@@ -205,7 +205,7 @@ ul, ol {{ margin: 4px 0 8px 18px; padding:0; }} li {{ margin: 2px 0; }}
 <li><b>短评论系统性漏报</b>：≤20 字的评论 FNR 57.9%（11/19），>20 字仅 27.5%（14/51）；短评论的 FPR 较低（7.9%），说明模型对短文本"宁可放过"。短问句（"贴多久比较好？""怎么调呀""生白术，还炒的？"）在测试中集中漏报。</li>
 <li><b>低播放视频漏报更多</b>：低体量视频（播放 &lt;18,622）FNR 60.0%（9/15），高体量 41.0%（16/39）。一种解释是低播放评论区里"短、口语、熟人式交流"更多，文本特征弱；另一种可能是这些视频本身主题更偏经验分享而非科普，worthy 定义与模型学到的主导模式不一致。样本量小（低播放仅 15 条 worthy），结论需扩样验证。</li>
 <li><b>平台外推风险</b>：点评 17 条（16 worthy、1 insuff）几乎全部被召回，唯一的负例被误报；不能据此认为模型在点评上更好——测试集里点评负例只有 1 条，FPR 1/1 无统计意义。真正要上线到美团/点评，必须在点评域内重新采样 ≥200 条评估。</li>
-<li><b>长评论误报更高</b>（FPR 20.6% vs 7.9%）：长评论里的知识搬运、课程推广、"亲测可行"模板话术容易被判 worthy，需要规则/人工抽检兜底。</li>
+<li><b>长评论误报更高</b>（FPR 20.6% vs 7.9%）：知识搬运、课程推广与"亲测可行"模板话术易被判 worthy，需规则或人工抽检兜底。</li>
 </ul>
 
 <h2 class="pagebreak">7　典型错例、归因与边界清单</h2>
@@ -261,7 +261,7 @@ ul, ol {{ margin: 4px 0 8px 18px; padding:0; }} li {{ margin: 2px 0; }}
 <tr><td><b>复现命令</b></td><td><code>pip install pandas numpy scikit-learn jieba matplotlib joblib openpyxl</code><br><code>python scripts/run_eval.py --with-diagnostic</code> → 复算 <code>results/metrics.json</code>、图、模型；<code>python scripts/spot_check.py</code>；<code>python blind_test/score_blind.py</code></td></tr>
 <tr><td><b>随机种子</b></td><td>切分/建模/阈值 42；盲测抽样 2026、顺序打乱 2027；抽检 42</td></tr>
 <tr><td><b>仓库结构</b></td><td>DATA_CARD.md、MODEL_CARD.md、REFORMS精简自查清单.md、README.md、评分报告 PDF、PPT、data/analysis_table_600.csv、blind_test/、scripts/、results/、models/、deck/</td></tr>
-<tr><td><b>GitHub / PR</b></td><td>账号 sky56740（3348047572@qq.com）；单人组，需创建 Issue + 分支 + PR，并在 PR 下记录自我复查与取舍理由；答辩后修订 PR 在 2027-01-01 18:00 前合入</td></tr>
+<tr><td><b>GitHub / PR</b></td><td>仓库 <code>sky56740/bigdata-ai-assignments</code>（本项目位于子目录 <code>health-comment-lead-triage/</code>）；账号 sky56740（3348047572@qq.com）；单人组：Issue #1–#3 → 分支 <code>feat/group-split-v2</code> / <code>feat/ladder-threshold-audit</code> / <code>feat/blind-audit-report</code> → PR #4 / #5 / #6 均已合并，PR 正文与评论记录自我复查与取舍理由；答辩后修订 PR 于 2027-01-01 18:00 前合入</td></tr>
 </tbody></table>
 
 <h2 class="pagebreak">附录 A　测试集 43 条误报/漏报逐条归因</h2>
@@ -281,8 +281,28 @@ print("wrote", OUT_HTML, len(html))
 
 if "--pdf" in sys.argv:
     edge = r"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe"
+    tmp_pdf = OUT_PDF.with_name(OUT_PDF.stem + ".building.pdf")
     cmd = [edge, "--headless=new", "--disable-gpu", "--no-pdf-header-footer",
-           f"--print-to-pdf={OUT_PDF}", OUT_HTML.as_uri()]
+           f"--print-to-pdf={tmp_pdf}", OUT_HTML.as_uri()]
     r = subprocess.run(cmd, capture_output=True, text=True, timeout=180)
     print("edge rc", r.returncode, r.stderr[-300:])
+    if tmp_pdf.exists() and tmp_pdf.stat().st_size > 100000:
+        # Windows: the old PDF may still be open in a viewer (locked). Retry, then keep a dated copy.
+        for i in range(3):
+            try:
+                os.replace(tmp_pdf, OUT_PDF)
+                print("pdf replaced", OUT_PDF, OUT_PDF.stat().st_size)
+                break
+            except PermissionError as e:
+                print("target locked, retry", i, e)
+                time.sleep(1)
+        else:
+            keep = OUT_PDF.with_name(OUT_PDF.stem + "_新.pdf")
+            try:
+                os.replace(tmp_pdf, keep)
+                print("target locked; new pdf kept at", keep, keep.stat().st_size)
+            except PermissionError as e:
+                print("could not keep new pdf", e)
+    else:
+        print("pdf build failed; tmp exists", tmp_pdf.exists())
     print("pdf exists", OUT_PDF.exists(), OUT_PDF.stat().st_size if OUT_PDF.exists() else 0)

@@ -9,7 +9,7 @@
 分组误差审计 · 20 条匿名盲测</Text>
     <Box style={{ width: 110, height: 5, background: '#FFC107', marginTop: 26 }} />
     <Text style={{ fontSize: 19, color: '#4A5568', marginTop: 22, lineHeight: 1.6 }}>对标岗位：医疗健康新媒体运营专员（评论线索分诊）
-GitHub：sky56740 ｜ 2026 年 12 月 31 日</Text>
+GitHub：sky56740/bigdata-ai-assignments ｜ 2026 年 12 月 31 日</Text>
   </Box>
   <Box style={{ position: 'absolute', top: 116, left: 930, width: 320, alignItems: 'center' }}>
     <Text style={{ fontSize: 14, color: '#C9D8F2', letterSpacing: 1 }}>锁定测试集 Macro-F1</Text>
