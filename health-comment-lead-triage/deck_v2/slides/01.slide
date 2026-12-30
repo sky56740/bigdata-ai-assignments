@@ -8,7 +8,8 @@
     <Text style={{ fontSize: 23, color: '#334155', marginTop: 24, lineHeight: 1.5 }}>600 条公开评论 · 按视频/商户分组切分 · 三档阶梯对照
 分组误差审计 · 20 条匿名盲测</Text>
     <Box style={{ width: 110, height: 5, background: '#FFC107', marginTop: 26 }} />
-    <Text style={{ fontSize: 19, color: '#4A5568', marginTop: 22, lineHeight: 1.6 }}>对标岗位：医疗健康新媒体运营专员（评论线索分诊）
+    <Text style={{ fontSize: 19, color: '#4A5568', marginTop: 22, lineHeight: 1.6 }}>第三组 · 张先杭（学号 P251012373）
+对标岗位：医疗健康新媒体运营专员（评论线索分诊）
 GitHub：sky56740/bigdata-ai-assignments ｜ 2026 年 12 月 31 日</Text>
   </Box>
   <Box style={{ position: 'absolute', top: 116, left: 930, width: 320, alignItems: 'center' }}>

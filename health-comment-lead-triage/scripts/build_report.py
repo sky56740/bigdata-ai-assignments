@@ -107,10 +107,10 @@ ul, ol {{ margin: 4px 0 8px 18px; padding:0; }} li {{ margin: 2px 0; }}
     <div class="chip"><b>0.555</b><span>线索标签复核一致 κ（预标 vs 终标）</span></div>
   </div>
   <div class="meta">
-    <b>项目名称</b>：健康养生评论线索分诊分类器（单人组，组号待填）<br>
-    <b>成员</b>：sky56740（学号待填）<br>
+    <b>项目名称</b>：健康养生评论线索分诊分类器（第三组，单人组）<br>
+    <b>成员</b>：张先杭（sky56740，学号 P251012373）<br>
     <b>对标岗位</b>：医疗健康新媒体运营专员（BOSS 直聘招聘启事，检索 2026-12-30）<br>
-    <b>GitHub</b>：https://github.com/sky56740/bigdata-ai-assignments/tree/main/health-comment-lead-triage ｜<b>日期</b>：2026 年 12 月 30 日
+    <b>GitHub</b>：https://github.com/sky56740/bigdata-ai-assignments/tree/main/health-comment-lead-triage ｜<b>日期</b>：2026 年 12 月 31 日
   </div>
 </div>
 
