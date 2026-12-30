@@ -1,0 +1,621 @@
+{
+  "meta": {
+    "created": "2026-12-30 23:32:54",
+    "seed": 42,
+    "n_train": 404,
+    "n_test": 196
+  },
+  "split": {
+    "strategy": "GroupShuffleSplit by group_id (Bilibili BV id / Dianping merchant)",
+    "seed": 42,
+    "test_size": 0.3,
+    "n_total": 600,
+    "n_train": 404,
+    "n_test": 196,
+    "n_groups_total": 147,
+    "n_groups_train": 102,
+    "n_groups_test": 45,
+    "group_overlap": 0,
+    "worthy_rate_train": 0.3589,
+    "worthy_rate_test": 0.3571,
+    "platform_train": {
+      "B站": 383,
+      "大众点评": 21
+    },
+    "platform_test": {
+      "B站": 179,
+      "大众点评": 17
+    },
+    "sentiment_test": {
+      "neutral": 119,
+      "positive": 52,
+      "negative": 25
+    },
+    "duplicate_text_across_split": 0
+  },
+  "dev": {
+    "context": {
+      "chosen_C": 1.0,
+      "class_weight": "None",
+      "cv": {
+        "cv_macro_f1": 0.6779,
+        "cv_macro_f1_std": 0.0553,
+        "cv_acc": 0.7305,
+        "cv_acc_std": 0.0394,
+        "fold_macro_f1": [
+          0.7266,
+          0.659,
+          0.7568,
+          0.6091,
+          0.6381
+        ]
+      },
+      "cost_optimal_threshold": 0.32
+    },
+    "joint": {
+      "chosen_C": 4.0,
+      "class_weight": "None",
+      "cv": {
+        "cv_macro_f1": 0.7214,
+        "cv_macro_f1_std": 0.0646,
+        "cv_acc": 0.7597,
+        "cv_acc_std": 0.0528,
+        "fold_macro_f1": [
+          0.7673,
+          0.6558,
+          0.8241,
+          0.696,
+          0.664
+        ]
+      },
+      "cost_optimal_threshold": 0.44
+    },
+    "cost_setting": {
+      "cost_fn": 2.0,
+      "cost_fp": 1.0
+    },
+    "threshold_sensitivity": [
+      {
+        "cost_ratio_fn_fp": "1:1",
+        "threshold": 0.53,
+        "precision": 0.729,
+        "recall": 0.5379,
+        "macro_f1": 0.7232,
+        "tp": 78,
+        "fp": 29,
+        "fn": 67
+      },
+      {
+        "cost_ratio_fn_fp": "1.5:1",
+        "threshold": 0.47,
+        "precision": 0.7059,
+        "recall": 0.5793,
+        "macro_f1": 0.7299,
+        "tp": 84,
+        "fp": 35,
+        "fn": 61
+      },
+      {
+        "cost_ratio_fn_fp": "2:1",
+        "threshold": 0.44,
+        "precision": 0.6742,
+        "recall": 0.6138,
+        "macro_f1": 0.7281,
+        "tp": 89,
+        "fp": 43,
+        "fn": 56
+      },
+      {
+        "cost_ratio_fn_fp": "3:1",
+        "threshold": 0.22,
+        "precision": 0.5339,
+        "recall": 0.8138,
+        "macro_f1": 0.6753,
+        "tp": 118,
+        "fp": 103,
+        "fn": 27
+      },
+      {
+        "cost_ratio_fn_fp": "5:1",
+        "threshold": 0.13,
+        "precision": 0.4743,
+        "recall": 0.8897,
+        "macro_f1": 0.606,
+        "tp": 129,
+        "fp": 143,
+        "fn": 16
+      }
+    ]
+  },
+  "ladder": [
+    {
+      "system": "最笨基线（多数类）",
+      "description": "全部预测为 insufficient",
+      "threshold": null,
+      "n": 196,
+      "confusion": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 70,
+        "tn": 126
+      },
+      "precision": 0.0,
+      "recall": 0.0,
+      "macro_f1": 0.3913,
+      "accuracy": 0.6429,
+      "worthy_f1": 0.0,
+      "insufficient_f1": 0.7826,
+      "counts": {
+        "worthy_total": 70,
+        "predicted_worthy": 0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 70,
+        "tn": 126,
+        "precision_num": 0,
+        "precision_den": 0,
+        "recall_num": 0,
+        "recall_den": 70
+      },
+      "per_class": {
+        "insufficient": {
+          "precision": 0.6429,
+          "recall": 1.0,
+          "f1": 0.7826,
+          "support": 126
+        },
+        "worthy": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 70
+        }
+      },
+      "macro_f1_ci95": [
+        0.3657,
+        0.4149
+      ]
+    },
+    {
+      "system": "关键词规则（补充）",
+      "description": "手写症状/咨询/投诉/广告线索正则",
+      "threshold": null,
+      "n": 196,
+      "confusion": {
+        "tp": 27,
+        "fp": 22,
+        "fn": 43,
+        "tn": 104
+      },
+      "precision": 0.551,
+      "recall": 0.3857,
+      "macro_f1": 0.6078,
+      "accuracy": 0.6684,
+      "worthy_f1": 0.4538,
+      "insufficient_f1": 0.7619,
+      "counts": {
+        "worthy_total": 70,
+        "predicted_worthy": 49,
+        "tp": 27,
+        "fp": 22,
+        "fn": 43,
+        "tn": 104,
+        "precision_num": 27,
+        "precision_den": 49,
+        "recall_num": 27,
+        "recall_den": 70
+      },
+      "per_class": {
+        "insufficient": {
+          "precision": 0.7075,
+          "recall": 0.8254,
+          "f1": 0.7619,
+          "support": 126
+        },
+        "worthy": {
+          "precision": 0.551,
+          "recall": 0.3857,
+          "f1": 0.4538,
+          "support": 70
+        }
+      },
+      "macro_f1_ci95": [
+        0.536,
+        0.677
+      ]
+    },
+    {
+      "system": "仅上下文基线",
+      "description": "LR(C=1.0, cw=None) 平台/话题/时段/长度/标点等非语义结构",
+      "threshold": 0.32,
+      "n": 196,
+      "confusion": {
+        "tp": 39,
+        "fp": 46,
+        "fn": 31,
+        "tn": 80
+      },
+      "precision": 0.4588,
+      "recall": 0.5571,
+      "macro_f1": 0.5892,
+      "accuracy": 0.6071,
+      "worthy_f1": 0.5032,
+      "insufficient_f1": 0.6751,
+      "counts": {
+        "worthy_total": 70,
+        "predicted_worthy": 85,
+        "tp": 39,
+        "fp": 46,
+        "fn": 31,
+        "tn": 80,
+        "precision_num": 39,
+        "precision_den": 85,
+        "recall_num": 39,
+        "recall_den": 70
+      },
+      "per_class": {
+        "insufficient": {
+          "precision": 0.7207,
+          "recall": 0.6349,
+          "f1": 0.6751,
+          "support": 126
+        },
+        "worthy": {
+          "precision": 0.4588,
+          "recall": 0.5571,
+          "f1": 0.5032,
+          "support": 70
+        }
+      },
+      "macro_f1_ci95": [
+        0.523,
+        0.6561
+      ],
+      "cv": {
+        "cv_macro_f1": 0.6779,
+        "cv_macro_f1_std": 0.0553,
+        "cv_acc": 0.7305,
+        "cv_acc_std": 0.0394,
+        "fold_macro_f1": [
+          0.7266,
+          0.659,
+          0.7568,
+          0.6091,
+          0.6381
+        ]
+      }
+    },
+    {
+      "system": "上下文+文本（最终）",
+      "description": "LR(C=4.0, cw=None) 上下文 + 字/词 TF-IDF",
+      "threshold": 0.44,
+      "n": 196,
+      "confusion": {
+        "tp": 45,
+        "fp": 18,
+        "fn": 25,
+        "tn": 108
+      },
+      "precision": 0.7143,
+      "recall": 0.6429,
+      "macro_f1": 0.7553,
+      "accuracy": 0.7806,
+      "worthy_f1": 0.6767,
+      "insufficient_f1": 0.834,
+      "counts": {
+        "worthy_total": 70,
+        "predicted_worthy": 63,
+        "tp": 45,
+        "fp": 18,
+        "fn": 25,
+        "tn": 108,
+        "precision_num": 45,
+        "precision_den": 63,
+        "recall_num": 45,
+        "recall_den": 70
+      },
+      "per_class": {
+        "insufficient": {
+          "precision": 0.812,
+          "recall": 0.8571,
+          "f1": 0.834,
+          "support": 126
+        },
+        "worthy": {
+          "precision": 0.7143,
+          "recall": 0.6429,
+          "f1": 0.6767,
+          "support": 70
+        }
+      },
+      "macro_f1_ci95": [
+        0.6869,
+        0.8164
+      ],
+      "cv": {
+        "cv_macro_f1": 0.7214,
+        "cv_macro_f1_std": 0.0646,
+        "cv_acc": 0.7597,
+        "cv_acc_std": 0.0528,
+        "fold_macro_f1": [
+          0.7673,
+          0.6558,
+          0.8241,
+          0.696,
+          0.664
+        ]
+      }
+    }
+  ],
+  "locked_test_fp": {
+    "predictions_are_from_single_fit_on_train": true,
+    "threshold_selected_on_dev_oof_only": true
+  },
+  "sentiment": {
+    "chosen_C": 0.5,
+    "class_weight": "balanced",
+    "cv": {
+      "cv_macro_f1": 0.5513,
+      "cv_macro_f1_std": 0.0565,
+      "cv_acc": 0.6782,
+      "cv_acc_std": 0.0439
+    },
+    "test": {
+      "n": 196,
+      "accuracy": 0.7449,
+      "macro_f1": 0.654,
+      "confusion": [
+        [
+          9,
+          13,
+          3
+        ],
+        [
+          4,
+          99,
+          16
+        ],
+        [
+          2,
+          12,
+          38
+        ]
+      ],
+      "confusion_labels": [
+        "negative",
+        "neutral",
+        "positive"
+      ],
+      "per_class": {
+        "negative": {
+          "precision": 0.6,
+          "recall": 0.36,
+          "f1": 0.45,
+          "support": 25
+        },
+        "neutral": {
+          "precision": 0.7984,
+          "recall": 0.8319,
+          "f1": 0.8148,
+          "support": 119
+        },
+        "positive": {
+          "precision": 0.6667,
+          "recall": 0.7308,
+          "f1": 0.6972,
+          "support": 52
+        }
+      }
+    }
+  },
+  "group_audit": {
+    "rows": [
+      {
+        "dimension": "平台",
+        "subgroup": "B站",
+        "n": 179,
+        "n_worthy": 54,
+        "n_insufficient": 125,
+        "tp": 29,
+        "fp": 17,
+        "fn": 25,
+        "tn": 108,
+        "fpr": 0.136,
+        "fnr": 0.463,
+        "precision": 0.6304,
+        "recall": 0.537,
+        "macro_f1": 0.7086,
+        "accuracy": 0.7654
+      },
+      {
+        "dimension": "平台",
+        "subgroup": "大众点评",
+        "n": 17,
+        "n_worthy": 16,
+        "n_insufficient": 1,
+        "tp": 16,
+        "fp": 1,
+        "fn": 0,
+        "tn": 0,
+        "fpr": 1.0,
+        "fnr": 0.0,
+        "precision": 0.9412,
+        "recall": 1.0,
+        "macro_f1": 0.4848,
+        "accuracy": 0.9412
+      },
+      {
+        "dimension": "评论长度",
+        "subgroup": "短（≤20 字）",
+        "n": 82,
+        "n_worthy": 19,
+        "n_insufficient": 63,
+        "tp": 8,
+        "fp": 5,
+        "fn": 11,
+        "tn": 58,
+        "fpr": 0.0794,
+        "fnr": 0.5789,
+        "precision": 0.6154,
+        "recall": 0.4211,
+        "macro_f1": 0.6894,
+        "accuracy": 0.8049
+      },
+      {
+        "dimension": "评论长度",
+        "subgroup": "长（>20 字）",
+        "n": 114,
+        "n_worthy": 51,
+        "n_insufficient": 63,
+        "tp": 37,
+        "fp": 13,
+        "fn": 14,
+        "tn": 50,
+        "fpr": 0.2063,
+        "fnr": 0.2745,
+        "precision": 0.74,
+        "recall": 0.7255,
+        "macro_f1": 0.76,
+        "accuracy": 0.7632
+      },
+      {
+        "dimension": "视频体量（B站）",
+        "subgroup": "低播放（<18,622）",
+        "n": 56,
+        "n_worthy": 15,
+        "n_insufficient": 41,
+        "tp": 6,
+        "fp": 6,
+        "fn": 9,
+        "tn": 35,
+        "fpr": 0.1463,
+        "fnr": 0.6,
+        "precision": 0.5,
+        "recall": 0.4,
+        "macro_f1": 0.634,
+        "accuracy": 0.7321
+      },
+      {
+        "dimension": "视频体量（B站）",
+        "subgroup": "高播放（≥18,622）",
+        "n": 123,
+        "n_worthy": 39,
+        "n_insufficient": 84,
+        "tp": 23,
+        "fp": 11,
+        "fn": 16,
+        "tn": 73,
+        "fpr": 0.131,
+        "fnr": 0.4103,
+        "precision": 0.6765,
+        "recall": 0.5897,
+        "macro_f1": 0.737,
+        "accuracy": 0.7805
+      }
+    ],
+    "play_median": 18622.0
+  },
+  "diagnostic_random_split": {
+    "note": "同一配置、同一阈值，在随机分层切分下重训并评估；仅用于展示按组切分带来的差距，不用于任何选型。",
+    "n_train": 420,
+    "n_test": 180,
+    "joint": {
+      "n": 180,
+      "confusion": {
+        "tp": 39,
+        "fp": 17,
+        "fn": 25,
+        "tn": 99
+      },
+      "precision": 0.6964,
+      "recall": 0.6094,
+      "macro_f1": 0.7375,
+      "accuracy": 0.7667,
+      "worthy_f1": 0.65,
+      "insufficient_f1": 0.825,
+      "counts": {
+        "worthy_total": 64,
+        "predicted_worthy": 56,
+        "tp": 39,
+        "fp": 17,
+        "fn": 25,
+        "tn": 99,
+        "precision_num": 39,
+        "precision_den": 56,
+        "recall_num": 39,
+        "recall_den": 64
+      },
+      "per_class": {
+        "insufficient": {
+          "precision": 0.7984,
+          "recall": 0.8534,
+          "f1": 0.825,
+          "support": 116
+        },
+        "worthy": {
+          "precision": 0.6964,
+          "recall": 0.6094,
+          "f1": 0.65,
+          "support": 64
+        }
+      }
+    },
+    "context": {
+      "n": 180,
+      "confusion": {
+        "tp": 44,
+        "fp": 49,
+        "fn": 20,
+        "tn": 67
+      },
+      "precision": 0.4731,
+      "recall": 0.6875,
+      "macro_f1": 0.6103,
+      "accuracy": 0.6167,
+      "worthy_f1": 0.5605,
+      "insufficient_f1": 0.6601,
+      "counts": {
+        "worthy_total": 64,
+        "predicted_worthy": 93,
+        "tp": 44,
+        "fp": 49,
+        "fn": 20,
+        "tn": 67,
+        "precision_num": 44,
+        "precision_den": 93,
+        "recall_num": 44,
+        "recall_den": 64
+      },
+      "per_class": {
+        "insufficient": {
+          "precision": 0.7701,
+          "recall": 0.5776,
+          "f1": 0.6601,
+          "support": 116
+        },
+        "worthy": {
+          "precision": 0.4731,
+          "recall": 0.6875,
+          "f1": 0.5605,
+          "support": 64
+        }
+      }
+    }
+  },
+  "leakage_check": {
+    "group_overlap": 0,
+    "duplicate_text_across_split": 0,
+    "features_used": "comment text (text branch); platform, topic, hour/weekday, length, punctuation/emoji counts (context branch)",
+    "post_outcome_features_excluded": [
+      "like_count",
+      "video_play",
+      "reply_count",
+      "favorite",
+      "share"
+    ],
+    "label_source": "manual rubric label on comment content (lead value / sentiment); NOT engagement",
+    "preprocessing_fit_only_on_train": true,
+    "threshold_tuned_on": "training-split OOF predictions only",
+    "test_used_for_tuning": false
+  }
+}

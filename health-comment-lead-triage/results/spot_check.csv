@@ -1,0 +1,31 @@
+﻿sample_id,platform,topic,text,created_date,created_hour,created_weekday,sentiment,lead,lead_type,group_id,bvid,video_play,is_bili
+S111,B站,失眠 中医,请问剂量知道吗，我也是失眠想试试这个方子,2023-11-25,8.0,5.0,neutral,worthy,咨询求助,bili:BV1dy4y1T7VY,BV1dy4y1T7VY,32450,True
+S420,B站,针灸 体验,每天晚上跑3公里然后起床来段八段锦能缓解好多,2026-12-08,9.0,1.0,positive,worthy,具体症状/效果反馈,bili:BV1pZCGzPE8q,BV1pZCGzPE8q,10108,True
+S566,B站,脾胃虚弱 调理,推荐一款药吧,2023-09-29,22.0,4.0,neutral,worthy,咨询求助,bili:BV1rh4y1d7z4,BV1rh4y1d7z4,24308,True
+S078,B站,艾灸 真实体验,这集是中医广告吗，这么神，都给我种草了,2026-12-03,14.0,3.0,neutral,insufficient,纯情绪表态,bili:BV1AEkkzJEmk,BV1AEkkzJEmk,211188,True
+S182,大众点评,大众点评公开索引,"特别棒的王大夫!什么毛病都能治,神医喜来乐!",,,,positive,insufficient,纯情绪表态,dp:王琪中医针灸推拿,,5111,False
+S285,B站,气血不足 调理,这评论区也太多广告了吧,2026-12-23,3.0,2.0,negative,insufficient,纯情绪表态,bili:BV1hKwGeLEP4,BV1hKwGeLEP4,362812,True
+S011,B站,中医调理,请问治好了没，求具体地址,2025-09-14,9.0,6.0,negative,worthy,咨询求助,bili:BV1WvB7Y4Exm,BV1WvB7Y4Exm,2702,True
+S470,B站,脾胃虚弱 调理,第一天打卡,2026-12-03,10.0,3.0,neutral,insufficient,无实质内容,bili:BV1tLEU6wE2U,BV1tLEU6wE2U,56174,True
+S079,B站,脾胃虚弱 调理,我舌质偏红，舌苔白色的。这是啥情况？,2026-11-18,11.0,2.0,neutral,worthy,咨询求助,bili:BV1ith1zSEu8,BV1ith1zSEu8,17191,True
+S350,B站,脾胃虚弱 调理,你好老师！血糖高是否适用,2025-03-23,4.0,6.0,neutral,worthy,咨询求助,bili:BV1aERnYXEyu,BV1aERnYXEyu,6840,True
+S056,B站,推拿 颈椎,是私信回复，不是在评论区哦，评论区限制太多,2025-11-21,1.0,4.0,neutral,insufficient,广告引流,bili:BV1Zd4y1W7EN,BV1Zd4y1W7EN,12944,True
+S119,B站,脾胃虚弱 调理,kdy： 肠胃健康 改善便秘 我的脾胃强劲有力 消化吸收非常好且顺畅 不当着别人的面放屁,2025-07-30,22.0,2.0,positive,worthy,具体症状/效果反馈,bili:BV1HH8rz5EZY,BV1HH8rz5EZY,2554,True
+S110,B站,中药 调理 真实经历,才十年就得喝中药了吗,2026-08-20,2.0,3.0,negative,insufficient,纯情绪表态,bili:BV1WZmCBJEdC,BV1WZmCBJEdC,6453,True
+S589,B站,脾胃虚弱 调理,好像土水 偏上了点,2026-11-11,0.0,2.0,neutral,insufficient,无实质内容,bili:BV1jZ89zMEpR,BV1jZ89zMEpR,3471,True
+S370,B站,肝郁 脾虚,肝郁听到是心情不好吃药忌口不管用又更不开心了一点,2026-12-06,19.0,6.0,negative,worthy,具体症状/效果反馈,bili:BV1Asjm6JExt,BV1Asjm6JExt,19068,True
+S235,B站,脾胃虚弱 调理,打卡第一天,2026-08-10,1.0,0.0,neutral,insufficient,无实质内容,bili:BV1tLEU6wE2U,BV1tLEU6wE2U,56174,True
+S031,大众点评,大众点评公开索引,"腰部正骨,我去的时候没有什么人了【颈、胸、腰椎】正骨-腰椎间盘突出、脊柱侧弯、驼背 苏医生很专业!也给了恢复的建议,很耐心,手法到位。地方不好找,在篮球场旁边,科兴科技园对面,瑞幸的对面。前台服务有点差,感觉普通话都说不好,还有点呆呆的。效果: 环境: 不错,干干净净的,还有一股药香味 服务: 医生服务很好,前台服务不好",,,,positive,worthy,具体表扬/推荐,dp:大通中医馆,,5111,False
+S213,B站,艾灸 真实体验,我平时都是睡前贴，第二天撕掉的，6-8小时左右就可以了,2024-07-02,6.0,1.0,neutral,insufficient,无实质内容,bili:BV1Hb421p7wz,BV1Hb421p7wz,528773,True
+S185,B站,中医养生,@豆包 总结这个视频的内容，整理成文档发给我。,2026-11-24,13.0,1.0,neutral,insufficient,跑题闲聊,bili:BV1PFPLzVEXM,BV1PFPLzVEXM,72362,True
+S087,B站,失眠 中医,以前失眠好几年，去年才治好 失眠真的很痛苦,2026-08-05,3.0,2.0,positive,worthy,具体症状/效果反馈,bili:BV1HWrKBxEGJ,BV1HWrKBxEGJ,64697,True
+S003,B站,艾灸 真实体验,这是个女的,2026-06-01,14.0,0.0,neutral,insufficient,纯情绪表态,bili:BV1ff5V6gEsg,BV1ff5V6gEsg,93518,True
+S588,B站,脾胃虚弱 调理,我是小白，听得挺好。容易懂。,2026-12-03,4.0,3.0,positive,insufficient,纯情绪表态,bili:BV1im4y1U7CG,BV1im4y1U7CG,166077,True
+S536,B站,肝郁 脾虚,走过弯路，现在终于好了 ，其实解决起来没那么复杂，只是没找对切入点。一定要对症才行，已亲测可行，,2026-12-12,3.0,5.0,neutral,insufficient,广告引流,bili:BV1Asjm6JExt,BV1Asjm6JExt,19068,True
+S597,B站,脾胃虚弱 调理,谁拖发 我发方法给他 不图什么 因为我也是过来人知道那种滋味不好受😭😭😭,2023-05-30,7.0,1.0,neutral,insufficient,广告引流,bili:BV1dV4y1B7AE,BV1dV4y1B7AE,13088,True
+S369,B站,失眠 中医,传送锚点: 运百会:03:36 推印堂:06:30 揉太阳:07:30 点风驰:08:20 头部放松:12:08 揉安眠:15:03 按压眼睛:16:40 点揉穴位:18:59 推拿心包经:22:07 叩击膀胱经:25:28 没看明白跟着锚点慢慢练吧，希望对你有帮助,2026-05-26,7.0,1.0,neutral,insufficient,无实质内容,bili:BV1x4411S7Fr,BV1x4411S7Fr,24846,True
+S540,B站,中药 调理 真实经历,还好，现在国家开始重视中医的复兴了，开始进入中小学教育了，中医的传承有希望了！希望这些造诣高的大师们活得更久一些啊！,2020-12-23,5.0,2.0,positive,insufficient,纯情绪表态,bili:BV1aE411T7nB,BV1aE411T7nB,125709,True
+S073,B站,脾胃虚弱 调理,大家的虚寒证，都是打疫苗的后遗症,2026-02-23,12.0,0.0,neutral,insufficient,无实质内容,bili:BV1ith1zSEu8,BV1ith1zSEu8,17191,True
+S136,B站,肝郁 脾虚,这个看是新冠后遗症 + 虚不受补 + 上热下寒的综合体，吃中药胃胀，机场这样可以说明脾胃极度虚弱，那些滋补的药根本吸收不了，全堵在胃里了； 半夜肝经（1-3点）和肺经（3-5点）醒，说明肝火和肺热在作祟；口干眼干喝水不解渴，这肯恶搞是是因为虚火把津液烤干了（阴虚化火），和中医医生看看他的情况应该怎么好，我这边调理乐的话，这种情况绝对不能一上来就补气阴的电子主要，必须先“通”后“补”来，先通中焦开路，再降虚火，最后才补气阴,2026-12-08,3.0,1.0,neutral,insufficient,无实质内容,bili:BV1WX8qzqEKp,BV1WX8qzqEKp,110552,True
+S557,B站,中药 调理 真实经历,我只是在说增大期间不要健身,2026-06-25,3.0,3.0,neutral,insufficient,跑题闲聊,bili:BV1LMdZBbEnX,BV1LMdZBbEnX,19784,True
+S438,B站,推拿 颈椎,按摩巾一般买多大尺寸呢？,2024-05-27,1.0,0.0,neutral,insufficient,无实质内容,bili:BV1yq4y1B7T1,BV1yq4y1B7T1,46341,True

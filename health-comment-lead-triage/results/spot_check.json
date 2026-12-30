@@ -1,0 +1,11 @@
+{
+  "n_rows": 600,
+  "n_sampled": 30,
+  "missing_cells": 153,
+  "dup_text": 0,
+  "invalid_label": 0,
+  "min_text_len": 4,
+  "pii_hits": 0,
+  "sampled_worthy": 10,
+  "sampled_insufficient": 20
+}

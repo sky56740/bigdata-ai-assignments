@@ -1,0 +1,197 @@
+﻿sample_id,platform,topic,group_id,text_len,created_date,text,sentiment,lead,lead_type,pred_lead,p_worthy,threshold,pred_sentiment,lead_correct,error_direction
+S004,大众点评,大众点评公开索引,dp:上康中医脊椎理疗馆,40.0,,"本来腰很酸,刚按好的时候下床还费劲。下了电梯腰就能直起来了走路了。也是很厉害了。",positive,worthy,具体症状/效果反馈,worthy,0.994,0.44,positive,True,
+S012,大众点评,大众点评公开索引,dp:德众堂中医门诊部,109.0,,"患颈椎病经主任治疗现在已经好了。在治疗过程中指导我平时应该注意事项,预防颈椎病复发,太实用了!有人说“学高为师,身正为范”,我现在真正体会,德众堂的医生给我留下非常好的印象,对病人很仔细,很上心。在此也衷心的感谢他们。",positive,worthy,具体症状/效果反馈,worthy,0.9776,0.44,positive,True,
+S013,B站,肝郁 脾虚,bili:BV1WX8qzqEKp,7.0,2026-12-04,为啥听着想哭啊,neutral,insufficient,纯情绪表态,insufficient,0.4191,0.44,neutral,True,
+S014,B站,腰疼 中医,bili:BV18z421i7Eu,19.0,2025-04-24,陈士铎的一两，一钱，一分，分别是多少克,neutral,worthy,咨询求助,worthy,0.4658,0.44,neutral,True,
+S016,B站,气血不足 调理,bili:BV1Hi1xB9Eey,31.0,2026-09-18,我朋友胃胀 找学倪海厦老师的经方中医看好的 有时候高手在民间…,positive,worthy,具体症状/效果反馈,worthy,0.7728,0.44,positive,True,
+S019,B站,湿气重 怎么调理,bili:BV1co4y1R72d,33.0,2021-02-26,回复 @izhanglei :你这句话，张仲景的棺材板都快压不住了,neutral,insufficient,跑题闲聊,insufficient,0.0315,0.44,neutral,True,
+S022,B站,推拿 颈椎,bili:BV1ygsTe2ENH,42.0,2026-03-22,这种明显压迫神经的，太考验手法了，不是大师有九成九的把握都不会弄的，风险收益不成正比,negative,insufficient,无实质内容,insufficient,0.0833,0.44,neutral,True,
+S023,B站,失眠 中医,bili:BV1yGSFYBEfo,25.0,2025-12-29,中医调理失眠就很好，我失眠好几年了，现在一觉到天亮,positive,worthy,具体症状/效果反馈,worthy,0.894,0.44,positive,True,
+S026,B站,推拿 颈椎,bili:BV1WJj4zGEQa,78.0,2025-11-02,肩颈按摩手法 正面： ①从下往上轻推，松颈阔肌 ②从下往上用指柔 ③拿捏胸锁乳突肌 ④拨 背面 ①拨，先拨中间后拨两边，哪硬多拨哪 ②向外面分推，双手...,neutral,insufficient,无实质内容,insufficient,0.1242,0.44,neutral,True,
+S030,B站,推拿 颈椎,bili:BV1ucrvYsEmN,7.0,2025-01-24,求背心坎肩链接,neutral,insufficient,无实质内容,insufficient,0.0263,0.44,neutral,True,
+S033,B站,腰疼 中医,bili:BV1pV411J7zC,23.0,2021-05-11,啊哈哈哈，身子虚被全班同学都知道了，当真社死了,negative,insufficient,无实质内容,insufficient,0.4103,0.44,negative,True,
+S034,B站,湿气重 怎么调理,bili:BV1co4y1R72d,53.0,2025-07-20,我舌头发麻发辣怎么回事……看中医说我崩漏脾胃气虚证……姨妈也调理了，之前喝药好了十几天现在又有了，烦死了都,negative,worthy,投诉风险,worthy,0.6529,0.44,negative,True,
+S036,B站,推拿 颈椎,bili:BV1ygsTe2ENH,12.0,2025-01-08,可以注意一下字幕的准确性,neutral,insufficient,无实质内容,insufficient,0.0459,0.44,neutral,True,
+S042,B站,针灸 体验,bili:BV1pZCGzPE8q,14.0,2026-12-06,还好转户外可以不用天天坐着了,positive,insufficient,纯情绪表态,insufficient,0.1663,0.44,neutral,True,
+S043,大众点评,大众点评公开索引,dp:至真堂中医(青羊馆),101.0,,"这家中医馆真心不错呢,位置很方便,下了地铁旁边就是,一共有三层,夏医生做针灸之前会先把脉,很细心也很认真,并且腰痛会先扎手,运动后再扎腰背部和脚,腿,非常的专业,我就扎了一次就感觉腰痛好多了!效果很好!",positive,worthy,具体症状/效果反馈,worthy,0.9881,0.44,positive,True,
+S050,B站,推拿 颈椎,bili:BV1M4411Q7zb,7.0,2021-11-26,这老师讲得挺好,positive,insufficient,纯情绪表态,insufficient,0.0116,0.44,positive,True,
+S059,B站,湿气重 怎么调理,bili:BV1LE411y7mR,22.0,2023-08-19,中药熬制半小时以上是腹部，半小时以内是肺部。,neutral,insufficient,无实质内容,insufficient,0.0309,0.44,neutral,True,
+S060,B站,推拿 颈椎,bili:BV1ygsTe2ENH,63.0,2024-09-24,我就是颈椎二三四节变直，五六轻微突出，医生说不怎么严重，但是枕下肌群那一块经常剧痛，引发头疼眼涨恶心，做了几次小针刀，都没啥用,negative,worthy,具体症状/效果反馈,worthy,0.4756,0.44,negative,True,
+S061,B站,针灸 体验,bili:BV1pZCGzPE8q,31.0,2026-12-07,前几天还好好的，出去跟金总吃顿饭回来腰就不对劲了，我恨有钱人😭,negative,worthy,具体症状/效果反馈,insufficient,0.2754,0.44,negative,False,FN
+S062,B站,中医养生,bili:BV1tAzhBFEbm,42.0,2026-01-27,我也是，之前听倪师另外一个视频说煮苹果水养脾胃，所以一直在喝苹果水 不知道哪个是对的,neutral,worthy,咨询求助,insufficient,0.0801,0.44,neutral,False,FN
+S067,B站,中药 调理 真实经历,bili:BV1aE411T7nB,53.0,2020-08-27,十年前我就感觉到一身正气的人眼神有神，一些另类人眼神不一样。那时就想这到底为什么呢？现在清楚了，气不一样。,neutral,insufficient,无实质内容,worthy,0.8052,0.44,neutral,False,FP
+S070,B站,中医养生,bili:BV1tAzhBFEbm,29.0,2026-03-11,我照做几天蒸苹果，把我困几十年的风寒感冒给治好了，谢谢分享,positive,worthy,具体症状/效果反馈,insufficient,0.3427,0.44,positive,False,FN
+S071,B站,湿气重 怎么调理,bili:BV1G4ksBcEmr,9.0,2026-06-21,民间中翳我是收益了,positive,insufficient,纯情绪表态,insufficient,0.1256,0.44,positive,True,
+S082,B站,失眠 中医,bili:BV1QeK3znELb,9.0,2026-07-23,黄芪豆浆一起打的吗,neutral,worthy,咨询求助,insufficient,0.1676,0.44,neutral,False,FN
+S095,B站,腰疼 中医,bili:BV18z421i7Eu,27.0,2026-10-06,陈士铎的白术、薏苡仁，还有芡实。。治湿气的。治腰突湿气,neutral,insufficient,无实质内容,insufficient,0.1581,0.44,neutral,True,
+S098,B站,失眠 中医,bili:BV1yGSFYBEfo,4.0,2026-02-24,致敬倪师,neutral,insufficient,纯情绪表态,insufficient,0.0727,0.44,neutral,True,
+S101,B站,腰疼 中医,bili:BV1pV411J7zC,28.0,2026-12-20,最后腰部斜板法，到阻力位的时候双手同时用力下压，还是单手,neutral,worthy,咨询求助,worthy,0.7086,0.44,positive,True,
+S105,B站,腰疼 中医,bili:BV1pV411J7zC,27.0,2022-06-27,回复 @论而不争可否 :我不一样，我就喜欢，毕竟不要钱,neutral,insufficient,跑题闲聊,insufficient,0.2702,0.44,neutral,True,
+S108,B站,湿气重 怎么调理,bili:BV1ARNBeEEFv,866.0,2025-02-15,--本内容由 @英庭神风 大佬下凡召唤，热心市民@AI视频小助理闪现赶来 一、如何通过观察舌苔和症状来判断患者是否患有湿症，并提供了相应的治疗方法。同时，还介绍了白术和茯苓的作用。 00:01 - 舌苔厚、肚子大、大便粘稠是湿气盛的表现 00:37 - 白术可祛湿，茯苓可利水，两者合用可消除湿气 02:47 - 若胃痛，需去掉桂枝，加茯苓和白术以祛湿 二、中医处方中药物的剂量和使用方法，以及一些常见病的治疗方法。同时，还提到了误用处方可能带来的危险。 03:16 - 胃不舒服、小便不顺畅，可能是湿气引起的，需要换方子。 04:13 - 病人有湿，需要换方子，注意白术和茯苓的用量。 06:13 - 甘草干姜汤是一种简单实用的处方，可用于治疗胸阳不足引起的喉咙干燥和烦躁。 三、中药干姜和炙甘草的功效，以及如何使用它们来加强心肺功能和治疗病症，包括误汗、脚挛急抽筋、水肿等。 06:34 - 干姜是温热的好温性的药，能强肺阳，炙甘草能强心阳 07:31 - 甘草干姜汤能救逆，适用于误汗后肺津液不够的病人 08:51 - 月杯汤是治疗全身水肿的，配麻黄石膏，不可发汗，需注意使用 四、麻黄的使用方法和注意事项，以及桂枝汤和麻黄的搭配效果和适用范围，同时提到了月背汤的治疗效果和配伍方法。 09:49 - 麻黄不一定是发汗，要看配药方式 10:32 - 桂枝汤加麻黄可加速全身肌肉水分循环和血液循环，导致流汗 13:01 - 后面还需学习更多内容才能完全理解 五、中医中肺的属性，以及石膏作为一种寒凉的药物，能够治疗肺热和烦躁等症状。同时，视频也介绍了石膏的使用方法和注意事项。 13:09 - 肺在中医的观念里面是白色的好，主皮毛好，石膏也是白色白的。 14:18 - 石膏表面上看起来他是寒凉的药，实际上它是主管阳的所在，所以看起来好像石膏我们在发汗，实际上为什么这个月贝汤好，能够把那个所以这种排掉。 15:17 - 石膏可以念阳好，把阳收敛起来好，尤其是指肺热好。 实名羡慕up这溢出屏幕的才华 ，YYDS！快来一键三连吧,neutral,insufficient,无实质内容,insufficient,0.0,0.44,neutral,True,
+S109,B站,失眠 中医,bili:BV1GNymBhEAe,35.0,2026-04-18,老师知无不言，言无不尽，穷尽一生所学教与学生，学生会更心神往之，敬之！,positive,insufficient,纯情绪表态,insufficient,0.3259,0.44,positive,True,
+S112,B站,脾胃虚弱 调理,bili:BV1Vb4y1t7hc,6.0,2026-09-30,不泡手可以吗,neutral,worthy,咨询求助,worthy,0.5564,0.44,neutral,True,
+S115,B站,湿气重 怎么调理,bili:BV1co4y1R72d,132.0,2021-02-25,建议找专业中医进行判断，湿热仅仅只是一个症状，不是病。建议up仔细阅读医学相关书籍好好学习后在给别人科普。 这种湿热症状外感同样也会出现。 有病看医生。 还有就是从你叙述情况，你还没有搞清楚内外虚实概念。先学习吃透了再科普。 医学是有风险的，药是有毒的。得谨言慎行,neutral,insufficient,无实质内容,insufficient,0.0287,0.44,negative,True,
+S124,B站,中医调理,bili:BV1YAmRz1Exj,18.0,2026-12-18,中医的好处，补气血调脾胃 碰到过一位,neutral,insufficient,无实质内容,insufficient,0.2723,0.44,positive,True,
+S129,B站,气血不足 调理,bili:BV1Hi1xB9Eey,20.0,2026-09-19,所以名气不大不代表什么，要看有没有真本事,neutral,insufficient,无实质内容,insufficient,0.3456,0.44,neutral,True,
+S130,B站,湿气重 怎么调理,bili:BV1EwhyzUEsJ,9.0,2026-09-14,二陈丸一吃舌头发白,negative,worthy,具体症状/效果反馈,insufficient,0.0718,0.44,neutral,False,FN
+S134,B站,湿气重 怎么调理,bili:BV18m1KzeEqu,4.0,2026-12-05,不需要的,neutral,insufficient,无实质内容,insufficient,0.0185,0.44,neutral,True,
+S136,B站,肝郁 脾虚,bili:BV1WX8qzqEKp,212.0,2026-12-08,这个看是新冠后遗症 + 虚不受补 + 上热下寒的综合体，吃中药胃胀，机场这样可以说明脾胃极度虚弱，那些滋补的药根本吸收不了，全堵在胃里了； 半夜肝经（1-3点）和肺经（3-5点）醒，说明肝火和肺热在作祟；口干眼干喝水不解渴，这肯恶搞是是因为虚火把津液烤干了（阴虚化火），和中医医生看看他的情况应该怎么好，我这边调理乐的话，这种情况绝对不能一上来就补气阴的电子主要，必须先“通”后“补”来，先通中焦开路，再降虚火，最后才补气阴,neutral,insufficient,无实质内容,insufficient,0.1383,0.44,neutral,True,
+S141,B站,湿气重 怎么调理,bili:BV1G4ksBcEmr,10.0,2026-01-19,孩子们不要怕，有我在,neutral,insufficient,无实质内容,insufficient,0.045,0.44,neutral,True,
+S143,B站,脾胃虚弱 调理,bili:BV1Vb4y1t7hc,9.0,2026-03-31,手根本没力气捏咋办,neutral,worthy,咨询求助,insufficient,0.2217,0.44,neutral,False,FN
+S145,B站,腰疼 中医,bili:BV18z421i7Eu,115.0,2025-07-31,陈士铎白术3两4量，换算应该是150克200克。60克是不是量太小了。 我湿气重，腰肌劳损多年，僵硬，严重时无法睡觉。现在停止运动，白术薏米赤小豆煮汤吃粥10天了，继续观察看，下一步薏米换成芡实试试。冰冻三尺非一日之寒，慢慢来吧。,neutral,worthy,具体症状/效果反馈,insufficient,0.1561,0.44,neutral,False,FN
+S153,B站,推拿 颈椎,bili:BV1yq4y1B7T1,15.0,2021-12-15,我也是劲椎病，现在已经调理好了,positive,worthy,具体症状/效果反馈,insufficient,0.4112,0.44,positive,False,FN
+S154,B站,腰疼 中医,bili:BV1Wc411y7Nv,19.0,2025-12-17,真是高手在民间啊！医院里哪有几个这样的,positive,insufficient,纯情绪表态,worthy,0.5949,0.44,positive,False,FP
+S155,B站,推拿 颈椎,bili:BV1yq4y1B7T1,9.0,2024-10-15,老师，就在我家旁边,neutral,insufficient,无实质内容,insufficient,0.0613,0.44,positive,True,
+S156,大众点评,大众点评公开索引,dp:至真堂中医(青羊馆),111.0,,"这是我人生中第一次体验针灸。【服务】这家店生意太好了,特别是周末,所以大家一定要提前预约,避免来了看不到。【环境】针灸在三楼上,一个房间里。很多床位但是都是有帘子的。【效果】痛倒是不痛,有一个医生,挺忙的,但是她非常专业。",positive,worthy,具体表扬/推荐,worthy,0.9737,0.44,positive,True,
+S158,B站,脾胃虚弱 调理,bili:BV1s6Anz4EuZ,7.0,2026-08-24,这个震真自然啊,neutral,insufficient,无实质内容,insufficient,0.2385,0.44,neutral,True,
+S159,B站,湿气重 怎么调理,bili:BV18m1KzeEqu,30.0,2026-12-05,把你的身高体重还有想要瘦多少给客服说一下，让她给你推荐一下！,neutral,insufficient,广告引流,insufficient,0.0809,0.44,neutral,True,
+S166,B站,肝郁 脾虚,bili:BV1WX8qzqEKp,56.0,2026-12-05,着撒该是有隐藏的情绪没被照顾到，顺时哭出来，以及尽量听完，把情绪疏通，气机顺一下 日常有情绪不憋着，即使疏泄下下,neutral,insufficient,无实质内容,worthy,0.6367,0.44,neutral,False,FP
+S168,B站,肝郁 脾虚,bili:BV1WX8qzqEKp,55.0,2026-11-13,听第一首歌隐约感觉肚子胀 看了会评论到第三首了 退出作者首页 歌又跳到第二首 我躺着也换了姿势 于是放了俩小屁,negative,insufficient,跑题闲聊,worthy,0.8195,0.44,positive,False,FP
+S170,B站,肝郁 脾虚,bili:BV1WX8qzqEKp,12.0,2025-07-30,健康小知识：肝郁脾虚湿阻,neutral,insufficient,无实质内容,insufficient,0.1023,0.44,neutral,True,
+S171,大众点评,大众点评公开索引,dp:上康中医脊椎理疗馆,140.0,,肩颈疼 搜大众点评搜到这家中医推拿 就打电话预约试试看。在富力盈盛A栋14楼 但楼层是13A的(开发商觉得4不吉利)所以见到电梯间13A不要以为自己走错了。就在过道尽头 不难找的。闻说共4位技师 均是扶元堂过档出来自己开馆的 手法不错 没有很硬销 充值会员价与点评上价格是一样的。,positive,worthy,具体表扬/推荐,worthy,0.8102,0.44,positive,True,
+S175,B站,中药 调理 真实经历,bili:BV1aE411T7nB,27.0,2026-07-17,手术后一般都有淤血，中医经方，大黄蛰虫丸是对症的好方子,neutral,insufficient,无实质内容,insufficient,0.0974,0.44,neutral,True,
+S176,B站,推拿 颈椎,bili:BV1M4411Q7zb,41.0,2023-06-09,视频讲得很详细，也好学，感谢up主，请问这个完整的视频可以在哪看，想跟着学个系统的,positive,worthy,咨询求助,insufficient,0.1889,0.44,positive,False,FN
+S187,大众点评,大众点评公开索引,dp:德众堂中医门诊部,182.0,,"德众堂中医推拿医生太神了,手到病除!致敬! 我早起后背疼得不敢翻身,十多天,当然我本身也有颈椎胸椎腰椎病等,只是平时疼痛不那么剧烈。推拿医生问了基本情况后,让我趴着帮我检查,随后,咔咔几下,马上就不疼了,神清气爽。医生态度温和,很亲切,并且嘱咐我不要再躺着看电视,否则容易引起心脏的不舒服,也容易复发,这样的大夫很暖心。走路回家感觉浑身通畅了,很开心。衷心谢谢!!",positive,worthy,具体症状/效果反馈,worthy,0.9822,0.44,positive,True,
+S189,B站,湿气重 怎么调理,bili:BV18m1KzeEqu,7.0,2026-12-05,贴多久比较好？,neutral,worthy,咨询求助,insufficient,0.0422,0.44,neutral,False,FN
+S191,B站,湿气重 怎么调理,bili:BV1EwhyzUEsJ,33.0,2025-09-16,很难不支持中醫 ，拯救了我的秃头，希望国家推广中醫，把中醫發揚光大,positive,worthy,具体症状/效果反馈,worthy,0.617,0.44,positive,True,
+S192,B站,推拿 颈椎,bili:BV1ygsTe2ENH,25.0,2025-05-22,质量好高，今天就运用到临床上，感谢老师的无私奉献！,positive,insufficient,纯情绪表态,insufficient,0.1341,0.44,positive,True,
+S193,B站,肝郁 脾虚,bili:BV1QqUezREe8,21.0,2026-12-19,那就好啊，那你应该没问题。男女都会肝气不舒,neutral,insufficient,跑题闲聊,insufficient,0.3144,0.44,neutral,True,
+S195,大众点评,大众点评公开索引,dp:德众堂中医门诊部,199.0,,"德众堂中医门诊就在我家附近,环境干净整洁,很亮堂,中医骨伤医师都很有来头,有上海名中医坐诊,值得推荐。初次感受,对待病人超级超级有耐心; 会仔细询问病史和当下感受,认真给讲是出了什么毛病。我颈椎不好十几年了,经常会头晕恶心,脖子特别僵直,头皮总是酸胀发麻,做了针灸和推拿,医师这个手是真的太好使,连续去了一个月了,感觉整个人都神清气爽轻松愉悦!把家里腰背颈椎哪哪不好的人都给拉来一起看了,好评一致!",positive,worthy,具体症状/效果反馈,worthy,0.9701,0.44,positive,True,
+S198,大众点评,大众点评公开索引,dp:德众堂中医门诊部,84.0,,最近落枕了 脖子疼的厉害 再加上作为程序员长时间坐着 肩膀特别酸 这次去直接推拿+针灸一波 确实很舒服 落枕很快就好了 医生建议我一周来个两三次 这样职业病也会减轻一些,positive,worthy,具体症状/效果反馈,worthy,0.9952,0.44,positive,True,
+S201,B站,中药 调理 真实经历,bili:BV1aE411T7nB,13.0,2026-12-18,不治 因为人看到了三四百万,negative,insufficient,纯情绪表态,insufficient,0.1739,0.44,negative,True,
+S205,B站,中医调理,bili:BV1YAmRz1Exj,57.0,2026-12-22,不开玩笑！！谁气血不足，掉头发！！发个表情，我挨个给 因为自己淋过雨，所以想着为别人撑把伞 赠人玫瑰手留余香🌹🌹🌹,neutral,insufficient,广告引流,insufficient,0.2347,0.44,neutral,True,
+S206,B站,腰疼 中医,bili:BV1pV411J7zC,83.0,2023-03-18,一揉，二叠，三小臂，四滚，五拳滚，前臂滚。 叠掌拨，指拨法。 首先叠掌按压脊柱线。其次双掌双背部揉。其三前臂揉（轻松点）。第四，逐个穴按压。第五两指叠加按压华佗夹脊。,neutral,insufficient,无实质内容,worthy,0.5044,0.44,neutral,False,FP
+S208,B站,湿气重 怎么调理,bili:BV1B64y1N72G,32.0,2024-01-20,请我UP主，中医生给我开的诊断是，虚劳，脾肾阳虚证，是怎么理解的,neutral,worthy,咨询求助,insufficient,0.0849,0.44,neutral,False,FN
+S210,B站,湿气重 怎么调理,bili:BV1G4ksBcEmr,28.0,2026-09-05,我休息天去健身房爬坡，练后体重能掉2kg，估计排的全是水,neutral,insufficient,无实质内容,insufficient,0.1517,0.44,neutral,True,
+S211,B站,脾胃虚弱 调理,bili:BV18jd2BWE2D,9.0,2026-10-31,脾胃强健，合家平安,neutral,insufficient,无实质内容,insufficient,0.092,0.44,neutral,True,
+S212,B站,失眠 中医,bili:BV1yGSFYBEfo,74.0,2025-06-01,失眠～黄连阿胶汤： 黄连4钱， 黄芩1钱， 芍药2钱， 煮汤，6 碗水煮两碗，残渣去掉，阿胶不能煮，阿胶趁热放进汤里，汤微温时再放两个蛋黄，不要蛋清,neutral,insufficient,无实质内容,insufficient,0.2635,0.44,neutral,True,
+S215,B站,湿气重 怎么调理,bili:BV1tcwTzXEqW,72.0,2026-04-12,震天动地，两脚与肩同宽，后脚跟抬起，跺脚，摔手，配合呼吸，早起或睡前50分钟，白茯苓冷水浸泡两小时，三片生姜，两枚红枣，煮开，小火慢炖四十分钟。,neutral,insufficient,无实质内容,insufficient,0.1951,0.44,neutral,True,
+S216,B站,脾胃虚弱 调理,bili:BV1jZ89zMEpR,15.0,2026-09-07,土水穴 、门金、中脘 、足三里,neutral,insufficient,无实质内容,insufficient,0.3041,0.44,neutral,True,
+S218,B站,气血不足 调理,bili:BV1Hi1xB9Eey,17.0,2025-12-29,气虚的人谨慎吃陈皮，因为它是行气的,neutral,insufficient,无实质内容,insufficient,0.1394,0.44,neutral,True,
+S220,B站,失眠 中医,bili:BV1yGSFYBEfo,43.0,2025-02-07,晓意酸枣仁真不错，之前天天失眠每天就睡两三个小时，吃了一段时间改善了现在一觉睡到大天亮,neutral,insufficient,广告引流,worthy,0.8684,0.44,positive,False,FP
+S221,大众点评,大众点评公开索引,dp:上康中医脊椎理疗馆,157.0,,"被朋友种草来这里感受了人生第一次推拿,原本还担忧我又怕痛又怕痒按着会不适应,经过小高师傅的推拿之后我觉得是自己想多了。整个过程按得那叫一个酸爽,原本按之前我后脑勺感觉很闷,还隐隐作痛,肩颈也整个很硬很沉重的感觉,按完之后整个人都松了。师傅们人都特别好,临走还细心提醒我刮痧之后不要太快洗澡,值得推荐朋友们来按一按的",positive,worthy,具体表扬/推荐,worthy,0.9802,0.44,positive,True,
+S222,B站,中医养生,bili:BV1tAzhBFEbm,38.0,2026-12-16,另外一个视频说煮苹果水喝好处多多，你这边又说不能喝...到底有没有标准答案？,neutral,worthy,咨询求助,worthy,0.6648,0.44,neutral,True,
+S223,B站,推拿 颈椎,bili:BV1WJj4zGEQa,12.0,2025-10-19,手法不到位 或者辩证错误,negative,insufficient,无实质内容,insufficient,0.0406,0.44,neutral,True,
+S225,大众点评,大众点评公开索引,dp:上康中医脊椎理疗馆,20.0,,技师:非常好 环境:非常好 服务:非常好,positive,insufficient,纯情绪表态,worthy,0.9309,0.44,positive,False,FP
+S226,B站,推拿 颈椎,bili:BV1M4411Q7zb,25.0,2022-07-03,up主还在吗，能不能告诉我在哪可以看到这个视频全集,neutral,insufficient,跑题闲聊,insufficient,0.3065,0.44,neutral,True,
+S230,B站,针灸 体验,bili:BV1PUkmzPEmD,58.0,2026-12-08,你这在中医针灸当中叫做粘针。意思就是往一个方向转针会把肌肉纤维和结缔组织裹在针上，导致针很难拔出来。这属于错误的手法,negative,insufficient,无实质内容,insufficient,0.1822,0.44,neutral,True,
+S233,B站,气血不足 调理,bili:BV1hKwGeLEP4,19.0,2025-01-21,姐妹们我先冲了，一个月之后告诉你们结果,positive,insufficient,纯情绪表态,insufficient,0.2041,0.44,neutral,True,
+S236,B站,湿气重 怎么调理,bili:BV1co4y1R72d,15.0,2021-02-25,运动很管用 我个人觉得比药好用,positive,insufficient,纯情绪表态,insufficient,0.0813,0.44,positive,True,
+S237,大众点评,大众点评公开索引,dp:德众堂中医门诊部,70.0,,"特地过来看陈庚甲的门诊,陈主任是我见过的医德高尚的医生,医者仁心,处处为患者着想,不计得失,医术高超,正在治疗中病情已好转,相信必定能痊愈!",positive,worthy,具体症状/效果反馈,worthy,0.9853,0.44,positive,True,
+S238,B站,针灸 体验,bili:BV1PUkmzPEmD,48.0,2026-12-10,你这是易经里的，生理学上“气”更像是生物电信号，也就是刺激交感神经，或迷走神经来达到生物生理调节,neutral,insufficient,无实质内容,insufficient,0.1415,0.44,neutral,True,
+S239,B站,针灸 体验,bili:BV1FPkvYjEZH,18.0,2024-12-26,作为作业来说做的很好了，继续加油哦。,positive,insufficient,纯情绪表态,insufficient,0.1952,0.44,positive,True,
+S242,B站,肝郁 脾虚,bili:BV1Asjm6JExt,56.0,2026-07-17,up你才知道啊，我都坚持一年了。除了解肝郁哼歌这种低频震动，对大脑特别有好处，我不是医生，但我是本人，我自己知道,positive,worthy,具体症状/效果反馈,worthy,0.5602,0.44,negative,True,
+S243,B站,推拿 颈椎,bili:BV1M4411Q7zb,32.0,2021-03-30,我们这种三线城市，这种专业的推拿，还是小门面，一个小时要75块。,negative,insufficient,纯情绪表态,insufficient,0.0895,0.44,neutral,True,
+S246,B站,气血不足 调理,bili:BV1hKwGeLEP4,34.0,2025-01-23,练了一周，瘦了4斤现在已经一个月了，每天早晚跳瘦了15斤，加油姐妹们,positive,worthy,具体症状/效果反馈,worthy,0.5209,0.44,positive,True,
+S250,B站,腰疼 中医,bili:BV1Wc411y7Nv,8.0,2024-06-12,是白芍，不是白术,neutral,insufficient,无实质内容,insufficient,0.0837,0.44,neutral,True,
+S253,B站,湿气重 怎么调理,bili:BV1co4y1R72d,16.0,2021-12-28,确实，但是喜欢发乒乓球却没人一起,neutral,insufficient,跑题闲聊,insufficient,0.1657,0.44,neutral,True,
+S256,B站,湿气重 怎么调理,bili:BV1ARNBeEEFv,46.0,2025-03-07,感恩老师 我之前是脂溢性拖发都要禿了，后面内调才慢慢治好了🥰谁还有拖发我给他说怎么好的😂😂😂,neutral,insufficient,广告引流,insufficient,0.1049,0.44,positive,True,
+S258,B站,推拿 颈椎,bili:BV1M4411Q7zb,4.0,2021-11-12,这么便宜,neutral,insufficient,纯情绪表态,insufficient,0.0136,0.44,negative,True,
+S260,B站,推拿 颈椎,bili:BV1ucrvYsEmN,35.0,2025-01-09,还算健康的颈椎做这些动作没问题，颈椎压迫神经血管的这么练真的损伤极大。,negative,insufficient,无实质内容,insufficient,0.2107,0.44,positive,True,
+S264,B站,中医调理,bili:unknown,4.0,2018-02-10,打破惨案,neutral,insufficient,纯情绪表态,insufficient,0.0548,0.44,neutral,True,
+S265,B站,失眠 中医,bili:BV14h2fBFEa1,6.0,2025-12-22,？哪里不清楚,neutral,insufficient,无实质内容,worthy,0.5205,0.44,neutral,False,FP
+S266,B站,推拿 颈椎,bili:BV1ucrvYsEmN,80.0,2026-03-05,不建议跟学，正常曲度的这样做做都伤。后仰角度过大。 如果曲度有问题或者已经有神经性症状这么做大概率加重甚至晕倒 别跟网上学，线下挂个康复科或者运动医学科去看看吧,negative,insufficient,无实质内容,insufficient,0.1089,0.44,neutral,True,
+S267,B站,脾胃虚弱 调理,bili:BV1aERnYXEyu,4.0,2025-06-25,感谢老师,positive,insufficient,纯情绪表态,insufficient,0.0916,0.44,positive,True,
+S268,B站,推拿 颈椎,bili:BV1WJj4zGEQa,138.0,2025-11-02,肩颈按摩手法正面： ①从下往上轻推，松颈阔肌 ②从下往上用指柔 ③拿捏胸锁乳突肌 ④拨背面 ①拨，先拨中间后拨两边，哪硬多拨哪 ②向外面分推，双手一块揉 ③肘滚 ④拨松解关节 正面： ①拉，平头拉不要仰头拉 ②旋转，晃 ③交叉手，撑住 ④颈椎曲度，一拉一滑，注意安全，不要大力,neutral,insufficient,无实质内容,insufficient,0.0337,0.44,neutral,True,
+S270,B站,针灸 体验,bili:BV1PUkmzPEmD,110.0,2026-12-17,西医治的是已病，而现在不少中医让你拍片化验做检查，那是功夫本事不到家，真正厉害的中医，治的是未病，所谓不治已病治未病。到已病，已经晚了。切脉，看舌苔，看脸色，等等，望闻问切。治疗方案可用中药，针灸，艾灸，推拿，正骨等等。,neutral,insufficient,无实质内容,insufficient,0.2212,0.44,positive,True,
+S273,B站,针灸 体验,bili:BV1PUkmzPEmD,20.0,2026-12-08,这个叫滞针，方便做手法，做完之后还要回正,neutral,insufficient,无实质内容,insufficient,0.2993,0.44,positive,True,
+S275,大众点评,大众点评公开索引,dp:上康中医脊椎理疗馆,23.0,,"专业的技术,专业的建议!!推拿后肌肉松弛了很多",positive,worthy,具体症状/效果反馈,worthy,0.9487,0.44,positive,True,
+S281,B站,中药 调理 真实经历,bili:BV1aE411T7nB,109.0,2021-08-17,笑死，现在的人一说到气就觉得是玄学，说你拿仪器测出来啊，能测出来我就信。你说的一身正气，这种就是体现在一个人的精气神里，往深里掰甚至是跟这个人为人处世，道德人格骨子里的东西。感觉够敏锐的话，自己就能感觉出来，还测个屁。,negative,insufficient,跑题闲聊,insufficient,0.0929,0.44,negative,True,
+S284,大众点评,大众点评公开索引,dp:上康中医脊椎理疗馆,19.0,,"环境卫生不错,技师经验丰富手法挺好的。",positive,worthy,具体表扬/推荐,worthy,0.8016,0.44,positive,True,
+S285,B站,气血不足 调理,bili:BV1hKwGeLEP4,11.0,2026-12-23,这评论区也太多广告了吧,negative,insufficient,纯情绪表态,insufficient,0.1897,0.44,neutral,True,
+S300,B站,湿气重 怎么调理,bili:BV18m1KzeEqu,4.0,2026-12-05,冲冲冲！,positive,insufficient,纯情绪表态,insufficient,0.0199,0.44,neutral,True,
+S302,B站,腰疼 中医,bili:BV1pV411J7zC,8.0,2026-12-09,@丶只纯丶 爸爸,neutral,insufficient,跑题闲聊,insufficient,0.0356,0.44,neutral,True,
+S304,B站,肝郁 脾虚,bili:BV1WX8qzqEKp,25.0,2025-08-05,第一段我听的有点憋算正常么，听完肠胃开始咕噜咕噜叫,neutral,worthy,咨询求助,worthy,0.5576,0.44,positive,True,
+S305,B站,针灸 体验,bili:BV1PUkmzPEmD,214.0,2026-12-17,回复 @垮掉的一代SKY : 随便说一些西医毫无办法，中医有法可依的，举个例子，干燥综合征，西医毫无办法，中医可以通过针灸+中药，治好，虽然也花了比较久的时间，毕竟病来如山倒，病去如抽丝。表征很明显，皮肤易干燥，舌苔裂纹巨多，实际上是免疫系统攻击自身细胞，多发于女性，红斑狼疮同理。有一些病人还会表现出，心脏偶尔感觉很重的病症。因此，还有一种说法，将干燥综合征比拟为，心脏风湿。风湿本身就是自己的免疫系统，攻击自己的细胞和器官。,neutral,insufficient,跑题闲聊,insufficient,0.0465,0.44,negative,True,
+S307,B站,湿气重 怎么调理,bili:BV1LE411y7mR,9.0,2026-05-20,开头就吸引住我了！,neutral,insufficient,纯情绪表态,insufficient,0.2886,0.44,positive,True,
+S319,B站,湿气重 怎么调理,bili:BV1B64y1N72G,24.0,2026-12-15,脾胃虚寒，肝郁，心肝火旺，湿气重。该怎么调理姐姐,neutral,worthy,咨询求助,insufficient,0.0967,0.44,neutral,False,FN
+S320,B站,失眠 中医,bili:BV14h2fBFEa1,35.0,2025-12-21,这些方子我都看了，但临床我辩证辨不清楚，不知道选哪个方子，能给个指导吗,neutral,worthy,咨询求助,worthy,0.8185,0.44,neutral,True,
+S324,B站,腰疼 中医,bili:BV1Wc411y7Nv,103.0,2024-01-06,给各位网友推荐。。。颈肩腰腿痛我推荐针灸，推拿。这俩治疗效果吊打一切治疗包括中药（前提是所有医生都一个水平的情况下）其他病比如感冒这种中药吊打针灸。中医针灸，艾灸，中药各有所长找最合适的方法治最合适的病而。,positive,insufficient,无实质内容,insufficient,0.3879,0.44,neutral,True,
+S329,B站,推拿 颈椎,bili:BV1yq4y1B7T1,34.0,2024-06-15,视频中老师说转脖子，咔吧咔吧响，这种弹响是肌腱？还是骨头发出的响声？,neutral,insufficient,无实质内容,worthy,0.7027,0.44,neutral,False,FP
+S334,B站,肝郁 脾虚,bili:BV1QqUezREe8,22.0,2026-12-23,隔应该是下去，放屁出来的。买本书学学吧，靓女,neutral,insufficient,无实质内容,insufficient,0.345,0.44,neutral,True,
+S335,B站,失眠 中医,bili:BV17F4m1u7RK,61.0,2026-05-29,我一直是睡5个小时，最近慢慢时间越来越短，现在只有4小时甚至两小时，而且精神亢奋。有高血压、肾结石，30岁的我感觉大限将至,negative,worthy,具体症状/效果反馈,worthy,0.5791,0.44,neutral,True,
+S338,B站,针灸 体验,bili:BV1PUkmzPEmD,16.0,2026-12-12,他是让你实事求是，你搁这干嘛呢？,neutral,insufficient,跑题闲聊,insufficient,0.1224,0.44,neutral,True,
+S341,B站,湿气重 怎么调理,bili:BV18m1KzeEqu,7.0,2026-12-05,要配合节食不？,neutral,insufficient,跑题闲聊,insufficient,0.0201,0.44,neutral,True,
+S344,B站,湿气重 怎么调理,bili:BV1ARNBeEEFv,43.0,2025-02-25,还是要养生，自从掉头发内调外养恢复了以后，就很关注这方面的知识，让头发茂密也让脸色红润,positive,worthy,具体症状/效果反馈,insufficient,0.1276,0.44,neutral,False,FN
+S350,B站,脾胃虚弱 调理,bili:BV1aERnYXEyu,12.0,2025-03-23,你好老师！血糖高是否适用,neutral,worthy,咨询求助,insufficient,0.2725,0.44,positive,False,FN
+S359,B站,中药 调理 真实经历,bili:BV1aE411T7nB,16.0,2021-07-27,已经很难看到那种正气凛然的眼神了,positive,insufficient,纯情绪表态,insufficient,0.0879,0.44,neutral,True,
+S363,B站,肝郁 脾虚,bili:BV1WX8qzqEKp,80.0,2026-12-05,姐姐你好，女儿肝郁脾虚，新冠之后心跳快，心肺气阴虚。吃中药导致胃胀，半夜肝经和肺经的时候经常醒，肝郁化火，眼睛干口干喝水不解渴，身体乏力。应该按什么顺序来听呢？,neutral,worthy,咨询求助,worthy,0.9026,0.44,neutral,True,
+S366,B站,推拿 颈椎,bili:BV1ucrvYsEmN,42.0,2025-01-09,只是酸硬的话可以练这个活动下，但颈椎超过三级（有手麻的症状）一定要去看看伊森，不要拖,neutral,insufficient,无实质内容,insufficient,0.3545,0.44,neutral,True,
+S370,B站,肝郁 脾虚,bili:BV1Asjm6JExt,24.0,2026-12-06,肝郁听到是心情不好吃药忌口不管用又更不开心了一点,negative,worthy,具体症状/效果反馈,insufficient,0.2518,0.44,neutral,False,FN
+S372,B站,失眠 中医,bili:BV1GNymBhEAe,10.0,2026-07-06,谢谢支持，小红花送上,positive,insufficient,纯情绪表态,insufficient,0.1379,0.44,neutral,True,
+S374,B站,湿气重 怎么调理,bili:BV1co4y1R72d,19.0,2021-07-17,我现在每个星期去做身体护理都刮出好多痧,neutral,worthy,具体症状/效果反馈,insufficient,0.1612,0.44,positive,False,FN
+S375,B站,中医调理,bili:BV1YAmRz1Exj,11.0,2026-12-19,总结@AI视频总结助手,neutral,insufficient,跑题闲聊,insufficient,0.066,0.44,neutral,True,
+S378,B站,脾胃虚弱 调理,bili:BV1Vb4y1t7hc,117.0,2022-10-30,脸色黑黄的来反馈了：本来脾虚肝火，经常肠胃痛的我，捏了一周，啥时候想起啥时候捏，很少泡热水起前奏，一周了，脸色真的白了点 而且还是往白里透红那种变化！惊呆我了！最重要的是有时候我肠胃痛，直接按很快能缓解痛感！好神奇！有动力坚持下去了！,positive,worthy,具体症状/效果反馈,worthy,0.7014,0.44,positive,True,
+S382,B站,失眠 中医,bili:BV1QeK3znELb,7.0,2026-10-12,比例是多少呀？,neutral,worthy,咨询求助,worthy,0.5666,0.44,neutral,True,
+S387,B站,腰疼 中医,bili:BV1jNynYTEyM,5.0,2024-12-04,02:00,neutral,insufficient,跑题闲聊,insufficient,0.0459,0.44,neutral,True,
+S388,B站,湿气重 怎么调理,bili:BV1LE411y7mR,5.0,2026-01-21,味道难喝不,neutral,insufficient,纯情绪表态,insufficient,0.0135,0.44,neutral,True,
+S389,B站,湿气重 怎么调理,bili:BV1co4y1R72d,234.0,2021-02-24,课代表来了 1.湿热的症状 湿气重：舌苔肥厚 腻腻的 热：舌苔泛黄 舌质泛红 有齿印 脾胃不好，无法运转 脸容易出油 容易有炎症 口干口渴口臭 便秘 水肿 动怒 体味重 私密处有湿疹 2.为什么会湿热 广东热 冬天冷脾胃弱 吃补的食材 营养过剩 湿气重堆积内热 3.如何养 不要单独吃进补 不要吃油腻重口 不要熬夜不要过度劳累 多运动排湿（最简单） 4.如何调理 霍香佩兰加三仁汤泡脚（可以拿药方找中医询问可不可以口服） 温胆汤泡脚（不建议口服） 刮痧拔罐 拍打委中穴,neutral,insufficient,无实质内容,insufficient,0.0134,0.44,neutral,True,
+S390,B站,气血不足 调理,bili:BV1hKwGeLEP4,11.0,2026-12-08,请问原教学视频在哪里？,neutral,insufficient,无实质内容,worthy,0.7215,0.44,neutral,False,FP
+S391,B站,湿气重 怎么调理,bili:BV18m1KzeEqu,43.0,2026-12-05,准备跟网恋女友见面了，一个月还来得及吗，我是真的需要减一下，但是我自己真的坚持不下来。,neutral,worthy,咨询求助,worthy,0.5494,0.44,neutral,True,
+S396,B站,气血不足 调理,bili:BV1hKwGeLEP4,47.0,2025-01-18,我喝着 时西子膏来补气血，这个感觉是养气血的天花板了，喝了半个月左右，小脸红彤彤的看着就有劲勒,neutral,insufficient,广告引流,insufficient,0.3577,0.44,neutral,True,
+S401,B站,湿气重 怎么调理,bili:BV18m1KzeEqu,16.0,2026-12-05,啥是湿气？能用现代科学解释下不？,neutral,insufficient,无实质内容,insufficient,0.1699,0.44,neutral,True,
+S410,B站,失眠 中医,bili:BV17F4m1u7RK,12.0,2026-10-10,可以对照症状自己拣药吃吗,neutral,worthy,咨询求助,worthy,0.6479,0.44,neutral,True,
+S411,B站,失眠 中医,bili:BV1QeK3znELb,44.0,2026-06-20,我那时就是看了倪师的这段视频怀我儿子的时候就这样喝豆浆，儿子的皮肤真的白里透红的那种白。,positive,worthy,具体症状/效果反馈,worthy,0.7399,0.44,positive,True,
+S413,大众点评,大众点评公开索引,dp:上康中医脊椎理疗馆,107.0,,"上班第一天腰和肩颈疼痛的不舒服,实在受不了,在大众收了一家在公司附近的,下了班第一时间就过来了,手法比较专业,医师会先做一个大概诊断再开始按摩,服务态度很好。因为比较严重医师推荐了针灸,效果确实不错。还赠送了热疗。",positive,worthy,具体症状/效果反馈,worthy,0.9759,0.44,positive,True,
+S414,B站,腰疼 中医,bili:BV1pV411J7zC,140.0,2021-06-15,如果以后走推拿路线的话 要掌握好发力的部分和方向，通常以腰部为主，很多人纯粹的靠拿手和肘发力 这样很容易对自己造成损伤，特别是正骨，时间长了，医者本身腰部也会劳损很多，这时候就要去拜托同行了，有时间也去找人按按 ，看看别人跟自身的区别，吸收别人的优点，有不好的地方自己也可以借鉴。,neutral,insufficient,无实质内容,insufficient,0.3811,0.44,positive,True,
+S418,B站,湿气重 怎么调理,bili:BV1LE411y7mR,33.0,2026-04-12,一定是赤小豆，我平时就喝薏米赤小豆水，两周舌苔消失，舌头明显红润了,positive,worthy,具体症状/效果反馈,insufficient,0.168,0.44,neutral,False,FN
+S419,B站,中药 调理 真实经历,bili:BV1aE411T7nB,98.0,2020-11-18,谢谢UP主，希望能多发关庆维老师的中医视频，他的中医造诣很高。很多中医终其一生都达不到一半。半瓶子晃荡的中医在媒体胡说八道太影响中医的发展了。保护我们祖先博大精深的智慧是每一位炎黄子孙的义务和责任,positive,insufficient,纯情绪表态,insufficient,0.3915,0.44,positive,True,
+S420,B站,针灸 体验,bili:BV1pZCGzPE8q,22.0,2026-12-08,每天晚上跑3公里然后起床来段八段锦能缓解好多,positive,worthy,具体症状/效果反馈,insufficient,0.147,0.44,neutral,False,FN
+S424,B站,针灸 体验,bili:BV1PUkmzPEmD,4.0,2026-12-10,到位了🤓,neutral,insufficient,纯情绪表态,insufficient,0.0174,0.44,positive,True,
+S427,B站,推拿 颈椎,bili:BV1M4411Q7zb,35.0,2020-06-28,【点】风池 大椎（凸起之下）肩井 肩外俞 肩外俞（肩胛骨内顶点 ）天宗,neutral,insufficient,无实质内容,insufficient,0.1132,0.44,neutral,True,
+S436,B站,推拿 颈椎,bili:BV1WJj4zGEQa,17.0,2025-06-15,我学康复治疗的，我可太喜欢看这个了,positive,insufficient,纯情绪表态,insufficient,0.2702,0.44,neutral,True,
+S438,B站,推拿 颈椎,bili:BV1yq4y1B7T1,12.0,2024-05-27,按摩巾一般买多大尺寸呢？,neutral,insufficient,无实质内容,insufficient,0.2812,0.44,neutral,True,
+S446,B站,针灸 体验,bili:BV1pZCGzPE8q,30.0,2026-12-06,牛人的身体真的一天不如一天了，感觉再不好好管理时间真要出问题,negative,insufficient,纯情绪表态,insufficient,0.3679,0.44,positive,True,
+S448,B站,腰疼 中医,bili:BV1FY4y1K7QY,18.0,2023-11-23,如何在哪里看到去培训学习的信息公告啊,neutral,worthy,咨询求助,worthy,0.6431,0.44,neutral,True,
+S449,B站,针灸 体验,bili:BV1PUkmzPEmD,66.0,2026-12-18,仅仅针灸这一项，我跟着家里人去见过的，效果明确比西医强的内容有偏瘫，面瘫，中西医结合有明显互补效果的有治疗抑郁症（这个还得结合药物）,neutral,insufficient,无实质内容,insufficient,0.4117,0.44,positive,True,
+S452,B站,腰疼 中医,bili:BV1Wc411y7Nv,8.0,2024-08-13,生白术，还炒的？,neutral,worthy,咨询求助,insufficient,0.2065,0.44,neutral,False,FN
+S454,B站,气血不足 调理,bili:BV1Hi1xB9Eey,65.0,2026-09-21,亲测有效，按了10分钟直接大泄特泄，我以为天天早上一次晚上一次基本没有了原来这么多淤堵天天晚上睡觉肚子咕咕烦死了，每天按按再来留言,positive,worthy,具体症状/效果反馈,worthy,0.6351,0.44,negative,True,
+S457,大众点评,大众点评公开索引,dp:德众堂中医门诊部,150.0,,"有旦夕祸福,当绝望时遇到了王教授,王教授年纪有些大,但是他会给我信心和勇气,看到王教授就会有一种亲切感和安全感。现在经过王教授全身中药辩证治疗,已从原来的失眠、潮热、心悸、舌头发黑、胃返酸到现在一切不好的症状消失,连颈椎不好手发麻也大有改观,所以在此真的要感谢王教授,也希望王教授要保重好自己的身体。",positive,worthy,具体症状/效果反馈,worthy,0.9424,0.44,positive,True,
+S458,B站,脾胃虚弱 调理,bili:BV1s6Anz4EuZ,29.0,2026-04-17,那么厚的皮下脂肪，还有腹部肌肉，是怎么能摸到小肠大肠的 ？,neutral,insufficient,跑题闲聊,worthy,0.52,0.44,neutral,False,FP
+S463,B站,湿气重 怎么调理,bili:BV1tcwTzXEqW,10.0,2026-03-19,请问茯苓每次多少克？,neutral,worthy,咨询求助,insufficient,0.4136,0.44,neutral,False,FN
+S465,B站,湿气重 怎么调理,bili:BV1B64y1N72G,24.0,2024-06-29,其他脾虚症状全中，但是我不胖，很瘦，是一样的吗？,neutral,worthy,咨询求助,worthy,0.4461,0.44,neutral,True,
+S468,B站,脾胃虚弱 调理,bili:BV1Vb4y1t7hc,84.0,2025-04-02,我感觉真的好有效！！！！！我就跟着练了一个月，再加上每天早晨冲杯伏湿膏喝，很明显能感觉自己的脸没有那么黄了，我前面还以为是心理作用 但是我妈说我怎么变白了，感恩！！！！,neutral,insufficient,广告引流,worthy,0.9248,0.44,positive,False,FP
+S472,B站,失眠 中医,bili:BV17F4m1u7RK,192.0,2026-03-28,我用煅磁石导致面部右半边脸，眼皮，舌头，嘴唇游走性电击感，非常严重，都是右边，在服用之前没这种感觉，服用后出现，我仔细研究了医生给我开的处方，处方上的药我都曾经服用过，唯独煅磁石从来没用过，考虑怀疑有可能是煅磁石引起的，将这个情况反馈给省中开方医生，请停用煅磁石，后来电击感逐渐减轻，大约持续了一个多月才完全褪去，在此描述供同仁参考，不知临床当中各位中医有没有观察到煅磁石此种不良反应,negative,worthy,投诉风险,worthy,0.4638,0.44,negative,True,
+S473,B站,肝郁 脾虚,bili:BV1WX8qzqEKp,505.0,2026-12-08,第一步：开路（目的是先让脾胃转起来，疏肝理气） 推荐下午 15:00-17:00 听 肝郁脾虚调理乐。上午 9:00-11:00 听 脾胃虚损理乐（或 脾虚湿困调理乐）。 这个主要是把她吃中药导致的胃胀解决掉。肝气一顺，脾胃的枢纽就转开了，药效和营养才能吸收，应对她当下胃胀气、难受这些就用12时辰下面的辰时健脾和胃篇，如果她她胃的感觉是涨，饱、腻就用肠胃湿热篇应对 第二步：降火（针对半夜醒、口干眼干） 现在可以听的是：睡前 1 小时，小音量听 心肾不交·睡前修复版。 半夜1-3点（肝经）和3-5点（肺经）醒，是虚火上冲。个调理乐能把上面的火拽到脚底，火降下来了，半夜就不容易醒，口干眼干也能缓解，如果醒来了，就用五音助眠里面的丑时续睡或者寅时续睡篇，如果哪天虚火很厉害，很燥，以及眼干眼屎就用下 眼睛亚健康的清心泻火篇， 之后在五音助眠里面会有专门针对虚火的助眠4篇，之后出来了可以睡前用这个 第三步：滋补（针对心跳快、乏力、气阴虚） 上午或中午，听 气阴两虚调理乐 或 心脾气虚（偶尔用气虚质也行）， 下午酉时听阴虚，或酉时养生乐4篇，睡前听听肝肾阴虚，等胃胀消失了，上面的火降下来了，再听补气阴的曲子,neutral,insufficient,无实质内容,insufficient,0.0024,0.44,neutral,True,
+S474,大众点评,大众点评公开索引,dp:至真堂中医(青羊馆),16.0,,"手法很不错,环境舒适,专业知识强",positive,worthy,具体表扬/推荐,worthy,0.9194,0.44,positive,True,
+S483,B站,失眠 中医,bili:BV1yGSFYBEfo,24.0,2026-04-11,评论区有些人，连辩证都没有就瞎发方子 ，很难评价,negative,insufficient,无实质内容,insufficient,0.2549,0.44,neutral,True,
+S487,B站,失眠 中医,bili:BV1QeK3znELb,75.0,2025-06-29,我想请教一下，我是男的 黄芪不耐受 服用完半小时 就气涌上来 就得吐 一直吐的肚子里没有一点东西了才不吐 而且吐的胃巨疼 这种情况该怎么用黄芪来补气血,negative,worthy,咨询求助,worthy,0.684,0.44,negative,True,
+S488,B站,中药 调理 真实经历,bili:BV1aE411T7nB,8.0,2020-11-19,一起尽份微薄之力,neutral,insufficient,纯情绪表态,insufficient,0.1082,0.44,neutral,True,
+S490,B站,失眠 中医,bili:BV1yGSFYBEfo,16.0,2026-09-02,是这样的，所以中医的振兴道阻且长,neutral,insufficient,无实质内容,insufficient,0.1784,0.44,neutral,True,
+S491,B站,肝郁 脾虚,bili:BV1QqUezREe8,4.0,2026-12-23,王甜心版,neutral,insufficient,无实质内容,insufficient,0.0462,0.44,neutral,True,
+S497,B站,肝郁 脾虚,bili:BV1QqUezREe8,21.0,2026-12-19,男生是不是感觉不到痛？我怎么一点感觉都没有,neutral,insufficient,无实质内容,worthy,0.7245,0.44,negative,False,FP
+S499,B站,中医养生,bili:BV1tAzhBFEbm,4.0,2026-12-18,感谢分享,neutral,insufficient,纯情绪表态,insufficient,0.0097,0.44,positive,True,
+S505,B站,湿气重 怎么调理,bili:BV1EwhyzUEsJ,83.0,2025-10-06,严用和《济生方》清脾饮（祛湿热） 治疗：脾失健运，水湿停滞，停湿生痰，痰湿化热 方剂：青皮10厚朴10生白术15草果仁6柴胡12茯苓20清半夏10黄芩10炙甘草6克。,neutral,insufficient,无实质内容,insufficient,0.0295,0.44,neutral,True,
+S510,B站,中医调理,bili:BV1YAmRz1Exj,14.0,2026-12-23,@豆包评论总结 总结视频内容,neutral,insufficient,跑题闲聊,insufficient,0.0817,0.44,neutral,True,
+S517,B站,中医养生,bili:BV1tAzhBFEbm,22.0,2026-02-23,我觉得山药苹果水可以治腹泻，吃完蒸苹果会便秘,neutral,worthy,具体症状/效果反馈,insufficient,0.4016,0.44,neutral,False,FN
+S518,B站,湿气重 怎么调理,bili:BV18m1KzeEqu,119.0,2026-12-05,回复 @freshman0942 : 湿气其实就是中医里的说法，简单讲就是你脾胃不太好，身体里多余的水排不出去。用大白话说就是：你身体里的“垃圾”堆太多了——可能是没排出去的汗、代谢不掉的废物，甚至是堆积的脂肪和营养，只要堵在身体里排不出,neutral,insufficient,无实质内容,insufficient,0.0067,0.44,neutral,True,
+S521,B站,失眠 中医,bili:BV1yGSFYBEfo,18.0,2025-03-29,对对对 还是要买你老板那家的 是吧？,neutral,insufficient,无实质内容,insufficient,0.3275,0.44,neutral,True,
+S524,B站,湿气重 怎么调理,bili:BV1co4y1R72d,6.0,2021-05-30,腰背委中求。,neutral,insufficient,无实质内容,insufficient,0.0158,0.44,neutral,True,
+S527,B站,针灸 体验,bili:BV1PUkmzPEmD,27.0,2026-12-09,死物身上做不了针灸，因为死物上没有气，针灸调理的是气。,neutral,insufficient,无实质内容,insufficient,0.1687,0.44,neutral,True,
+S531,B站,湿气重 怎么调理,bili:BV1B64y1N72G,47.0,2026-10-30,@MioriaAI 请总结主要内容，然后私信发我。@总结猫 总结视频内容生成思维导图，私信发我,neutral,insufficient,跑题闲聊,insufficient,0.0516,0.44,neutral,True,
+S534,B站,推拿 颈椎,bili:BV1ygsTe2ENH,17.0,2025-10-16,脊髓型颈椎病，错几毫米就直接瘫了。,negative,insufficient,无实质内容,insufficient,0.252,0.44,neutral,True,
+S535,B站,气血不足 调理,bili:BV1p462YVEQV,15.0,2025-01-18,合谷穴+三阴交 艾灸 大补气血,neutral,insufficient,无实质内容,insufficient,0.0874,0.44,neutral,True,
+S536,B站,肝郁 脾虚,bili:BV1Asjm6JExt,48.0,2026-12-12,走过弯路，现在终于好了 ，其实解决起来没那么复杂，只是没找对切入点。一定要对症才行，已亲测可行，,neutral,insufficient,广告引流,worthy,0.5976,0.44,neutral,False,FP
+S537,B站,腰疼 中医,bili:BV18z421i7Eu,42.0,2024-08-16,我也是经常用，桂枝汤加白术，尤其广东湿闷的天气的时候腰痛，或者经前会腰痛，喝两日就好,positive,worthy,具体症状/效果反馈,worthy,0.6225,0.44,neutral,True,
+S538,B站,气血不足 调理,bili:BV1hKwGeLEP4,9.0,2026-10-19,晚上8点可以练吗？,neutral,worthy,咨询求助,insufficient,0.3719,0.44,neutral,False,FN
+S540,B站,中药 调理 真实经历,bili:BV1aE411T7nB,58.0,2020-12-23,还好，现在国家开始重视中医的复兴了，开始进入中小学教育了，中医的传承有希望了！希望这些造诣高的大师们活得更久一些啊！,positive,insufficient,纯情绪表态,worthy,0.4477,0.44,positive,False,FP
+S541,B站,湿气重 怎么调理,bili:BV1EwhyzUEsJ,23.0,2026-09-12,二陈丸 然后参苓白术丸 再党参红枣茶。可以吗？,neutral,worthy,咨询求助,insufficient,0.2525,0.44,neutral,False,FN
+S543,B站,失眠 中医,bili:BV1QeK3znELb,67.0,2026-07-17,买了之后看看是粉防己还是木防己，上次买了一点结果给我看出来有毒了，喝了一口就难喝麻嘴。商家全额退款了，提醒大家别买那个阿里大药房那家。,negative,worthy,投诉风险,worthy,0.6301,0.44,negative,True,
+S551,B站,腰疼 中医,bili:BV18z421i7Eu,36.0,2024-09-04,独活 牛膝 薏苡仁 白术 川穹 辨证一下君臣佐使搞好也可以 效果立竿见影,neutral,insufficient,无实质内容,insufficient,0.3123,0.44,neutral,True,
+S554,B站,脾胃虚弱 调理,bili:BV1jZ89zMEpR,9.0,2025-12-13,这样需要按疗程扎吗,neutral,worthy,咨询求助,worthy,0.6201,0.44,neutral,True,
+S556,B站,湿气重 怎么调理,bili:BV1co4y1R72d,98.0,2021-02-26,回复 @izhanglei :六经辨证了解一下，百度百科照着念理解一下谁都会，懂就懂，不懂就不懂。我这几年看舌相，把脉，正儿八经典型的湿热都没见过。up这个典型虚实概念都没有弄懂。别洗，要实事求是,negative,insufficient,无实质内容,insufficient,0.0605,0.44,neutral,True,
+S558,B站,湿气重 怎么调理,bili:BV1co4y1R72d,61.0,2025-10-19,怎么分辨自己是虚胖还是实实在在的胖？偶尔湿气会瘦两斤。平时我有空的时候会打开看看⬇️一些养生知识，如图。当作知识储备吧。👍,neutral,insufficient,无实质内容,insufficient,0.0735,0.44,neutral,True,
+S560,B站,肝郁 脾虚,bili:BV1QqUezREe8,9.0,2026-12-23,支持中醫，不信不行,positive,insufficient,纯情绪表态,insufficient,0.1064,0.44,positive,True,
+S561,B站,艾灸 真实体验,bili:BV1CWaAzjEmn,910.0,2026-04-01,冷知识：金城武有约二十年学甲骨医【也就是所谓的中医║甲骨族〔也就是所谓的汉族，与其随漢姓，不如随文脉之祖：商（朝）人发明的甲骨文〕的民族医学，类似藏医】生涯，当过倪海厦学员 乔布斯请针灸师救的BV1jg2sB1E3t 我是郭生白拥趸║点链接或看我动态能帮到/解答你║⑴⑵⑷⑸最重要 通俗甲骨医原理⑴https://b23.tv/NryOBSz辨证法标准化/哪些才算甲骨医 我置顶动态第八把刷子：万能食疗养生食谱║能减肥、抗饿等 甲骨医误区澄清⑵https://b23.tv/TOgAp4t毒药天下【也就是所谓的中国：古人认为万物随五行相生相胜（也就是所谓的相生相克，但「克」侧重杀灭，而非制衡），是彼此的毒或药：螳螂对蝉来说是毒，对黄雀来说是药；坏的人是毒，出手相助的人是药║剂量对了都能入药，剂量错了都有毒：为你安全着想得恰到好处是药，为你安全关家里不准出门就是毒】古人/皇室人均寿命/夭折因甲骨医？倪海厦石硫磺争议/死因║云南白药散剂/成品甲骨药含人工合成化学药║云南白药含乌头碱？云南白药散剂外敷？气功║人中黄/金汁/夜明砂争议║甲骨医外域（也就是所谓的外国）不火？传统医学泥古不化？青蒿素无关甲骨医？甲骨药青蒿不是黄花蒿？甲骨药比化学药毒？经络没被证实？六不治？彭祖八百岁？安宫牛黄丸无效？乔布斯喝甲骨药耽误病情？龙胆泻肝丸有毒║《伤寒论》的吴茱萸是食茱萸？张伯礼切胆等 ⑶https://b23.tv/VIRQNwK鲁迅、钱学森等人间名人怎么看甲骨医或现代医学 癌║糖尿病、肾病║①心血管病║呼吸道病和发烧║妇科病║脑病║社恐等神志病（包括精神障碍）║常见病║疑难症⑷https://b23.tv/Sgf9Iel治疗明细 ⑸https://b23.tv/lQVqxk6甲骨医研习资料 ⑹https://b23.tv/f7xVB58人间最早用酒外用消毒，开创全麻、疫苗、胸外按压、激素、张力8字缝合法、药物灌肠法等甲骨医贡献 针灸疗效⑺https://b23.tv/2wNtLn3郭生白：中医复兴之后，人人都知医，苍生无枉死；有病自家治，大病可商量。中医发展的高度成熟是天下无医，生民无病，消灭自己是中医至高理想,neutral,insufficient,广告引流,worthy,0.722,0.44,neutral,False,FP
+S568,大众点评,大众点评公开索引,dp:至真堂中医(青羊馆),108.0,,"店铺离地铁站很近,交通很方便,招牌醒目,位置好找。店铺很大,推拿的在3楼,整个环境里都是中药和艾灸的味道。医师推拿得挺好的,还顺带体验了一下正骨。弄完肩颈确实要放松一些了。整体还不错,平时理疗调理还是很不错的,推荐。",positive,worthy,具体症状/效果反馈,worthy,0.938,0.44,positive,True,
+S573,B站,失眠 中医,bili:BV14h2fBFEa1,13.0,2025-12-12,更小红书的时候别忘了b站哦,neutral,insufficient,跑题闲聊,insufficient,0.2582,0.44,neutral,True,
+S575,B站,失眠 中医,bili:BV14h2fBFEa1,11.0,2025-12-24,讲得很好，细致有条理！,positive,insufficient,纯情绪表态,insufficient,0.2342,0.44,positive,True,
+S578,B站,湿气重 怎么调理,bili:BV1tcwTzXEqW,194.0,2026-08-30,戒凉食： 不吃凉，不喝凉，多喝姜枣茶（振奋阳气，胃火升起） 养阳：早睡早起，不熬夜（晚上阴气重） ，多晒太阳（特别晒后背，督脉是阳气之海，给身体充电）。身体变暖，食欲下降，不想吃油腻的食物，排便顺畅，身体自然调节 排水饮：苓桂术甘汤——茯苓（淡渗利湿，死水引导到膀胱排出），桂枝（温通经脉、像个小太阳，气化水液） ，白术（健脾、抽水），甘草（调和诸药） 精锐部队，打击体内湿气和顽固脂肪。,positive,worthy,具体症状/效果反馈,insufficient,0.0224,0.44,neutral,False,FN
+S579,B站,湿气重 怎么调理,bili:BV1LE411y7mR,9.0,2024-03-26,祛湿好像要用赤小豆,neutral,insufficient,无实质内容,insufficient,0.025,0.44,neutral,True,
+S584,B站,腰疼 中医,bili:BV18z421i7Eu,12.0,2026-02-09,回复 @是酸的吗 :无效,negative,insufficient,纯情绪表态,insufficient,0.1652,0.44,neutral,True,
+S585,B站,湿气重 怎么调理,bili:BV1LE411y7mR,120.0,2020-02-24,说一下我个人的小经验吧。 和阿婆主一样的。我自己是先把薏米仁炒一下，然后放到密封罐里面。因为工作什么的事情比较多，没有办法像阿婆主一样的煮粥来喝。效果也是有的，但是不是特别好。我在想是不是因为没有红小豆？想问一下阿婆主。有办法处理红小豆吗？,neutral,worthy,咨询求助,worthy,0.4909,0.44,neutral,True,
+S587,B站,针灸 体验,bili:BV1PUkmzPEmD,21.0,2026-12-12,去看看教员对针灸是什么态度，在这里吵没意义,neutral,insufficient,跑题闲聊,insufficient,0.27,0.44,neutral,True,
+S589,B站,脾胃虚弱 调理,bili:BV1jZ89zMEpR,9.0,2026-11-11,好像土水 偏上了点,neutral,insufficient,无实质内容,worthy,0.4609,0.44,neutral,False,FP
+S595,B站,脾胃虚弱 调理,bili:BV1aERnYXEyu,24.0,2025-03-28,他说了，对症就可以用，吃个馒头比喝药血糖还升得多,neutral,insufficient,无实质内容,worthy,0.5118,0.44,neutral,False,FP
+S599,B站,湿气重 怎么调理,bili:BV1ARNBeEEFv,4.0,2026-04-29,怎么调呀,neutral,worthy,咨询求助,insufficient,0.0343,0.44,neutral,False,FN
+S600,B站,湿气重 怎么调理,bili:BV1tcwTzXEqW,7.0,2026-11-19,湿气散，福气来,neutral,insufficient,无实质内容,insufficient,0.0144,0.44,neutral,True,
