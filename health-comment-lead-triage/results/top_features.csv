@@ -1,0 +1,51 @@
+﻿feature,coef,direction
+txt:word__我,1.702577961183561,worthy
+txt:word__膝盖,1.6968677021365681,worthy
+txt:word__吃,1.4552955418359066,worthy
+txt:word__吗,1.427061813280692,worthy
+txt:word__这是,1.3132687943535901,worthy
+txt:char__我,1.2553940345599097,worthy
+txt:char__治好,1.2159635388908099,worthy
+txt:word__失眠,1.203085413440415,worthy
+txt:word__起来,1.1903099955719982,worthy
+txt:word__治,1.136689926849164,worthy
+txt:word__疼,1.126044946251214,worthy
+txt:char__吗,1.1251299263441974,worthy
+txt:word__了,1.124557005543481,worthy
+txt:word__为啥,1.0683215926116865,worthy
+txt:word__能 不能,1.0657868813121087,worthy
+ctx:cat__topic_痛经 中医调理,1.0611829138084938,worthy
+txt:word__冥想,1.0541086712472634,worthy
+txt:word__去,1.0452759205494593,worthy
+txt:word__感觉,1.0379184384459474,worthy
+txt:word__我 的,1.037487947541836,worthy
+txt:word__不能,0.9904897093805802,worthy
+txt:char__治好了,0.9867234315011483,worthy
+txt:word__有没有,0.9796763696493056,worthy
+txt:word__时候,0.9717384182343349,worthy
+txt:word__医生,0.9575652403264788,worthy
+txt:word__你,-1.067981306602154,insufficient
+ctx:cat__topic_湿气重 怎么调理,-1.000578298754565,insufficient
+ctx:cat__topic_中医养生,-0.9888192482609809,insufficient
+txt:word__能治,-0.953898835852348,insufficient
+txt:word__打,-0.9469409290880371,insufficient
+txt:word__棒,-0.8655548618053712,insufficient
+ctx:cat__topic_推拿 颈椎,-0.8539427375794186,insufficient
+txt:word__上,-0.8427450424997677,insufficient
+txt:word__都,-0.840992781172443,insufficient
+txt:word__是,-0.8195811342806176,insufficient
+ctx:num__text_len,-0.8070935333749706,insufficient
+txt:word__毛病,-0.764452719720774,insufficient
+txt:word__王大夫,-0.7594921986993525,insufficient
+txt:word__这个 是,-0.7495955944272372,insufficient
+txt:word__棒 的,-0.737422919630535,insufficient
+txt:word__这么,-0.6973670849409503,insufficient
+txt:word__讲,-0.6966226941602119,insufficient
+txt:word__讲 的,-0.6713418244650753,insufficient
+txt:word__年,-0.6704671338324164,insufficient
+txt:word__脾,-0.6669631362553771,insufficient
+txt:char__意,-0.6658044661711442,insufficient
+txt:word__湿气,-0.662400997195729,insufficient
+txt:word__中药,-0.6556725884930412,insufficient
+txt:word__东西,-0.6507626502490647,insufficient
+txt:word__为,-0.6497093886226593,insufficient
