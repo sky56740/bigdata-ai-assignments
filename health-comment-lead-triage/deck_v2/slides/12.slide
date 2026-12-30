@@ -1,0 +1,47 @@
+<Slide style={{ width: 1280, height: 720, background: '#FFFFFF', padding: 0, position: 'relative', overflow: 'hidden' }}>
+  <Box style={{ position: 'absolute', top: 0, left: 0, width: 1280, height: 8, background: '#1E4FA8' }} />
+  <Box style={{ position: 'absolute', top: 32, left: 60, width: 1160 }}>
+    <Box style={{ flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' }}>
+      <Text style={{ fontSize: 15, color: '#1E4FA8', fontWeight: 'bold', letterSpacing: 1.5 }}>10 / 复现与协作</Text>
+      <Text style={{ fontSize: 13, color: '#5B6B80' }}>健康养生评论线索分诊 · 分类器建模与评测</Text>
+    </Box>
+    <Text style={{ fontSize: 30, color: '#1A2230', fontWeight: 'bold', marginTop: 6, lineHeight: 1.2 }}>一键复算、单人组 PR 留痕与答辩后修订</Text>
+    <Box style={{ height: 1, background: '#D6DCE5', marginTop: 10 }} />
+  </Box>
+
+  <Box style={{ position: 'absolute', top: 136, left: 60, width: 560 }}>
+    <Text style={{ fontSize: 18, color: '#0E3F8C', fontWeight: 'bold' }}>一键复现（随机种子 42）</Text>
+    <Box style={{ background: '#0E3F8C', borderRadius: 8, padding: '12px 16px', marginTop: 6 }}>
+      <Text style={{ fontSize: 15, color: '#FFFFFF', lineHeight: 1.65 }}>pip install pandas numpy scikit-learn jieba matplotlib joblib openpyxl</Text>
+      <Text style={{ fontSize: 15, color: '#FFFFFF', lineHeight: 1.65 }}>python scripts/run_eval.py --with-diagnostic</Text>
+      <Text style={{ fontSize: 15, color: '#FFFFFF', lineHeight: 1.65 }}>python scripts/spot_check.py</Text>
+      <Text style={{ fontSize: 15, color: '#FFFFFF', lineHeight: 1.65 }}>python blind_test/score_blind.py</Text>
+    </Box>
+    <Text style={{ fontSize: 16, color: '#1A2230', lineHeight: 1.55, marginTop: 8 }}>输出：metrics.json（全部指标与混淆矩阵）、test_predictions.csv、group_audit.csv、dev_cv_grid.csv、threshold_sensitivity.csv、模型 joblib 与全部图。数据卡 DATA_CARD.md、模型卡 MODEL_CARD.md、REFORMS 自查清单随仓库提交。</Text>
+    <Text style={{ fontSize: 18, color: '#0E3F8C', fontWeight: 'bold', marginTop: 10 }}>提交物清单（学习通压缩包）</Text>
+        <Text style={{ fontSize: 16, color: '#1A2230', lineHeight: 1.55 }}>① 源代码 + DATA_CARD.md + MODEL_CARD.md + README.md + 脱敏分析表与结果表</Text>
+    <Text style={{ fontSize: 16, color: '#1A2230', lineHeight: 1.55 }}>② 《评测与审计报告》PDF</Text>
+    <Text style={{ fontSize: 16, color: '#1A2230', lineHeight: 1.55 }}>③ 12 月 31 日汇报 PPT / PDF</Text>
+    <Text style={{ fontSize: 16, color: '#1A2230', lineHeight: 1.55 }}>④ 学习通文本框：仓库链接 + 答辩后修订 PR 链接</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', top: 136, left: 650, width: 570 }}>
+    <Text style={{ fontSize: 18, color: '#0E3F8C', fontWeight: 'bold' }}>GitHub 协作留痕（账号 sky56740，单人组）</Text>
+    <Box style={{ background: '#F7F9FC', border: '1px solid #D6DCE5', borderRadius: 8, padding: '11px 16px', marginTop: 6 }}>
+      <Text style={{ fontSize: 16, color: '#1A2230', lineHeight: 1.6 }}>Issue #1：防泄漏切分与数据卡（数据）</Text>
+      <Text style={{ fontSize: 16, color: '#1A2230', lineHeight: 1.6 }}>Issue #2：三档阶梯与阈值审计（建模）</Text>
+      <Text style={{ fontSize: 16, color: '#1A2230', lineHeight: 1.6 }}>Issue #3：盲测表单与错例归因（审计）</Text>
+      <Text style={{ fontSize: 16, color: '#1A2230', lineHeight: 1.6 }}>分支 <span style={{fontWeight: 'bold'}}>feat/group-split-v2</span> → PR #1 / #2 / #3</Text>
+      <Text style={{ fontSize: 16, color: '#1A2230', lineHeight: 1.6 }}>PR 下记录<span style={{fontWeight: 'bold'}}>自我复查与取舍理由</span>（例：为何放弃随机切分、为何阈值取 0.44 而非 0.5、为何点评单独审计）</Text>
+      <Text style={{ fontSize: 16, color: '#1A2230', lineHeight: 1.6 }}>12 月 31 日答辩后修订 PR 于 2027-01-01 18:00 前合入 main</Text>
+    </Box>
+    <Box style={{ background: '#FFF8E1', borderLeft: '4px solid #FFC107', borderRadius: 8, padding: '10px 14px', marginTop: 10 }}>
+      <Text style={{ fontSize: 15.5, color: '#5B4A00', lineHeight: 1.45 }}><span style={{fontWeight: 'bold'}}>答辩前待办：</span>①组员本人用 blind_test_form.html 重做 20 条盲测并替换记录与报告中该节数字；②填写姓名/学号/组号；③推送 GitHub 并建 Issue/PR；④核对仓库无 API Key、Cookie、原始用户名与大文件。</Text>
+    </Box>
+  </Box>
+
+  <Box style={{ position: 'absolute', bottom: 18, left: 60, width: 1160, flexDirection: 'row', justifyContent: 'space-between' }}>
+    <Text style={{ fontSize: 13, color: '#5B6B80' }}>大数据与人工智能 · 分类器建模与评测 · 2026-12-31</Text>
+    <Text style={{ fontSize: 14, color: '#1E4FA8', fontWeight: 'bold' }}>12</Text>
+  </Box>
+</Slide>

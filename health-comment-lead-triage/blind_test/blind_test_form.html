@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><title>评论线索分诊 20 条盲测记录表</title>
+<style>
+body{font-family:"Microsoft YaHei",sans-serif;background:#f4f6fa;color:#1a2230;margin:0;padding:24px}
+.wrap{max-width:860px;margin:0 auto;background:#fff;border-radius:12px;padding:26px 30px;box-shadow:0 4px 18px rgba(20,40,80,.08)}
+h1{font-size:22px;margin:0 0 6px;color:#0e3f8c}
+.sub{color:#5b6b80;font-size:14px;margin-bottom:16px}
+.card{background:#f7f9fc;border:1px solid #d6dce5;border-radius:10px;padding:16px 18px;margin:14px 0}
+.meta{color:#5b6b80;font-size:13px;margin-bottom:8px}
+.text{font-size:17px;line-height:1.6;white-space:pre-wrap}
+button{font-family:inherit;font-size:15px;border:none;border-radius:8px;padding:10px 18px;cursor:pointer}
+.primary{background:#1e4fa8;color:#fff}.primary:hover{background:#0e3f8c}
+.ghost{background:#e8edf5;color:#1a2230;margin-left:8px}
+.row{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+.hidden{display:none}
+.progress{color:#5b6b80;font-size:13px;float:right}
+.badge{display:inline-block;background:#fff3cd;color:#7a5c00;border-radius:6px;padding:2px 8px;font-size:13px;margin-left:6px}
+.result{font-size:16px;line-height:1.8}
+.small{font-size:13px;color:#5b6b80}
+.top{display:flex;justify-content:space-between;align-items:center}
+</style></head><body><div class="wrap">
+<h1>评论线索分诊 · 20 条匿名盲测</h1>
+<div class="sub">用途：记录“纯人工独立判断 → 看模型建议后复判”的真实耗时与结果。全程离线运行，不上传任何数据。真值不在页面中。</div>
+
+<div id="s0">
+  <div class="card">
+    <b>操作步骤</b>
+    <ol class="result">
+      <li>先填你的姓名（用于凭证），点击“开始第一轮”：逐条只看评论，判断它是否 <b>worthy（值得运营跟进）</b>。页面会自动记录每条耗时。</li>
+      <li>20 条判完后进入第二轮：页面会显示同一批评论和你刚才的判断，以及模型给出的 worthy 概率与建议；你可以“维持原判”或“改判”。</li>
+      <li>完成后点击“下载记录 CSV”，把文件保存为 <code>blind_test/组员盲测记录_姓名.csv</code> 交给组长汇总。请勿修改导出的时间戳。</li>
+    </ol>
+    <div class="meta">判定标准一句话：有具体症状/效果反馈、明确咨询、投诉风险、具体表扬 → worthy；纯情绪、玩梗、打卡、广告引流、知识搬运、泛泛而谈 → insufficient。</div>
+  </div>
+  <label>姓名：<input id="name" style="padding:8px;border:1px solid #c7d4e8;border-radius:6px;width:180px"></label>
+  <div class="row"><button class="primary" onclick="startA()">开始第一轮（纯人工判断）</button></div>
+</div>
+
+<div id="sA" class="hidden">
+  <div class="top"><b>第一轮 · 纯人工独立判断</b><span class="progress" id="pgA"></span></div>
+  <div class="card"><div class="meta" id="mA"></div><div class="text" id="tA"></div></div>
+  <div class="row">
+    <button class="primary" onclick="ansA('worthy')">worthy（值得跟进）</button>
+    <button class="ghost" style="margin-left:0" onclick="ansA('insufficient')">insufficient（信息不足）</button>
+  </div>
+</div>
+
+<div id="sB0" class="hidden">
+  <div class="card"><b>第一轮完成。</b><div class="result" id="sumA"></div></div>
+  <div class="row"><button class="primary" onclick="startB()">开始第二轮（查看模型建议后复判）</button></div>
+</div>
+
+<div id="sB" class="hidden">
+  <div class="top"><b>第二轮 · 看模型建议后复判</b><span class="progress" id="pgB"></span></div>
+  <div class="card">
+    <div class="meta" id="mB"></div>
+    <div class="text" id="tB"></div>
+    <div class="card" style="background:#fff;border-color:#c7d4e8;margin:12px 0 0" id="sugB"></div>
+  </div>
+  <div class="row">
+    <button class="primary" onclick="ansB(false)">维持我的原判（<span id="keepLbl"></span>）</button>
+    <button class="ghost" id="flipBtn" onclick="ansB(true)">改判为另一类</button>
+  </div>
+</div>
+
+<div id="sDone" class="hidden">
+  <div class="card"><b>记录完成，请下载并保存凭证。</b><div class="result" id="sumDone"></div>
+  <div class="small">下载的文件包含：姓名、每轮每条判断、每轮及每条的起止时间与耗时、是否改判。请保持原样提交。</div></div>
+  <div class="row"><button class="primary" onclick="download()">下载记录 CSV</button></div>
+</div>
+</div>
+<script>
+const ITEMS = [{"blind_id": "B01", "platform": "B站", "topic": "针灸 体验", "created_hour": 4.0, "created_weekday": 0.0, "text": "前几天还好好的，出去跟金总吃顿饭回来腰就不对劲了，我恨有钱人😭", "p": 0.2754, "label": "insufficient"}, {"blind_id": "B02", "platform": "B站", "topic": "湿气重 怎么调理", "created_hour": 12.0, "created_weekday": 5.0, "text": "贴多久比较好？", "p": 0.0422, "label": "insufficient"}, {"blind_id": "B03", "platform": "B站", "topic": "腰疼 中医", "created_hour": 17.0, "created_weekday": 1.0, "text": "啊哈哈哈，身子虚被全班同学都知道了，当真社死了", "p": 0.4103, "label": "insufficient"}, {"blind_id": "B04", "platform": "B站", "topic": "腰疼 中医", "created_hour": 1.0, "created_weekday": 2.0, "text": "是白芍，不是白术", "p": 0.0837, "label": "insufficient"}, {"blind_id": "B05", "platform": "B站", "topic": "湿气重 怎么调理", "created_hour": 3.0, "created_weekday": 6.0, "text": "腰背委中求。", "p": 0.0158, "label": "insufficient"}, {"blind_id": "B06", "platform": "B站", "topic": "气血不足 调理", "created_hour": 22.0, "created_weekday": 1.0, "text": "请问原教学视频在哪里？", "p": 0.7215, "label": "worthy"}, {"blind_id": "B07", "platform": "B站", "topic": "湿气重 怎么调理", "created_hour": 13.0, "created_weekday": 5.0, "text": "把你的身高体重还有想要瘦多少给客服说一下，让她给你推荐一下！", "p": 0.0809, "label": "insufficient"}, {"blind_id": "B08", "platform": "B站", "topic": "针灸 体验", "created_hour": 16.0, "created_weekday": 6.0, "text": "还好转户外可以不用天天坐着了", "p": 0.1663, "label": "insufficient"}, {"blind_id": "B09", "platform": "B站", "topic": "湿气重 怎么调理", "created_hour": 13.0, "created_weekday": 5.0, "text": "准备跟网恋女友见面了，一个月还来得及吗，我是真的需要减一下，但是我自己真的坚持不下来。", "p": 0.5494, "label": "worthy"}, {"blind_id": "B10", "platform": "B站", "topic": "失眠 中医", "created_hour": 14.0, "created_weekday": 5.0, "text": "可以对照症状自己拣药吃吗", "p": 0.6479, "label": "worthy"}, {"blind_id": "B11", "platform": "B站", "topic": "针灸 体验", "created_hour": 7.0, "created_weekday": 1.0, "text": "你这在中医针灸当中叫做粘针。意思就是往一个方向转针会把肌肉纤维和结缔组织裹在针上，导致针很难拔出来。这属于错误的手法", "p": 0.1822, "label": "insufficient"}, {"blind_id": "B12", "platform": "B站", "topic": "湿气重 怎么调理", "created_hour": 14.0, "created_weekday": 5.0, "text": "二陈丸 然后参苓白术丸 再党参红枣茶。可以吗？", "p": 0.2525, "label": "insufficient"}, {"blind_id": "B13", "platform": "B站", "topic": "湿气重 怎么调理", "created_hour": 0.0, "created_weekday": 6.0, "text": "戒凉食： 不吃凉，不喝凉，多喝姜枣茶（振奋阳气，胃火升起） 养阳：早睡早起，不熬夜（晚上阴气重） ，多晒太阳（特别晒后背，督脉是阳气之海，给身体充电）。身体变暖，食欲下降，不想吃油腻的食物，排便顺畅，身体自然调节 排水饮：苓桂术甘汤——茯苓（淡渗利湿，死水引导到膀胱排出），桂枝（温通经脉、像个小太阳，气化水液） ，白术（健脾、抽水），甘草（调和诸药） 精锐部队，打击体内湿气和顽固脂肪。", "p": 0.0224, "label": "insufficient"}, {"blind_id": "B14", "platform": "B站", "topic": "湿气重 怎么调理", "created_hour": 2.0, "created_weekday": 2.0, "text": "怎么调呀", "p": 0.0343, "label": "insufficient"}, {"blind_id": "B15", "platform": "B站", "topic": "气血不足 调理", "created_hour": 11.0, "created_weekday": 5.0, "text": "合谷穴+三阴交 艾灸 大补气血", "p": 0.0874, "label": "insufficient"}, {"blind_id": "B16", "platform": "B站", "topic": "中医养生", "created_hour": 11.0, "created_weekday": 2.0, "text": "我照做几天蒸苹果，把我困几十年的风寒感冒给治好了，谢谢分享", "p": 0.3427, "label": "insufficient"}, {"blind_id": "B17", "platform": "大众点评", "topic": "大众点评公开索引", "created_hour": NaN, "created_weekday": NaN, "text": "这是我人生中第一次体验针灸。【服务】这家店生意太好了,特别是周末,所以大家一定要提前预约,避免来了看不到。【环境】针灸在三楼上,一个房间里。很多床位但是都是有帘子的。【效果】痛倒是不痛,有一个医生,挺忙的,但是她非常专业。", "p": 0.9737, "label": "worthy"}, {"blind_id": "B18", "platform": "B站", "topic": "湿气重 怎么调理", "created_hour": 10.0, "created_weekday": 5.0, "text": "--本内容由 @英庭神风 大佬下凡召唤，热心市民@AI视频小助理闪现赶来 一、如何通过观察舌苔和症状来判断患者是否患有湿症，并提供了相应的治疗方法。同时，还介绍了白术和茯苓的作用。 00:01 - 舌苔厚、肚子大、大便粘稠是湿气盛的表现 00:37 - 白术可祛湿，茯苓可利水，两者合用可消除湿气 02:47 - 若胃痛，需去掉桂枝，加茯苓和白术以祛湿 二、中医处方中药物的剂量和使用方法，以及一些常见病的治疗方法。同时，还提到了误用处方可能带来的危险。 03:16 - 胃不舒服、小便不顺畅，可能是湿气引起的，需要换方子。 04:13 - 病人有湿，需要换方子，注意白术和茯苓的用量。 06:13 - 甘草干姜汤是一种简单实用的处方，可用于治疗胸阳不足引起的喉咙干燥和烦躁。 三、中药干姜和炙甘草的功效，以及如何使用它们来加强心肺功能和治疗病症，包括误汗、脚挛急抽筋、水肿等。 06:34 - 干姜是温热的好温性的药，能强肺阳，炙甘草能强心阳 07:31 - 甘草干姜汤能救逆，适用于误汗后肺津液不够的病人 08:51 - 月杯汤是治疗全身水肿的，配麻黄石膏，不可发汗，需注意使用 四、麻黄的使用方法和注意事项，以及桂枝汤和麻黄的搭配效果和适用范围，同时提到了月背汤的治疗效果和配伍方法。 09:49 - 麻黄不一定是发汗，要看配药方式 10:32 - 桂枝汤加麻黄可加速全身肌肉水分循环和血液循环，导致流汗 13:01 - 后面还需学习更多内容才能完全理解 五、中医中肺的属性，以及石膏作为一种寒凉的药物，能够治疗肺热和烦躁等症状。同时，视频也介绍了石膏的使用方法和注意事项。 13:09 - 肺在中医的观念里面是白色的好，主皮毛好，石膏也是白色白的。 14:18 - 石膏表面上看起来他是寒凉的药，实际上它是主管阳的所在，所以看起来好像石膏我们在发汗，实际上为什么这个月贝汤好，能够把那个所以这种排掉。 15:17 - 石膏可以念阳好，把阳收敛起来好，尤其是指肺热好。 实名羡慕up这溢出屏幕的才华 ，YYDS！快来一键三连吧", "p": 0.0, "label": "insufficient"}, {"blind_id": "B19", "platform": "B站", "topic": "腰疼 中医", "created_hour": 16.0, "created_weekday": 0.0, "text": "回复 @是酸的吗 :无效", "p": 0.1652, "label": "insufficient"}, {"blind_id": "B20", "platform": "B站", "topic": "中医养生", "created_hour": 2.0, "created_weekday": 0.0, "text": "我觉得山药苹果水可以治腹泻，吃完蒸苹果会便秘", "p": 0.4016, "label": "insufficient"}];
+const now = () => Date.now();
+let state = {name:"", A:{}, B:{}, order:[...Array(ITEMS.length).keys()], i:0, bOrder:[...Array(ITEMS.length).keys()], j:0, startedAt:null, roundAStart:null, roundAEnd:null, roundBStart:null, roundBEnd:null};
+for (let k=state.order.length-1;k>0;k--){const r=Math.floor(Math.random()*(k+1));[state.order[k],state.order[r]]=[state.order[r],state.order[k]];}
+const iso = ts => {const d=new Date(ts);const p=n=>String(n).padStart(2,'0');return d.getFullYear()+'-'+p(d.getMonth()+1)+'-'+p(d.getDate())+' '+p(d.getHours())+':'+p(d.getMinutes())+':'+p(d.getSeconds());};
+function show(id){document.querySelectorAll('.wrap > div').forEach(d=>d.classList.add('hidden'));document.getElementById(id).classList.remove('hidden');}
+function startA(){state.name=(document.getElementById('name').value||'').trim(); if(!state.name){alert('请先填写姓名');return;} state.roundAStart=now(); state.roundAEnd=null; state.startedAt=now(); state.i=0; state.A={}; show('sA'); renderA();}
+function renderA(){const idx=state.order[state.i]; const it=ITEMS[idx]; document.getElementById('mA').textContent='第 '+(state.i+1)+' / '+ITEMS.length+' 条 · 编号 '+it.blind_id+' · '+it.platform+' · '+it.topic; document.getElementById('tA').textContent=it.text; document.getElementById('pgA').textContent=(state.i+1)+' / '+ITEMS.length; state.A[it.blind_id]={label:null,start:now(),end:null};}
+function ansA(label){const idx=state.order[state.i]; const it=ITEMS[idx]; const rec=state.A[it.blind_id]; rec.label=label; rec.end=now(); state.i++; if(state.i<ITEMS.length){renderA();} else {state.roundAEnd=now(); const w=Object.values(state.A).filter(x=>x.label==='worthy').length; document.getElementById('sumA').innerHTML='第一轮共 '+ITEMS.length+' 条，判 worthy <b>'+w+'</b> 条、insufficient <b>'+(ITEMS.length-w)+'</b> 条；总耗时 <b>'+((state.roundAEnd-state.roundAStart)/1000).toFixed(1)+'</b> 秒（平均 '+((state.roundAEnd-state.roundAStart)/1000/ITEMS.length).toFixed(2)+' 秒/条）。'; show('sB0');}}
+function startB(){state.roundBStart=now(); state.j=0; state.B={}; show('sB'); renderB();}
+function renderB(){const idx=state.order[state.j]; const it=ITEMS[idx]; const prev=state.A[it.blind_id].label; document.getElementById('mB').textContent='第 '+(state.j+1)+' / '+ITEMS.length+' 条 · 编号 '+it.blind_id+' · 你第一轮的判断：'+prev; document.getElementById('tB').textContent=it.text; const pct=(it.p*100).toFixed(1); document.getElementById('sugB').innerHTML='<b>模型建议：</b>P(worthy)=<b>'+pct+'%</b>，倾向 <b>'+it.label+'</b><span class="badge">仅供参考，可改判</span>'; document.getElementById('keepLbl').textContent=prev; document.getElementById('flipBtn').style.display='inline-block'; document.getElementById('pgB').textContent=(state.j+1)+' / '+ITEMS.length; state.B[it.blind_id]={label:null,start:now(),end:null,prev:prev};}
+function ansB(flip){const idx=state.order[state.j]; const it=ITEMS[idx]; const prev=state.A[it.blind_id].label; const finalLabel=flip?(prev==='worthy'?'insufficient':'worthy'):prev; const rec=state.B[it.blind_id]; rec.label=finalLabel; rec.end=now(); state.j++; if(state.j<ITEMS.length){renderB();} else {state.roundBEnd=now(); const changed=Object.values(state.B).filter(x=>x.label!==x.prev).length; const acc=Object.values(state.B).filter(x=>x.label===ITEMS.find(t=>t.blind_id===x.blind_id)?.never).length; document.getElementById('sumDone').innerHTML='共 '+ITEMS.length+' 条，第二轮改判 <b>'+changed+'</b> 条；A 轮总耗时 <b>'+((state.roundAEnd-state.roundAStart)/1000).toFixed(1)+'</b> 秒，B 轮总耗时 <b>'+((state.roundBEnd-state.roundBStart)/1000).toFixed(1)+'</b> 秒。'; show('sDone');}}
+function csvCell(v){v=String(v==null?'':v); return '"'+v.replace(/"/g,'""')+'"';}
+function download(){const rows=[['blind_id','name','platform','text','roundA_label','A_start','A_end','A_seconds','model_prob','model_label','roundB_label','B_start','B_end','B_seconds','changed']];
+ for(const it of ITEMS){const a=state.A[it.blind_id], b=state.B[it.blind_id]; rows.push([it.blind_id,state.name,it.platform,it.text,a.label,iso(a.start),iso(a.end),((a.end-a.start)/1000).toFixed(2),it.p,it.label,b.label,iso(b.start),iso(b.end),((b.end-b.start)/1000).toFixed(2),(a.label!==b.label)?1:0]);}
+ const csv='\ufeff'+rows.map(r=>r.map(csvCell).join(',')).join('\r\n'); const blob=new Blob([csv],{type:'text/csv;charset=utf-8'});
+ const a=document.createElement('a'); a.href=URL.createObjectURL(blob); a.download='blind_test_'+state.name+'.csv'; a.click();
+ const meta=[['roundA_start',iso(state.roundAStart)],['roundA_end',iso(state.roundAEnd)],['roundA_seconds',((state.roundAEnd-state.roundAStart)/1000).toFixed(1)],['roundB_start',iso(state.roundBStart)],['roundB_end',iso(state.roundBEnd)],['roundB_seconds',((state.roundBEnd-state.roundBStart)/1000).toFixed(1)]];
+ const blob2=new Blob(['\ufeff'+meta.map(r=>r.map(csvCell).join(',')).join('\r\n')],{type:'text/csv;charset=utf-8'}); const a2=document.createElement('a'); a2.href=URL.createObjectURL(blob2); a2.download='blind_test_'+state.name+'_session.csv'; a2.click();}
+</script></body></html>

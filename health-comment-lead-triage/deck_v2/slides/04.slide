@@ -1,0 +1,47 @@
+<Slide style={{ width: 1280, height: 720, background: '#FFFFFF', padding: 0, position: 'relative', overflow: 'hidden' }}>
+  <Box style={{ position: 'absolute', top: 0, left: 0, width: 1280, height: 8, background: '#1E4FA8' }} />
+  <Box style={{ position: 'absolute', top: 32, left: 60, width: 1160 }}>
+    <Box style={{ flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' }}>
+      <Text style={{ fontSize: 15, color: '#1E4FA8', fontWeight: 'bold', letterSpacing: 1.5 }}>02 / 数据卡与零泄漏</Text>
+      <Text style={{ fontSize: 13, color: '#5B6B80' }}>健康养生评论线索分诊 · 分类器建模与评测</Text>
+    </Box>
+    <Text style={{ fontSize: 30, color: '#1A2230', fontWeight: 'bold', marginTop: 6, lineHeight: 1.2 }}>600 条公开评论：每个入模字段在预测那一刻都拿得到</Text>
+    <Box style={{ height: 1, background: '#D6DCE5', marginTop: 10 }} />
+  </Box>
+
+  <Box style={{ position: 'absolute', top: 138, left: 60, width: 520 }}>
+    <Text style={{ fontSize: 19, color: '#0E3F8C', fontWeight: 'bold' }}>来源与清洗（DATA_CARD）</Text>
+    <Text style={{ fontSize: 17, color: '#1A2230', lineHeight: 1.55, marginTop: 6 }}><span style={{fontWeight: 'bold'}}>B 站</span>：150 个中医养生视频（13 组检索词：失眠/脾胃虚/湿气重/颈椎/腰疼/艾灸/针灸/气血/痛经/肝郁…）公开评论 880 条（2018-02-10 至 2026-12-23）。
+<span style={{fontWeight: 'bold'}}>大众点评</span>：8 家中医馆/门诊公开索引评论 38 条。</Text>
+    <Box style={{ background: '#F0F5FC', borderRadius: 8, padding: '10px 14px', marginTop: 10 }}>
+      <Text style={{ fontSize: 17, color: '#1A2230', lineHeight: 1.6 }}>原始 <span style={{fontWeight: 'bold'}}>918</span> → 清洗去重 <span style={{fontWeight: 'bold'}}>843</span>（B 站 805 + 点评 38）→ 长度分层抽取 <span style={{fontWeight: 'bold'}}>600</span>
+剔除：B 站 &lt;4 字 50 条、标准化文本重复 20 条、纯 @ 模板 5 条
+训练 <span style={{fontWeight: 'bold'}}>404</span>（B 站 383 + 点评 21）｜测试 <span style={{fontWeight: 'bold'}}>196</span>（B 站 179 + 点评 17）</Text>
+    </Box>
+    <Text style={{ fontSize: 17, color: '#1A2230', lineHeight: 1.5, marginTop: 10 }}><span style={{fontWeight: 'bold'}}>脱敏</span>：删除用户名/ID/链接，样本编号 S001–S600 随机重排；只留日期/小时/星期；手机号/微信号扫描命中 0。含用户名的原始表只留本地。</Text>
+    <Text style={{ fontSize: 17, color: '#1A2230', lineHeight: 1.5, marginTop: 8 }}><span style={{fontWeight: 'bold'}}>标签质量</span>：通用模型预标 600 + 逐条复核 225（37.5%）；预标 vs 终标一致：情感 86.2%（κ 0.752）、线索 80.0%（κ 0.555）、线索类型 65.8%（κ 0.560）。</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', top: 128, left: 615, width: 605 }}>
+    <Text style={{ fontSize: 19, color: '#0E3F8C', fontWeight: 'bold' }}>字段 × 获取时间点（防目标泄漏核心表）</Text>
+    <Box style={{ marginTop: 8, border: '1px solid #D6DCE5', borderRadius: 8, overflow: 'hidden' }}>
+      <Box style={{ flexDirection: 'row', background: '#EAF1FB', borderBottom: '1px solid #D6DCE5', alignItems: 'center' }}><Box style={{ width: 180, padding: '7px 10px', justifyContent: 'center' }}><Text style={{ fontSize: 16, color: '#1A2230', lineHeight: 1.35 }}>字段</Text></Box><Box style={{ width: 150, padding: '7px 10px', justifyContent: 'center' }}><Text style={{ fontSize: 16, color: '#1A2230', lineHeight: 1.35 }}>角色</Text></Box><Box style={{ width: 270, padding: '7px 10px', justifyContent: 'center' }}><Text style={{ fontSize: 16, color: '#1A2230', lineHeight: 1.35 }}>预测时刻</Text></Box></Box>
+      <Box style={{ flexDirection: 'row', background: '#F7F9FC', borderBottom: '1px solid #D6DCE5', alignItems: 'center' }}><Box style={{ width: 180, padding: '10px 10px', justifyContent: 'center' }}><Text style={{ fontSize: 16, color: '#1A2230', lineHeight: 1.35 }}>text</Text></Box><Box style={{ width: 150, padding: '10px 10px', justifyContent: 'center' }}><Text style={{ fontSize: 16, color: '#1A2230', lineHeight: 1.35 }}>X 文本</Text></Box><Box style={{ width: 270, padding: '10px 10px', justifyContent: 'center' }}><Text style={{ fontSize: 16, color: '#1A2230', lineHeight: 1.35 }}>发布即得 · 入模 TF-IDF</Text></Box></Box>
+      <Box style={{ flexDirection: 'row', background: '#F7F9FC', borderBottom: '1px solid #D6DCE5', alignItems: 'center' }}><Box style={{ width: 180, padding: '10px 10px', justifyContent: 'center' }}><Text style={{ fontSize: 16, color: '#1A2230', lineHeight: 1.35 }}>platform / topic / 时段</Text></Box><Box style={{ width: 150, padding: '10px 10px', justifyContent: 'center' }}><Text style={{ fontSize: 16, color: '#1A2230', lineHeight: 1.35 }}>X 上下文</Text></Box><Box style={{ width: 270, padding: '10px 10px', justifyContent: 'center' }}><Text style={{ fontSize: 16, color: '#1A2230', lineHeight: 1.35 }}>发布即得 · OneHot 入模</Text></Box></Box>
+      <Box style={{ flexDirection: 'row', background: '#F7F9FC', borderBottom: '1px solid #D6DCE5', alignItems: 'center' }}><Box style={{ width: 180, padding: '10px 10px', justifyContent: 'center' }}><Text style={{ fontSize: 16, color: '#1A2230', lineHeight: 1.35 }}>长度/标点/表情计数</Text></Box><Box style={{ width: 150, padding: '10px 10px', justifyContent: 'center' }}><Text style={{ fontSize: 16, color: '#1A2230', lineHeight: 1.35 }}>X 结构</Text></Box><Box style={{ width: 270, padding: '10px 10px', justifyContent: 'center' }}><Text style={{ fontSize: 16, color: '#1A2230', lineHeight: 1.35 }}>只依赖正文 · 入模</Text></Box></Box>
+      <Box style={{ flexDirection: 'row', background: '#F7F9FC', borderBottom: '1px solid #D6DCE5', alignItems: 'center' }}><Box style={{ width: 180, padding: '10px 10px', justifyContent: 'center' }}><Text style={{ fontSize: 16, color: '#1A2230', lineHeight: 1.35 }}>video_play 播放量</Text></Box><Box style={{ width: 150, padding: '10px 10px', justifyContent: 'center' }}><Text style={{ fontSize: 16, color: '#1A2230', lineHeight: 1.35 }}>发布后结果</Text></Box><Box style={{ width: 270, padding: '10px 10px', justifyContent: 'center' }}><Text style={{ fontSize: 16, color: '#1A2230', lineHeight: 1.35 }}>禁止入模 · 仅审计分层</Text></Box></Box>
+      <Box style={{ flexDirection: 'row', background: '#F7F9FC', borderBottom: '1px solid #D6DCE5', alignItems: 'center' }}><Box style={{ width: 180, padding: '10px 10px', justifyContent: 'center' }}><Text style={{ fontSize: 16, color: '#1A2230', lineHeight: 1.35 }}>like_count 点赞</Text></Box><Box style={{ width: 150, padding: '10px 10px', justifyContent: 'center' }}><Text style={{ fontSize: 16, color: '#1A2230', lineHeight: 1.35 }}>发布后结果</Text></Box><Box style={{ width: 270, padding: '10px 10px', justifyContent: 'center' }}><Text style={{ fontSize: 16, color: '#1A2230', lineHeight: 1.35 }}>未入公开表/未打标/未入模</Text></Box></Box>
+      <Box style={{ flexDirection: 'row', background: '#F7F9FC', borderBottom: '1px solid #D6DCE5', alignItems: 'center' }}><Box style={{ width: 180, padding: '10px 10px', justifyContent: 'center' }}><Text style={{ fontSize: 16, color: '#1A2230', lineHeight: 1.35 }}>group_id / bvid</Text></Box><Box style={{ width: 150, padding: '10px 10px', justifyContent: 'center' }}><Text style={{ fontSize: 16, color: '#1A2230', lineHeight: 1.35 }}>切分溯源</Text></Box><Box style={{ width: 270, padding: '10px 10px', justifyContent: 'center' }}><Text style={{ fontSize: 16, color: '#1A2230', lineHeight: 1.35 }}>不入模 · 按组切分</Text></Box></Box>
+      <Box style={{ flexDirection: 'row', background: '#F7F9FC', borderBottom: '1px solid #D6DCE5', alignItems: 'center' }}><Box style={{ width: 180, padding: '10px 10px', justifyContent: 'center' }}><Text style={{ fontSize: 16, color: '#1A2230', lineHeight: 1.35 }}>lead / sentiment</Text></Box><Box style={{ width: 150, padding: '10px 10px', justifyContent: 'center' }}><Text style={{ fontSize: 16, color: '#1A2230', lineHeight: 1.35 }}>y 标签</Text></Box><Box style={{ width: 270, padding: '10px 10px', justifyContent: 'center' }}><Text style={{ fontSize: 16, color: '#1A2230', lineHeight: 1.35 }}>内容标注所得，非互动结果</Text></Box></Box>
+    </Box>
+    <Box style={{ background: '#FFF8E1', borderLeft: '4px solid #FFC107', borderRadius: 6, padding: '8px 14px', marginTop: 8 }}>
+      <Text style={{ fontSize: 15, color: '#5B4A00', lineHeight: 1.4 }}>零泄漏核查：点赞/播放/收藏/转发/评论数 <span style={{fontWeight: 'bold'}}>不在任何 X 列</span>；标签也不是由播放量阈值推导，而是按内容规范人工判断。</Text>
+    </Box>
+    <Text style={{ fontSize: 15, color: '#4A5568', lineHeight: 1.45, marginTop: 6 }}>已知偏差：B 站 93.7%；点评仅 38 条且 96.4% worthy；仅采公开可见评论，未采账号历史与水军。</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', bottom: 18, left: 60, width: 1160, flexDirection: 'row', justifyContent: 'space-between' }}>
+    <Text style={{ fontSize: 13, color: '#5B6B80' }}>大数据与人工智能 · 分类器建模与评测 · 2026-12-31</Text>
+    <Text style={{ fontSize: 14, color: '#1E4FA8', fontWeight: 'bold' }}>4</Text>
+  </Box>
+</Slide>

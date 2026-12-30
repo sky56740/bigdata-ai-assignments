@@ -1,0 +1,21 @@
+﻿blind_id,roundA_label,roundA_reason
+B01,insufficient,玩梗情绪，无具体症状细节或诉求
+B02,worthy,具体用法咨询：贴多久
+B03,insufficient,自嘲玩笑，无有效信息
+B04,insufficient,术语纠错，非体验或诉求
+B05,insufficient,穴位口诀搬运，无实质
+B06,insufficient,问原视频出处，与健康线索无关
+B07,insufficient,引导找客服，广告引流
+B08,insufficient,闲聊改变通勤方式，无线索
+B09,worthy,明确减重目标与时间限制，求助
+B10,worthy,能否按症状自行拣药的安全性咨询
+B11,insufficient,针灸手法的知识争论，非个人线索
+B12,worthy,具体用药组合咨询
+B13,insufficient,养生知识长文搬运，无个人诉求
+B14,worthy,直接咨询“怎么调”，有明确调理诉求
+B15,insufficient,穴位偏方搬运，无体验
+B16,worthy,具体做法与长期症状好转反馈
+B17,worthy,具体到服务、环境、效果与医生技术的体验
+B18,insufficient,视频内容 AI 摘要搬运
+B19,insufficient,仅“无效”两字，缺少细节
+B20,worthy,具体食疗体验与正反效果反馈

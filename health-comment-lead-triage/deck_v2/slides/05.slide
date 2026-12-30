@@ -1,0 +1,54 @@
+<Slide style={{ width: 1280, height: 720, background: '#FFFFFF', padding: 0, position: 'relative', overflow: 'hidden' }}>
+  <Box style={{ position: 'absolute', top: 0, left: 0, width: 1280, height: 8, background: '#1E4FA8' }} />
+  <Box style={{ position: 'absolute', top: 32, left: 60, width: 1160 }}>
+    <Box style={{ flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' }}>
+      <Text style={{ fontSize: 15, color: '#1E4FA8', fontWeight: 'bold', letterSpacing: 1.5 }}>03 / 防泄漏切分</Text>
+      <Text style={{ fontSize: 13, color: '#5B6B80' }}>健康养生评论线索分诊 · 分类器建模与评测</Text>
+    </Box>
+    <Text style={{ fontSize: 30, color: '#1A2230', fontWeight: 'bold', marginTop: 6, lineHeight: 1.2 }}>按视频 / 商户分组切分：换一个视频，模型还灵不灵？</Text>
+    <Box style={{ height: 1, background: '#D6DCE5', marginTop: 10 }} />
+  </Box>
+
+  <Box style={{ position: 'absolute', top: 140, left: 60, width: 560 }}>
+    <Text style={{ fontSize: 19, color: '#0E3F8C', fontWeight: 'bold' }}>切分协议（开发与锁死严格隔离）</Text>
+    <Box style={{ background: '#F7F9FC', border: '1px solid #D6DCE5', borderRadius: 8, padding: '12px 16px', marginTop: 8 }}>
+      <Text style={{ fontSize: 18, color: '#1A2230', lineHeight: 1.65 }}>1. 分组 = B 站视频 BV 号（139 组）或 点评商户（8 组），共 <span style={{fontWeight: 'bold'}}>147 组</span>
+2. <span style={{fontWeight: 'bold'}}>GroupShuffleSplit</span>，test=0.30，seed=42
+3. 训练 <span style={{fontWeight: 'bold'}}>404</span> 条（102 组，worthy 35.9%）
+4. 锁死测试 <span style={{fontWeight: 'bold'}}>196</span> 条（45 组，worthy 35.7%）
+5. 组重叠 <span style={{fontWeight: 'bold'}}>0</span>；跨切分重复文本 <span style={{fontWeight: 'bold'}}>0</span></Text>
+    </Box>
+    <Text style={{ fontSize: 19, color: '#0E3F8C', fontWeight: 'bold', marginTop: 14 }}>开发阶段只做两件事（不读测试标签）</Text>
+    <Text style={{ fontSize: 17, color: '#1A2230', lineHeight: 1.55, marginTop: 4 }}>· 训练集 5 折 <span style={{fontWeight: 'bold'}}>StratifiedGroupKFold</span> 选模型族/超参（TF-IDF 词表、Scaler 只在训练折内拟合）
+· 训练集 OOF 概率上选阈值（2·FN + 1·FP 最小），冻结后再评测试一次</Text>
+    <Box style={{ background: '#FFEBEE', borderLeft: '4px solid #D9534F', borderRadius: 6, padding: '10px 14px', marginTop: 10 }}>
+      <Text style={{ fontSize: 17, color: '#7A1F1A', lineHeight: 1.45 }}><span style={{fontWeight: 'bold'}}>为什么放弃初版随机切分：</span>初版把同一视频下的评论随机打散，等于模型“见过这个视频的说话风格”；分组切分测试更接近上线时面对新视频/新商户的场景。</Text>
+    </Box>
+  </Box>
+
+  <Box style={{ position: 'absolute', top: 140, left: 650, width: 570 }}>
+    <Text style={{ fontSize: 19, color: '#0E3F8C', fontWeight: 'bold' }}>诚实的诊断对照（不参与选型）</Text>
+    <Box style={{ flexDirection: 'row', gap: 12, marginTop: 10 }}>
+      <Box style={{ flex: 1, background: '#F0F5FC', borderRadius: 8, padding: '14px 16px' }}>
+        <Text style={{ fontSize: 15, color: '#5B6B80' }}>同一配置 · 随机分层切分</Text>
+        <Text style={{ fontSize: 38, color: '#1E4FA8', fontWeight: 'bold', marginTop: 4 }}>0.737</Text>
+        <Text style={{ fontSize: 15, color: '#334155' }}>Macro-F1（420 / 180）</Text>
+      </Box>
+      <Box style={{ flex: 1, background: '#EAF1FB', borderRadius: 8, padding: '14px 16px' }}>
+        <Text style={{ fontSize: 15, color: '#5B6B80' }}>同一配置 · 分组切分（最终）</Text>
+        <Text style={{ fontSize: 38, color: '#0E3F8C', fontWeight: 'bold', marginTop: 4 }}>0.755</Text>
+        <Text style={{ fontSize: 15, color: '#334155' }}>Macro-F1（404 / 196）</Text>
+      </Box>
+    </Box>
+    <Text style={{ fontSize: 17, color: '#1A2230', lineHeight: 1.55, marginTop: 10 }}>本数据中随机切分<span style={{fontWeight: 'bold'}}>并未高估</span>（差 −0.018，落在 196 条样本的噪声范围内，95% CI 约 ±0.06）。我们仍采用分组切分：不是因为它“分更低”，而是因为它对应真实的泛化问题——“换一个视频/商户还能不能用”。</Text>
+    <Text style={{ fontSize: 19, color: '#0E3F8C', fontWeight: 'bold', marginTop: 14 }}>评测口径与不确定性</Text>
+    <Text style={{ fontSize: 17, color: '#1A2230', lineHeight: 1.55, marginTop: 4 }}>· 196 条测试样本，1 条样本 ≈ 0.5–1 个百分点；本报告不把 &lt;0.03 的差异称为“显著提升”
+· 训练集 5 折 CV Macro-F1：仅上下文 0.678±0.055，上下文+文本 0.721±0.065
+· 测试集 Bootstrap 95% CI：最终模型 Macro-F1 [0.687, 0.816]</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', bottom: 18, left: 60, width: 1160, flexDirection: 'row', justifyContent: 'space-between' }}>
+    <Text style={{ fontSize: 13, color: '#5B6B80' }}>大数据与人工智能 · 分类器建模与评测 · 2026-12-31</Text>
+    <Text style={{ fontSize: 14, color: '#1E4FA8', fontWeight: 'bold' }}>5</Text>
+  </Box>
+</Slide>

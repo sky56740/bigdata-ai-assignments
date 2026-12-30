@@ -1,0 +1,50 @@
+<Slide style={{ width: 1280, height: 720, background: '#FFFFFF', padding: 0, position: 'relative', overflow: 'hidden' }}>
+  <Box style={{ position: 'absolute', top: 0, left: 0, width: 1280, height: 8, background: '#1E4FA8' }} />
+  <Box style={{ position: 'absolute', top: 32, left: 60, width: 1160 }}>
+    <Box style={{ flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' }}>
+      <Text style={{ fontSize: 15, color: '#1E4FA8', fontWeight: 'bold', letterSpacing: 1.5 }}>08 / 20 条匿名盲测</Text>
+      <Text style={{ fontSize: 13, color: '#5B6B80' }}>健康养生评论线索分诊 · 分类器建模与评测</Text>
+    </Box>
+    <Text style={{ fontSize: 30, color: '#1A2230', fontWeight: 'bold', marginTop: 6, lineHeight: 1.2 }}>人工 90% vs 模型 60%：辅助没有提升准确率，但 6 次挡住了模型错误</Text>
+    <Box style={{ height: 1, background: '#D6DCE5', marginTop: 10 }} />
+  </Box>
+
+  <Box style={{ position: 'absolute', top: 136, left: 60, width: 350, gap: 12 }}>
+    <Box style={{ background: '#F0F5FC', borderRadius: 10, padding: '16px 20px' }}>
+      <Text style={{ fontSize: 15, color: '#5B6B80' }}>纯人工 A（先盲判）</Text>
+      <Text style={{ fontSize: 48, color: '#0E3F8C', fontWeight: 'bold' }}>90.0%</Text>
+      <Text style={{ fontSize: 16, color: '#334155' }}>18/20 · 总耗时 10 秒</Text>
+    </Box>
+    <Box style={{ background: '#F7F9FC', borderRadius: 10, padding: '16px 20px' }}>
+      <Text style={{ fontSize: 15, color: '#5B6B80' }}>模型单独（阈值 0.44）</Text>
+      <Text style={{ fontSize: 48, color: '#D9534F', fontWeight: 'bold' }}>60.0%</Text>
+      <Text style={{ fontSize: 16, color: '#334155' }}>12/20 · 其中 6 次人工驳回</Text>
+    </Box>
+    <Box style={{ background: '#EAF1FB', borderRadius: 10, padding: '16px 20px' }}>
+      <Text style={{ fontSize: 15, color: '#5B6B80' }}>模型辅助 B（看建议后复判）</Text>
+      <Text style={{ fontSize: 48, color: '#1E4FA8', fontWeight: 'bold' }}>90.0%</Text>
+      <Text style={{ fontSize: 16, color: '#334155' }}>18/20 · 0 次改判 · 0 次盲信</Text>
+    </Box>
+  </Box>
+
+  <Box style={{ position: 'absolute', top: 136, left: 440, width: 780 }}>
+    <Text style={{ fontSize: 18, color: '#0E3F8C', fontWeight: 'bold' }}>典型个案：人工纠偏 &amp; 人机同错</Text>
+    <Box style={{ background: '#FFFFFF', border: '1px solid #C7D4E8', borderRadius: 8, padding: '12px 16px', marginTop: 8 }}>
+      <Text style={{ fontSize: 16, color: '#1A2230', lineHeight: 1.55 }}><span style={{ color: '#1E4FA8' }}>B02（人工纠偏）</span>“贴多久比较好？” 模型 P=0.04 判 insufficient；人工识别为具体用法咨询，维持 worthy（真值 worthy）。
+<span style={{ color: '#1E4FA8' }}>B20（人工纠偏）</span>“我觉得山药苹果水可以治腹泻，吃完蒸苹果会便秘” 模型 P=0.40；人工看出口服食材+正反效果，维持 worthy（真值 worthy）。
+<span style={{ color: '#D9534F' }}>B06（驳回模型）</span>“请问原教学视频在哪里？” 模型 P=0.72 判 worthy；人工坚持问出处非健康线索，判 insufficient（真值 insufficient）。</Text>
+    </Box>
+    <Box style={{ background: '#FFEBEE', borderLeft: '4px solid #D9534F', borderRadius: 8, padding: '12px 16px', marginTop: 10 }}>
+      <Text style={{ fontSize: 16, color: '#1A2230', lineHeight: 1.55 }}><span style={{ color: '#B03A2E' }}>B01（人机同错）</span>“前几天还好好的，出去跟金总吃顿饭回来腰就不对劲了，我恨有钱人…” 人工和模型都判 insufficient，真值 worthy：玩梗语气掩盖了“突发腰痛”。
+<span style={{ color: '#B03A2E' }}>B13（人机同错）</span>长篇养生方案被判 worthy：规范里“详细可操作方案算不算线索”没有写明，需统一标注口径。</Text>
+    </Box>
+    <Box style={{ background: '#FFF8E1', borderRadius: 8, padding: '10px 14px', marginTop: 10 }}>
+      <Text style={{ fontSize: 14.5, color: '#5B4A00', lineHeight: 1.45 }}><span style={{fontWeight: 'bold'}}>执行声明：</span>本轮 20 条由 AI 标注助手按“先盲判、后看建议”流程执行并记录系统时间（单轮约 10 秒），<span style={{fontWeight: 'bold'}}>非组员本人手写凭证</span>；提交前组员须用 <span style={{fontFamily: 'Consolas, monospace', color: '#0E3F8C'}}>blind_test_form.html</span> 亲自重做并替换记录（详见报告第 8 节）。</Text>
+    </Box>
+  </Box>
+
+  <Box style={{ position: 'absolute', bottom: 18, left: 60, width: 1160, flexDirection: 'row', justifyContent: 'space-between' }}>
+    <Text style={{ fontSize: 13, color: '#5B6B80' }}>大数据与人工智能 · 分类器建模与评测 · 2026-12-31</Text>
+    <Text style={{ fontSize: 14, color: '#1E4FA8', fontWeight: 'bold' }}>10</Text>
+  </Box>
+</Slide>

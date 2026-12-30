@@ -1,0 +1,11 @@
+<Slide style={{ width: 1280, height: 720, background: '#0E3F8C', padding: 0, position: 'relative', overflow: 'hidden' }}>
+  <Box style={{ position: 'absolute', top: 0, left: 0, width: 1280, height: 10, background: '#3D7BD9' }} />
+  <Box style={{ position: 'absolute', top: 170, left: 90, width: 1100 }}>
+    <Text style={{ fontSize: 18, color: '#9DBBF0', letterSpacing: 2 }}>大数据与人工智能 · 分类器建模与评测</Text>
+    <Text style={{ fontSize: 56, color: '#FFFFFF', fontWeight: 'bold', marginTop: 14 }}>谢谢，欢迎提问</Text>
+    <Box style={{ width: 110, height: 5, background: '#FFC107', marginTop: 24 }} />
+    <Text style={{ fontSize: 22, color: '#D9E5FA', lineHeight: 1.65, marginTop: 24 }}>三句话复盘：分组切分防泄漏；文本特征有增益但有限；
+短评论与低体量视频的系统性漏报，必须用人工兜底与专项补样解决。</Text>
+    <Text style={{ fontSize: 18, color: '#9DBBF0', marginTop: 40 }}>GitHub：github.com/sky56740 ｜ 报告 PDF · DATA_CARD · MODEL_CARD 均在仓库</Text>
+  </Box>
+</Slide>
