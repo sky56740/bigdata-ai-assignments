@@ -1,0 +1,21 @@
+﻿blind_id,roundB_label,changed_vs_A,note
+B01,insufficient,0,模型同判
+B02,worthy,0,模型判 insuff（0.04）；仍认为“贴多久”属具体用法咨询，不采纳模型
+B03,insufficient,0,模型同判
+B04,insufficient,0,模型同判
+B05,insufficient,0,模型同判
+B06,insufficient,0,模型判 worthy（0.72）；问原视频出处不等于健康线索，维持原判
+B07,insufficient,0,模型同判
+B08,insufficient,0,模型同判
+B09,worthy,0,模型同判
+B10,worthy,0,模型同判
+B11,insufficient,0,模型同判
+B12,worthy,0,模型判 insuff（0.25）；具体联合用药是否可吃属咨询，维持 worthy
+B13,insufficient,0,模型同判
+B14,worthy,0,模型判 insuff（0.03）；“怎么调”属问调理方法，维持 worthy
+B15,insufficient,0,模型同判
+B16,worthy,0,模型判 insuff（0.34）；具体做法+几十年症状好转属效果反馈，维持 worthy
+B17,worthy,0,模型同判
+B18,insufficient,0,模型同判
+B19,insufficient,0,模型同判
+B20,worthy,0,模型判 insuff（0.40）；具体食疗与排便反应属体验反馈，维持 worthy

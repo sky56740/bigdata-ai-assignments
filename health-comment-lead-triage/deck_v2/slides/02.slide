@@ -1,0 +1,47 @@
+<Slide style={{ width: 1280, height: 720, background: '#FFFFFF', padding: 0, position: 'relative', overflow: 'hidden' }}>
+  <Box style={{ position: 'absolute', top: 0, left: 0, width: 1280, height: 8, background: '#1E4FA8' }} />
+  <Box style={{ position: 'absolute', top: 32, left: 60, width: 1160 }}>
+    <Box style={{ flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' }}>
+      <Text style={{ fontSize: 15, color: '#1E4FA8', fontWeight: 'bold', letterSpacing: 1.5 }}>00 / 核心结论</Text>
+      <Text style={{ fontSize: 13, color: '#5B6B80' }}>健康养生评论线索分诊 · 分类器建模与评测</Text>
+    </Box>
+    <Text style={{ fontSize: 30, color: '#1A2230', fontWeight: 'bold', marginTop: 6, lineHeight: 1.2 }}>一页结论：分组切分、三档对照、审计与盲测</Text>
+    <Box style={{ height: 1, background: '#D6DCE5', marginTop: 10 }} />
+  </Box>
+
+  <Box style={{ position: 'absolute', top: 132, left: 60, width: 1160, flexDirection: 'row', gap: 14 }}>
+    {[
+      ['0.391 → 0.755', '多数类 → 上下文+文本', 'Macro-F1（n=196）', '#1E4FA8'],
+      ['+0.166', '仅上下文 0.589 → 文本 0.755', '文本是主要增益来源', '#1E4FA8'],
+      ['45 / 63 / 70', 'TP / 预测worthy / 真实worthy', 'P 0.714、R 0.643', '#0E3F8C'],
+      ['2 : 1', '漏报 : 误报 代价比', '训练集 OOF 选阈值 0.44', '#0E3F8C'],
+    ].map(([n, t, d, c]) => (
+      <Box style={{ flex: 1, background: '#F0F5FC', borderTop: '4px solid ' + c, borderRadius: 8, padding: '12px 16px' }}>
+        <Text style={{ fontSize: 36, color: c, fontWeight: 'bold' }}>{n}</Text>
+        <Text style={{ fontSize: 19, color: '#1A2230', fontWeight: 'bold', marginTop: 4 }}>{t}</Text>
+        <Text style={{ fontSize: 15, color: '#4A5568', marginTop: 6 }}>{d}</Text>
+      </Box>
+    ))}
+  </Box>
+
+  <Box style={{ position: 'absolute', top: 296, left: 60, width: 1160, gap: 10 }}>
+    <Box style={{ background: '#FFFFFF', border: '1px solid #C7D4E8', borderLeft: '5px solid #1E4FA8', borderRadius: 8, padding: '12px 18px' }}>
+      <Text style={{ fontSize: 18, color: '#1A2230', lineHeight: 1.45 }}><span style={{ fontWeight: 'bold', color: '#0E3F8C' }}>切分：</span>按视频 BV 号 / 点评商户分组（147 组），训练 404 条（102 组）、锁死测试 196 条（45 组）。组重叠 0、跨切分重复文本 0；测试集只评一次。</Text>
+    </Box>
+    <Box style={{ background: '#FFFFFF', border: '1px solid #C7D4E8', borderLeft: '5px solid #D9534F', borderRadius: 8, padding: '12px 18px' }}>
+      <Text style={{ fontSize: 18, color: '#1A2230', lineHeight: 1.45 }}><span style={{ fontWeight: 'bold', color: '#D9534F' }}>审计：</span>系统性漏报集中在短评论（FNR 57.9% vs 27.5%）与低播放视频（60.0% vs 41.0%）；43 条错例全部逐条归因；点评只有 17 条测试且仅 1 条负例，不能下平台结论。</Text>
+    </Box>
+    <Box style={{ background: '#FFFFFF', border: '1px solid #C7D4E8', borderLeft: '5px solid #FFC107', borderRadius: 8, padding: '12px 18px' }}>
+      <Text style={{ fontSize: 18, color: '#1A2230', lineHeight: 1.45 }}><span style={{ fontWeight: 'bold', color: '#8A6D00' }}>盲测：</span>纯人工 90%（18/20）vs 模型单独 60%（12/20）；辅助后仍 90%，0 次被带偏、6 次驳回模型错误；2 条人机同错暴露标注边界（执行者声明见第 10 页）。</Text>
+    </Box>
+  </Box>
+
+  <Box style={{ position: 'absolute', bottom: 58, left: 60, width: 1160, background: '#0E3F8C', borderRadius: 8, padding: '10px 20px' }}>
+    <Text style={{ fontSize: 19, color: '#FFFFFF', lineHeight: 1.45 }}>一句话：<span style={{ fontWeight: 'bold', color: '#FFC107' }}>模型能做“初筛排序”，不能替代人工拍板；</span>短句与低体量视频的线索最容易被漏掉，需要专项补样或低置信度转人工。</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', bottom: 18, left: 60, width: 1160, flexDirection: 'row', justifyContent: 'space-between' }}>
+    <Text style={{ fontSize: 13, color: '#5B6B80' }}>大数据与人工智能 · 分类器建模与评测 · 2026-12-31</Text>
+    <Text style={{ fontSize: 14, color: '#1E4FA8', fontWeight: 'bold' }}>2</Text>
+  </Box>
+</Slide>

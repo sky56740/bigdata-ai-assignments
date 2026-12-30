@@ -1,0 +1,56 @@
+<Slide style={{ width: 1280, height: 720, background: '#FFFFFF', padding: 0, position: 'relative', overflow: 'hidden' }}>
+  <Box style={{ position: 'absolute', top: 0, left: 0, width: 1280, height: 8, background: '#1E4FA8' }} />
+  <Box style={{ position: 'absolute', top: 32, left: 60, width: 1160 }}>
+    <Box style={{ flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' }}>
+      <Text style={{ fontSize: 15, color: '#1E4FA8', fontWeight: 'bold', letterSpacing: 1.5 }}>01 / 任务与岗位</Text>
+      <Text style={{ fontSize: 13, color: '#5B6B80' }}>健康养生评论线索分诊 · 分类器建模与评测</Text>
+    </Box>
+    <Text style={{ fontSize: 30, color: '#1A2230', fontWeight: 'bold', marginTop: 6, lineHeight: 1.2 }}>从“评论很多”到“哪一条值得运营跟进”</Text>
+    <Box style={{ height: 1, background: '#D6DCE5', marginTop: 10 }} />
+  </Box>
+
+  <Box style={{ position: 'absolute', top: 140, left: 60, width: 555 }}>
+    <Text style={{ fontSize: 20, color: '#0E3F8C', fontWeight: 'bold' }}>对标岗位（招聘启事原文）</Text>
+    <Box style={{ background: '#F0F5FC', borderRadius: 8, padding: '12px 16px', marginTop: 8 }}>
+      <Text style={{ fontSize: 17, color: '#1A2230', lineHeight: 1.55 }}>BOSS 直聘「新媒体运营专员」· 武汉康讯广连医疗管理咨询有限公司（医疗健康，20–99 人）</Text>
+      <Text style={{ fontSize: 16, color: '#334155', lineHeight: 1.55, marginTop: 6 }}>“评论区、私信日常维护，及时回复意向用户咨询，<span style={{fontWeight: 'bold'}}>引导线索留资、转接咨询客服</span>，做好用户互动、<span style={{fontWeight: 'bold'}}>舆情监控</span>……”</Text>
+      <Text style={{ fontSize: 13, color: '#5B6B80', marginTop: 6 }}>检索日期 2026-12-30 · zhipin.com/job_detail/3eaf0d03ac23bd4403N82929EFRZ.html</Text>
+    </Box>
+    <Text style={{ fontSize: 20, color: '#0E3F8C', fontWeight: 'bold', marginTop: 16 }}>分析单元与决策</Text>
+    <Text style={{ fontSize: 18, color: '#1A2230', lineHeight: 1.55, marginTop: 4 }}>一行 = <span style={{fontWeight: 'bold'}}>1 条公开评论</span>。模型输出 worthy 概率，把评论分到“<span style={{fontWeight: 'bold'}}>人工跟进队列</span>（咨询/体验/投诉/具体表扬）”与“常规队列”。</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', top: 140, left: 645, width: 575 }}>
+    <Text style={{ fontSize: 20, color: '#0E3F8C', fontWeight: 'bold' }}>标签怎么定（看完能行动）</Text>
+    <Box style={{ flexDirection: 'row', gap: 10, marginTop: 10 }}>
+      <Box style={{ flex: 1, background: '#1E4FA8', borderRadius: 8, padding: '12px 14px' }}>
+        <Text style={{ fontSize: 22, color: '#FFFFFF', fontWeight: 'bold' }}>worthy · 215 条（35.8%）</Text>
+        <Text style={{ fontSize: 16, color: '#E3ECFB', lineHeight: 1.6, marginTop: 6 }}>① 具体症状/效果反馈 116{"\n"}② 咨询求助 79{"\n"}③ 投诉风险 11{"\n"}④ 具体表扬/推荐 9</Text>
+      </Box>
+      <Box style={{ flex: 1, background: '#F0F5FC', borderRadius: 8, padding: '12px 14px' }}>
+        <Text style={{ fontSize: 22, color: '#0E3F8C', fontWeight: 'bold' }}>insufficient · 385 条（64.2%）</Text>
+        <Text style={{ fontSize: 16, color: '#334155', lineHeight: 1.6, marginTop: 6 }}>纯情绪/玩梗 93{"\n"}广告引流 29{"\n"}无实质内容 212{"\n"}跑题闲聊 51</Text>
+      </Box>
+    </Box>
+    <Text style={{ fontSize: 19, color: '#0E3F8C', fontWeight: 'bold', marginTop: 14 }}>为什么不能只用关键词</Text>
+    <Box style={{ flexDirection: 'row', gap: 10, marginTop: 6 }}>
+      <Box style={{ flex: 1, background: '#F7F9FC', border: '1px solid #D6DCE5', borderRadius: 8, padding: '10px 12px' }}>
+        <Text style={{ fontSize: 22, color: '#D9534F', fontWeight: 'bold' }}>38.6%</Text>
+        <Text style={{ fontSize: 15, color: '#334155', lineHeight: 1.4 }}>手写线索词正则的召回（27/70），把“原视频在哪”也误报</Text>
+      </Box>
+      <Box style={{ flex: 1, background: '#F7F9FC', border: '1px solid #D6DCE5', borderRadius: 8, padding: '10px 12px' }}>
+        <Text style={{ fontSize: 22, color: '#1E4FA8', fontWeight: 'bold' }}>+0.166</Text>
+        <Text style={{ fontSize: 15, color: '#334155', lineHeight: 1.4 }}>加入文本特征后 Macro-F1 从 0.589 提升到 0.755</Text>
+      </Box>
+    </Box>
+  </Box>
+
+  <Box style={{ position: 'absolute', bottom: 64, left: 60, width: 1160, background: '#F7F9FC', borderLeft: '4px solid #1E4FA8', borderRadius: 6, padding: '10px 16px' }}>
+    <Text style={{ fontSize: 17, color: '#334155', lineHeight: 1.45 }}>口径：worthy 判定优先级 投诉风险 &gt; 具体咨询 &gt; 具体体验/效果 &gt; 具体表扬；纯知识搬运、广告引流、泛泛而谈不算线索（边界争议见第 9 页）。</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', bottom: 18, left: 60, width: 1160, flexDirection: 'row', justifyContent: 'space-between' }}>
+    <Text style={{ fontSize: 13, color: '#5B6B80' }}>大数据与人工智能 · 分类器建模与评测 · 2026-12-31</Text>
+    <Text style={{ fontSize: 14, color: '#1E4FA8', fontWeight: 'bold' }}>3</Text>
+  </Box>
+</Slide>

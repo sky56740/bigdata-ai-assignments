@@ -1,0 +1,40 @@
+<Slide style={{ width: 1280, height: 720, background: '#FFFFFF', padding: 0, position: 'relative', overflow: 'hidden' }}>
+  <Box style={{ position: 'absolute', top: 0, left: 0, width: 1280, height: 8, background: '#1E4FA8' }} />
+  <Box style={{ position: 'absolute', top: 32, left: 60, width: 1160 }}>
+    <Box style={{ flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' }}>
+      <Text style={{ fontSize: 15, color: '#1E4FA8', fontWeight: 'bold', letterSpacing: 1.5 }}>09 / 结论与局限</Text>
+      <Text style={{ fontSize: 13, color: '#5B6B80' }}>健康养生评论线索分诊 · 分类器建模与评测</Text>
+    </Box>
+    <Text style={{ fontSize: 30, color: '#1A2230', fontWeight: 'bold', marginTop: 6, lineHeight: 1.2 }}>能上线的价值是“排序 + 兜底”，不是“替代运营”</Text>
+    <Box style={{ height: 1, background: '#D6DCE5', marginTop: 10 }} />
+  </Box>
+
+  <Box style={{ position: 'absolute', top: 138, left: 60, width: 560, gap: 10 }}>
+    <Text style={{ fontSize: 19, color: '#0E3F8C', fontWeight: 'bold' }}>四条结论</Text>
+    <Box style={{ background: '#F0F5FC', borderRadius: 8, padding: '11px 16px' }}>
+      <Text style={{ fontSize: 17, color: '#1A2230', lineHeight: 1.5 }}><span style={{ color: '#0E3F8C' }}>1. 文本是主增益。</span>404 条训练数据下，TF-IDF + LR 把 Macro-F1 从多数类 0.391 / 仅上下文 0.589 提升到 0.755；比手写规则高 0.147。</Text>
+    </Box>
+    <Box style={{ background: '#FFFFFF', border: '1px solid #C7D4E8', borderRadius: 8, padding: '11px 16px' }}>
+      <Text style={{ fontSize: 17, color: '#1A2230', lineHeight: 1.5 }}><span style={{ color: '#1E4FA8' }}>2. 错在“短、口语、玩梗”。</span>短评论漏报 57.9%；短句/口语玩梗/非常规食疗运动/长文稀释占漏报 88%；误报多为泛泛好评与知识搬运（10/18）。</Text>
+    </Box>
+    <Box style={{ background: '#FFFFFF', border: '1px solid #C7D4E8', borderRadius: 8, padding: '11px 16px' }}>
+      <Text style={{ fontSize: 17, color: '#1A2230', lineHeight: 1.5 }}><span style={{ color: '#1E4FA8' }}>3. 阈值要跟人力走。</span>2:1 代价比下选 0.44：P 0.714 / R 0.643；代价比从 1:1 换到 5:1，阈值在 0.13–0.53 间移动，P/R 变化超过 0.2。</Text>
+    </Box>
+    <Box style={{ background: '#FFFFFF', border: '1px solid #C7D4E8', borderRadius: 8, padding: '11px 16px' }}>
+      <Text style={{ fontSize: 17, color: '#1A2230', lineHeight: 1.5 }}><span style={{ color: '#1E4FA8' }}>4. 人工仍是天花板。</span>盲测纯人工 90% 高于模型 60%；正确用法是模型先筛、灰区转人工，而不是让模型自动回复或删帖。</Text>
+    </Box>
+  </Box>
+
+  <Box style={{ position: 'absolute', top: 138, left: 650, width: 570, gap: 10 }}>
+    <Text style={{ fontSize: 19, color: '#D9534F', fontWeight: 'bold' }}>必须写明的局限</Text>
+    <Text style={{ fontSize: 16.5, color: '#1A2230', lineHeight: 1.58 }}>· <span style={{fontWeight: 'bold'}}>样本偏差</span>：B 站占 93.7%，点评仅 38 条且几乎全 worthy；只采到未删除、未折叠、搜索靠前评论；无账号历史/水军识别。{"\n"}· <span style={{fontWeight: 'bold'}}>标签噪声</span>：单人复核为主，线索 κ 仅 0.555；盲测 2 条人机同错暴露“玩梗症状”“完整方案”边界。{"\n"}· <span style={{fontWeight: 'bold'}}>小样本波动</span>：196 条测试、45 组，CI 约 ±0.06；上下文模型 CV 0.678→测试 0.589 就是例子。{"\n"}· <span style={{fontWeight: 'bold'}}>未观测混杂</span>：投流、封面、用户后续私信/到店、门店层级、平台推荐机制均未采。</Text>
+    <Box style={{ background: '#EAF1FB', borderRadius: 8, padding: '11px 16px' }}>
+      <Text style={{ fontSize: 16.5, color: '#1A2230', lineHeight: 1.5 }}><span style={{ color: '#0E3F8C' }}>下一版优先级：</span>①短文本增强/长度分层损失；②疑问句意图二分类（咨询 vs 知识讨论）；③点评域内补采 ≥200 条重评；④灰区（0.25–0.65）强制人工复核与反馈回流。</Text>
+    </Box>
+  </Box>
+
+  <Box style={{ position: 'absolute', bottom: 18, left: 60, width: 1160, flexDirection: 'row', justifyContent: 'space-between' }}>
+    <Text style={{ fontSize: 13, color: '#5B6B80' }}>大数据与人工智能 · 分类器建模与评测 · 2026-12-31</Text>
+    <Text style={{ fontSize: 14, color: '#1E4FA8', fontWeight: 'bold' }}>11</Text>
+  </Box>
+</Slide>

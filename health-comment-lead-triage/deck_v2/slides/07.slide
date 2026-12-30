@@ -1,0 +1,42 @@
+<Slide style={{ width: 1280, height: 720, background: '#FFFFFF', padding: 0, position: 'relative', overflow: 'hidden' }}>
+  <Box style={{ position: 'absolute', top: 0, left: 0, width: 1280, height: 8, background: '#1E4FA8' }} />
+  <Box style={{ position: 'absolute', top: 32, left: 60, width: 1160 }}>
+    <Box style={{ flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' }}>
+      <Text style={{ fontSize: 15, color: '#1E4FA8', fontWeight: 'bold', letterSpacing: 1.5 }}>05 / 混淆矩阵与阈值</Text>
+      <Text style={{ fontSize: 13, color: '#5B6B80' }}>健康养生评论线索分诊 · 分类器建模与评测</Text>
+    </Box>
+    <Text style={{ fontSize: 30, color: '#1A2230', fontWeight: 'bold', marginTop: 6, lineHeight: 1.2 }}>阈值 0.44：漏报代价按 2 倍误报计，而不是 0.5 一刀切</Text>
+    <Box style={{ height: 1, background: '#D6DCE5', marginTop: 10 }} />
+  </Box>
+
+  <Box style={{ position: 'absolute', top: 134, left: 60, width: 520 }}>
+    <Image src="assets/fig_confusion_joint.png" style={{ width: 450, height: 316, objectFit: 'contain', marginLeft: 16, marginTop: 4 }} />
+    <Text style={{ fontSize: 17, color: '#1A2230', lineHeight: 1.5, marginTop: 2 }}>worthy 70 条：45 对、25 漏（FNR 35.7%）；insufficient 126 条：108 对、18 错报（FPR 14.3%）。P = 45/63 = 0.714，R = 45/70 = 0.643。</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', top: 134, left: 600, width: 620 }}>
+    <Text style={{ fontSize: 18, color: '#0E3F8C', fontWeight: 'bold' }}>训练集 OOF：期望代价（2·FN + 1·FP）随阈值变化</Text>
+    <Image src="assets/fig_threshold.png" style={{ width: 600, height: 280, objectFit: 'contain', marginTop: 4 }} />
+    <Box style={{ flexDirection: 'row', gap: 10, marginTop: 4 }}>
+      <Box style={{ flex: 1, background: '#F0F5FC', borderRadius: 8, padding: '9px 12px' }}>
+        <Text style={{ fontSize: 15, color: '#1A2230', lineHeight: 1.5 }}><span style={{fontWeight: 'bold'}}>1:1</span> → t 0.53（P .729 / R .538）
+<span style={{fontWeight: 'bold'}}>2:1</span> → t <span style={{fontWeight: 'bold'}}>0.44</span>（P .674 / R .614）
+<span style={{fontWeight: 'bold'}}>3:1</span> → t 0.22（P .534 / R .814）</Text>
+      </Box>
+      <Box style={{ flex: 1, background: '#F7F9FC', borderRadius: 8, padding: '9px 12px' }}>
+        <Text style={{ fontSize: 15, color: '#1A2230', lineHeight: 1.5 }}>漏报=丢线索/投诉预警；误报=多复核一条。
+人力紧→阈值 0.5 左右保精准；
+投诉高发→降到 0.3 左右保召回。</Text>
+      </Box>
+    </Box>
+  </Box>
+
+  <Box style={{ position: 'absolute', bottom: 62, left: 60, width: 1160, background: '#0E3F8C', borderRadius: 8, padding: '10px 18px' }}>
+    <Text style={{ fontSize: 18, color: '#FFFFFF', lineHeight: 1.45 }}>阈值只在<span style={{fontWeight: 'bold'}}>训练集 OOF</span> 上按 2:1 代价选定（0.44），测试集不参与；同代价下取较高阈值以少打扰复核人。测试集按 0.44 一次性评估。</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', bottom: 18, left: 60, width: 1160, flexDirection: 'row', justifyContent: 'space-between' }}>
+    <Text style={{ fontSize: 13, color: '#5B6B80' }}>大数据与人工智能 · 分类器建模与评测 · 2026-12-31</Text>
+    <Text style={{ fontSize: 14, color: '#1E4FA8', fontWeight: 'bold' }}>7</Text>
+  </Box>
+</Slide>

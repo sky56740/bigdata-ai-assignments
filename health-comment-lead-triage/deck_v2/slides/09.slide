@@ -1,0 +1,83 @@
+<Slide style={{ width: 1280, height: 720, background: '#FFFFFF', padding: 0, position: 'relative', overflow: 'hidden' }}>
+  <Box style={{ position: 'absolute', top: 0, left: 0, width: 1280, height: 8, background: '#1E4FA8' }} />
+  <Box style={{ position: 'absolute', top: 32, left: 60, width: 1160 }}>
+    <Box style={{ flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' }}>
+      <Text style={{ fontSize: 15, color: '#1E4FA8', fontWeight: 'bold', letterSpacing: 1.5 }}>07 / 错例与边界</Text>
+      <Text style={{ fontSize: 13, color: '#5B6B80' }}>健康养生评论线索分诊 · 分类器建模与评测</Text>
+    </Box>
+    <Text style={{ fontSize: 30, color: '#1A2230', fontWeight: 'bold', marginTop: 6, lineHeight: 1.2 }}>43 条错例全部归因：短句漏报、泛泛好评误报、边界争议</Text>
+    <Box style={{ height: 1, background: '#D6DCE5', marginTop: 10 }} />
+  </Box>
+
+  <Box style={{ position: 'absolute', top: 136, left: 60, width: 520 }}>
+    <Text style={{ fontSize: 18, color: '#0E3F8C', fontWeight: 'bold' }}>错因分布（测试集 43 条：FN 25 / FP 18）</Text>
+    <Box style={{ flexDirection: 'row', marginTop: 6, height: 30, alignItems: 'center', background: '#EAF1FB' }}>
+      <Box style={{ width: 300, paddingLeft: 6 }}><Text style={{ fontSize: 14, color: '#0E3F8C', fontWeight: 'bold' }}>错因类别</Text></Box>
+      <Box style={{ width: 70, alignItems: 'center' }}><Text style={{ fontSize: 14, color: '#0E3F8C', fontWeight: 'bold' }}>漏报</Text></Box>
+      <Box style={{ width: 70, alignItems: 'center' }}><Text style={{ fontSize: 14, color: '#0E3F8C', fontWeight: 'bold' }}>误报</Text></Box>
+      <Box style={{ width: 70, alignItems: 'center' }}><Text style={{ fontSize: 14, color: '#0E3F8C', fontWeight: 'bold' }}>合计</Text></Box>
+    </Box>
+      <Box style={{ flexDirection: 'row', height: 30, alignItems: 'center', borderBottom: '1px solid #E5EAF1' }}>
+        <Box style={{ width: 300 }}><Text style={{ fontSize: 15, color: '#1A2230' }}>泛泛好评/口号感慨/知识搬运</Text></Box>
+        <Box style={{ width: 70, alignItems: 'center' }}><Text style={{ fontSize: 15, color: '#1E4FA8' }}>0</Text></Box>
+        <Box style={{ width: 70, alignItems: 'center' }}><Text style={{ fontSize: 15, color: '#D9534F' }}>10</Text></Box>
+        <Box style={{ width: 70, alignItems: 'center' }}><Text style={{ fontSize: 16, color: '#1A2230', fontWeight: 'bold' }}>10</Text></Box>
+      </Box>      <Box style={{ flexDirection: 'row', height: 30, alignItems: 'center', borderBottom: '1px solid #E5EAF1' }}>
+        <Box style={{ width: 300 }}><Text style={{ fontSize: 15, color: '#1A2230' }}>短句/省略/上下文依赖</Text></Box>
+        <Box style={{ width: 70, alignItems: 'center' }}><Text style={{ fontSize: 15, color: '#1E4FA8' }}>8</Text></Box>
+        <Box style={{ width: 70, alignItems: 'center' }}><Text style={{ fontSize: 15, color: '#D9534F' }}>0</Text></Box>
+        <Box style={{ width: 70, alignItems: 'center' }}><Text style={{ fontSize: 16, color: '#1A2230', fontWeight: 'bold' }}>8</Text></Box>
+      </Box>      <Box style={{ flexDirection: 'row', height: 30, alignItems: 'center', borderBottom: '1px solid #E5EAF1' }}>
+        <Box style={{ width: 300 }}><Text style={{ fontSize: 15, color: '#1A2230' }}>口语化/玩梗/情绪化表达</Text></Box>
+        <Box style={{ width: 70, alignItems: 'center' }}><Text style={{ fontSize: 15, color: '#1E4FA8' }}>6</Text></Box>
+        <Box style={{ width: 70, alignItems: 'center' }}><Text style={{ fontSize: 15, color: '#D9534F' }}>0</Text></Box>
+        <Box style={{ width: 70, alignItems: 'center' }}><Text style={{ fontSize: 16, color: '#1A2230', fontWeight: 'bold' }}>6</Text></Box>
+      </Box>      <Box style={{ flexDirection: 'row', height: 30, alignItems: 'center', borderBottom: '1px solid #E5EAF1' }}>
+        <Box style={{ width: 300 }}><Text style={{ fontSize: 15, color: '#1A2230' }}>标注边界/软广嫌疑</Text></Box>
+        <Box style={{ width: 70, alignItems: 'center' }}><Text style={{ fontSize: 15, color: '#1E4FA8' }}>2</Text></Box>
+        <Box style={{ width: 70, alignItems: 'center' }}><Text style={{ fontSize: 15, color: '#D9534F' }}>3</Text></Box>
+        <Box style={{ width: 70, alignItems: 'center' }}><Text style={{ fontSize: 16, color: '#1A2230', fontWeight: 'bold' }}>5</Text></Box>
+      </Box>      <Box style={{ flexDirection: 'row', height: 30, alignItems: 'center', borderBottom: '1px solid #E5EAF1' }}>
+        <Box style={{ width: 300 }}><Text style={{ fontSize: 15, color: '#1A2230' }}>非常规疗法/食疗/运动反馈</Text></Box>
+        <Box style={{ width: 70, alignItems: 'center' }}><Text style={{ fontSize: 15, color: '#1E4FA8' }}>5</Text></Box>
+        <Box style={{ width: 70, alignItems: 'center' }}><Text style={{ fontSize: 15, color: '#D9534F' }}>0</Text></Box>
+        <Box style={{ width: 70, alignItems: 'center' }}><Text style={{ fontSize: 16, color: '#1A2230', fontWeight: 'bold' }}>5</Text></Box>
+      </Box>      <Box style={{ flexDirection: 'row', height: 30, alignItems: 'center', borderBottom: '1px solid #E5EAF1' }}>
+        <Box style={{ width: 300 }}><Text style={{ fontSize: 15, color: '#1A2230' }}>疑问句/关键词触发误报</Text></Box>
+        <Box style={{ width: 70, alignItems: 'center' }}><Text style={{ fontSize: 15, color: '#1E4FA8' }}>0</Text></Box>
+        <Box style={{ width: 70, alignItems: 'center' }}><Text style={{ fontSize: 15, color: '#D9534F' }}>5</Text></Box>
+        <Box style={{ width: 70, alignItems: 'center' }}><Text style={{ fontSize: 16, color: '#1A2230', fontWeight: 'bold' }}>5</Text></Box>
+      </Box>      <Box style={{ flexDirection: 'row', height: 30, alignItems: 'center', borderBottom: '1px solid #E5EAF1' }}>
+        <Box style={{ width: 300 }}><Text style={{ fontSize: 15, color: '#1A2230' }}>长文/多主题/知识式表述稀释</Text></Box>
+        <Box style={{ width: 70, alignItems: 'center' }}><Text style={{ fontSize: 15, color: '#1E4FA8' }}>3</Text></Box>
+        <Box style={{ width: 70, alignItems: 'center' }}><Text style={{ fontSize: 15, color: '#D9534F' }}>0</Text></Box>
+        <Box style={{ width: 70, alignItems: 'center' }}><Text style={{ fontSize: 16, color: '#1A2230', fontWeight: 'bold' }}>3</Text></Box>
+      </Box>      <Box style={{ flexDirection: 'row', height: 30, alignItems: 'center', borderBottom: '1px solid #E5EAF1' }}>
+        <Box style={{ width: 300 }}><Text style={{ fontSize: 15, color: '#1A2230' }}>用药安全/不良反应表述隐蔽</Text></Box>
+        <Box style={{ width: 70, alignItems: 'center' }}><Text style={{ fontSize: 15, color: '#1E4FA8' }}>1</Text></Box>
+        <Box style={{ width: 70, alignItems: 'center' }}><Text style={{ fontSize: 15, color: '#D9534F' }}>0</Text></Box>
+        <Box style={{ width: 70, alignItems: 'center' }}><Text style={{ fontSize: 16, color: '#1A2230', fontWeight: 'bold' }}>1</Text></Box>
+      </Box>
+    <Text style={{ fontSize: 15, color: '#4A5568', lineHeight: 1.5, marginTop: 10 }}><span style={{fontWeight: 'bold'}}>漏报典型：</span>“贴多久比较好？”“二陈丸一吃舌头发白”“我湿气重，腰肌劳损多年……白术薏米赤小豆煮汤 10 天了”（长文被古籍剂量稀释）。
+<span style={{fontWeight: 'bold'}}>误报典型：</span>“技师:非常好 环境:非常好 服务:非常好”（模板好评）、“请问原教学视频在哪里？”（疑问句触发）、“一揉二叠三小臂四滚…”（手法搬运）。</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', top: 136, left: 620, width: 600 }}>
+    <Text style={{ fontSize: 18, color: '#0E3F8C', fontWeight: 'bold' }}>三条底线：必须留给编辑/运营人工拍板</Text>
+    <Box style={{ background: '#FFEBEE', borderLeft: '4px solid #D9534F', borderRadius: 6, padding: '10px 14px', marginTop: 8 }}>
+      <Text style={{ fontSize: 16, color: '#1A2230', lineHeight: 1.5 }}><span style={{ color: '#B03A2E' }}>① 医疗安全：</span>涉及用药剂量、处方加减、停药换药、急症/孕产/儿童/慢病合并用药，无论模型分数多高，都转执业医师/药师或机构合规流程。</Text>
+    </Box>
+    <Box style={{ background: '#FFF8E1', borderLeft: '4px solid #FFC107', borderRadius: 6, padding: '10px 14px', marginTop: 8 }}>
+      <Text style={{ fontSize: 16, color: '#1A2230', lineHeight: 1.5 }}><span style={{ color: '#8A6D00' }}>② 投诉舆情：</span>涉及资质、收费、医疗纠纷、副作用/伤害的评论，模型只做“优先标记”；是否公开回应、隐藏、赔付由负责人决定并留证。</Text>
+    </Box>
+    <Box style={{ background: '#F0F5FC', borderLeft: '4px solid #1E4FA8', borderRadius: 6, padding: '10px 14px', marginTop: 8 }}>
+      <Text style={{ fontSize: 16, color: '#1A2230', lineHeight: 1.5 }}><span style={{ color: '#0E3F8C' }}>③ 低置信与边界：</span>P∈[0.25, 0.65] 灰区全部人工复核；“含品牌名的效果反馈是真实体验还是软广”“完整养生方案算不算线索”必须由人判定。</Text>
+    </Box>
+    <Text style={{ fontSize: 16, color: '#334155', lineHeight: 1.5, marginTop: 10 }}><span style={{fontWeight: 'bold'}}>未观测混杂：</span>账号历史与粉丝、投流、水军/同行、用户后续私信与到店、门店城市层级、被折叠/删除的评论、运营是否已回复——一个都没进模型，不能把预测当因果。</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', bottom: 18, left: 60, width: 1160, flexDirection: 'row', justifyContent: 'space-between' }}>
+    <Text style={{ fontSize: 13, color: '#5B6B80' }}>大数据与人工智能 · 分类器建模与评测 · 2026-12-31</Text>
+    <Text style={{ fontSize: 14, color: '#1E4FA8', fontWeight: 'bold' }}>9</Text>
+  </Box>
+</Slide>

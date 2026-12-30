@@ -1,0 +1,84 @@
+{
+  "n": 20,
+  "human_A_accuracy": 0.9,
+  "assisted_B_accuracy": 0.9,
+  "model_alone_accuracy": 0.6,
+  "A_time_s": 10,
+  "B_time_s": 9,
+  "A_avg_s_per_item": 0.5,
+  "B_avg_s_per_item": 0.45,
+  "changed_decisions": 0,
+  "human_corrections": 0,
+  "blind_trust_errors": 0,
+  "rejected_wrong_model": 6,
+  "both_wrong": 2,
+  "A_errors": 2,
+  "B_errors": 2,
+  "model_errors": 8,
+  "cases": [
+    {
+      "blind_id": "B01",
+      "lead": "worthy",
+      "roundA_label": "insufficient",
+      "model_label": "insufficient",
+      "roundB_label": "insufficient",
+      "case": "人机同错"
+    },
+    {
+      "blind_id": "B02",
+      "lead": "worthy",
+      "roundA_label": "worthy",
+      "model_label": "insufficient",
+      "roundB_label": "worthy",
+      "case": "人工坚持正确原判（驳回模型）"
+    },
+    {
+      "blind_id": "B06",
+      "lead": "insufficient",
+      "roundA_label": "insufficient",
+      "model_label": "worthy",
+      "roundB_label": "insufficient",
+      "case": "人工坚持正确原判（驳回模型）"
+    },
+    {
+      "blind_id": "B12",
+      "lead": "worthy",
+      "roundA_label": "worthy",
+      "model_label": "insufficient",
+      "roundB_label": "worthy",
+      "case": "人工坚持正确原判（驳回模型）"
+    },
+    {
+      "blind_id": "B13",
+      "lead": "worthy",
+      "roundA_label": "insufficient",
+      "model_label": "insufficient",
+      "roundB_label": "insufficient",
+      "case": "人机同错"
+    },
+    {
+      "blind_id": "B14",
+      "lead": "worthy",
+      "roundA_label": "worthy",
+      "model_label": "insufficient",
+      "roundB_label": "worthy",
+      "case": "人工坚持正确原判（驳回模型）"
+    },
+    {
+      "blind_id": "B16",
+      "lead": "worthy",
+      "roundA_label": "worthy",
+      "model_label": "insufficient",
+      "roundB_label": "worthy",
+      "case": "人工坚持正确原判（驳回模型）"
+    },
+    {
+      "blind_id": "B20",
+      "lead": "worthy",
+      "roundA_label": "worthy",
+      "model_label": "insufficient",
+      "roundB_label": "worthy",
+      "case": "人工坚持正确原判（驳回模型）"
+    }
+  ]
+}

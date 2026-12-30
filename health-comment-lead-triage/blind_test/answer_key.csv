@@ -1,0 +1,21 @@
+﻿blind_id,sample_id,platform,topic,lead,sentiment
+B01,S061,B站,针灸 体验,worthy,negative
+B02,S189,B站,湿气重 怎么调理,worthy,neutral
+B03,S033,B站,腰疼 中医,insufficient,negative
+B04,S250,B站,腰疼 中医,insufficient,neutral
+B05,S524,B站,湿气重 怎么调理,insufficient,neutral
+B06,S390,B站,气血不足 调理,insufficient,neutral
+B07,S159,B站,湿气重 怎么调理,insufficient,neutral
+B08,S042,B站,针灸 体验,insufficient,positive
+B09,S391,B站,湿气重 怎么调理,worthy,neutral
+B10,S410,B站,失眠 中医,worthy,neutral
+B11,S230,B站,针灸 体验,insufficient,negative
+B12,S541,B站,湿气重 怎么调理,worthy,neutral
+B13,S578,B站,湿气重 怎么调理,worthy,positive
+B14,S599,B站,湿气重 怎么调理,worthy,neutral
+B15,S535,B站,气血不足 调理,insufficient,neutral
+B16,S070,B站,中医养生,worthy,positive
+B17,S156,大众点评,大众点评公开索引,worthy,positive
+B18,S108,B站,湿气重 怎么调理,insufficient,neutral
+B19,S584,B站,腰疼 中医,insufficient,negative
+B20,S517,B站,中医养生,worthy,neutral

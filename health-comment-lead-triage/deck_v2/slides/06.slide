@@ -1,0 +1,75 @@
+<Slide style={{ width: 1280, height: 720, background: '#FFFFFF', padding: 0, position: 'relative', overflow: 'hidden' }}>
+  <Box style={{ position: 'absolute', top: 0, left: 0, width: 1280, height: 8, background: '#1E4FA8' }} />
+  <Box style={{ position: 'absolute', top: 32, left: 60, width: 1160 }}>
+    <Box style={{ flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' }}>
+      <Text style={{ fontSize: 15, color: '#1E4FA8', fontWeight: 'bold', letterSpacing: 1.5 }}>04 / 三档阶梯对照</Text>
+      <Text style={{ fontSize: 13, color: '#5B6B80' }}>健康养生评论线索分诊 · 分类器建模与评测</Text>
+    </Box>
+    <Text style={{ fontSize: 30, color: '#1A2230', fontWeight: 'bold', marginTop: 6, lineHeight: 1.2 }}>多数类 0.391 → 仅上下文 0.589 → 上下文+文本 0.755</Text>
+    <Box style={{ height: 1, background: '#D6DCE5', marginTop: 10 }} />
+  </Box>
+
+  <Box style={{ position: 'absolute', top: 136, left: 60, width: 1160 }}>
+    <Box style={{ flexDirection: 'row', background: '#EAF1FB', height: 38, alignItems: 'center' }}>
+      <Box style={{ width: 250, paddingLeft: 12 }}><Text style={{ fontSize: 14, color: '#0E3F8C', fontWeight: 'bold' }}>方案档位 / 特征</Text></Box>
+      <Box style={{ width: 120, alignItems: 'center' }}><Text style={{ fontSize: 14, color: '#0E3F8C', fontWeight: 'bold' }}>阈值</Text></Box>
+      <Box style={{ width: 230 }}><Text style={{ fontSize: 14, color: '#0E3F8C', fontWeight: 'bold' }}>Precision（分子/分母）</Text></Box>
+      <Box style={{ width: 210 }}><Text style={{ fontSize: 14, color: '#0E3F8C', fontWeight: 'bold' }}>Recall（分子/分母）</Text></Box>
+      <Box style={{ width: 130, alignItems: 'center' }}><Text style={{ fontSize: 14, color: '#0E3F8C', fontWeight: 'bold' }}>Macro-F1</Text></Box>
+      <Box style={{ width: 220 }}><Text style={{ fontSize: 14, color: '#0E3F8C', fontWeight: 'bold' }}>混淆矩阵条数</Text></Box>
+    </Box>
+    <Box style={{ flexDirection: 'row', background: '#FFFFFF', borderBottom: '1px solid #D6DCE5', alignItems: 'center', height: 50 }}>
+      <Box style={{ width: 250, paddingLeft: 12 }}><Text style={{ fontSize: 17, color: '#1A2230', fontWeight: 'bold' }}>最笨基线（多数类）</Text><Text style={{ fontSize: 12, color: '#5B6B80' }}>全部判 insufficient</Text></Box>
+      <Box style={{ width: 120, alignItems: 'center' }}><Text style={{ fontSize: 17, color: '#334155' }}>—</Text></Box>
+      <Box style={{ width: 230 }}><Text style={{ fontSize: 17, color: '#1A2230' }}>0.000</Text></Box>
+      <Box style={{ width: 210 }}><Text style={{ fontSize: 17, color: '#1A2230' }}>0.000（0/70）</Text></Box>
+      <Box style={{ width: 130, alignItems: 'center' }}><Text style={{ fontSize: 24, color: '#0E3F8C', fontWeight: 'bold' }}>0.391</Text></Box>
+      <Box style={{ width: 220 }}><Text style={{ fontSize: 14, color: '#4A5568' }}>TP 0 / FP 0 / FN 70 / TN 126</Text></Box>
+    </Box>
+    <Box style={{ flexDirection: 'row', background: '#F7F9FC', borderBottom: '1px solid #D6DCE5', alignItems: 'center', height: 50 }}>
+      <Box style={{ width: 250, paddingLeft: 12 }}><Text style={{ fontSize: 17, color: '#1A2230', fontWeight: 'bold' }}>关键词规则（补充）</Text><Text style={{ fontSize: 12, color: '#5B6B80' }}>手写线索词正则</Text></Box>
+      <Box style={{ width: 120, alignItems: 'center' }}><Text style={{ fontSize: 17, color: '#334155' }}>—</Text></Box>
+      <Box style={{ width: 230 }}><Text style={{ fontSize: 17, color: '#1A2230' }}>0.551（27/49）</Text></Box>
+      <Box style={{ width: 210 }}><Text style={{ fontSize: 17, color: '#1A2230' }}>0.386（27/70）</Text></Box>
+      <Box style={{ width: 130, alignItems: 'center' }}><Text style={{ fontSize: 24, color: '#0E3F8C', fontWeight: 'bold' }}>0.608</Text></Box>
+      <Box style={{ width: 220 }}><Text style={{ fontSize: 14, color: '#4A5568' }}>TP 27 / FP 22 / FN 43 / TN 104</Text></Box>
+    </Box>
+    <Box style={{ flexDirection: 'row', background: '#FFFFFF', borderBottom: '1px solid #D6DCE5', alignItems: 'center', height: 50 }}>
+      <Box style={{ width: 250, paddingLeft: 12 }}><Text style={{ fontSize: 17, color: '#1A2230', fontWeight: 'bold' }}>仅上下文基线</Text><Text style={{ fontSize: 12, color: '#5B6B80' }}>平台/话题/时段/长度/标点</Text></Box>
+      <Box style={{ width: 120, alignItems: 'center' }}><Text style={{ fontSize: 17, color: '#334155' }}>0.32</Text></Box>
+      <Box style={{ width: 230 }}><Text style={{ fontSize: 17, color: '#1A2230' }}>0.459（39/85）</Text></Box>
+      <Box style={{ width: 210 }}><Text style={{ fontSize: 17, color: '#1A2230' }}>0.557（39/70）</Text></Box>
+      <Box style={{ width: 130, alignItems: 'center' }}><Text style={{ fontSize: 24, color: '#0E3F8C', fontWeight: 'bold' }}>0.589</Text></Box>
+      <Box style={{ width: 220 }}><Text style={{ fontSize: 14, color: '#4A5568' }}>TP 39 / FP 46 / FN 31 / TN 80</Text></Box>
+    </Box>
+    <Box style={{ flexDirection: 'row', background: '#F0F5FC', borderBottom: '1px solid #D6DCE5', alignItems: 'center', height: 50 }}>
+      <Box style={{ width: 250, paddingLeft: 12 }}><Text style={{ fontSize: 17, color: '#1A2230', fontWeight: 'bold' }}>上下文+文本（最终）</Text><Text style={{ fontSize: 12, color: '#5B6B80' }}>上下文 + 字1–4 + 词1–2 TF-IDF</Text></Box>
+      <Box style={{ width: 120, alignItems: 'center' }}><Text style={{ fontSize: 17, color: '#334155' }}>0.44</Text></Box>
+      <Box style={{ width: 230 }}><Text style={{ fontSize: 17, color: '#1A2230' }}>0.714（45/63）</Text></Box>
+      <Box style={{ width: 210 }}><Text style={{ fontSize: 17, color: '#1A2230' }}>0.643（45/70）</Text></Box>
+      <Box style={{ width: 130, alignItems: 'center' }}><Text style={{ fontSize: 24, color: '#0E3F8C', fontWeight: 'bold' }}>0.755</Text></Box>
+      <Box style={{ width: 220 }}><Text style={{ fontSize: 14, color: '#4A5568' }}>TP 45 / FP 18 / FN 25 / TN 108</Text></Box>
+    </Box>
+  </Box>
+
+  <Box style={{ position: 'absolute', top: 380, left: 60, width: 640 }}>
+    <Image src="assets/fig_ladder.png" style={{ width: 640, height: 286, objectFit: 'contain' }} />
+  </Box>
+
+  <Box style={{ position: 'absolute', top: 380, left: 730, width: 490, gap: 8 }}>
+    <Box style={{ background: '#F0F5FC', borderRadius: 8, padding: '10px 14px' }}>
+      <Text style={{ fontSize: 16, color: '#1A2230', lineHeight: 1.45 }}><span style={{ color: '#0E3F8C' }}>文本特征是主增益：</span>相对仅上下文 +0.166；相对多数类 +0.364。上下文模型测试（0.589）低于其 CV（0.678），说明长度/平台等捷径换域后不稳。</Text>
+    </Box>
+    <Box style={{ background: '#F7F9FC', borderRadius: 8, padding: '10px 14px' }}>
+      <Text style={{ fontSize: 16, color: '#1A2230', lineHeight: 1.45 }}><span style={{ color: '#1E4FA8' }}>5 折分组 CV（训练集 404）：</span>上下文 0.678 ± 0.055；上下文+文本 0.721 ± 0.065（各折 0.767/0.656/0.824/0.696/0.664）。</Text>
+    </Box>
+    <Box style={{ background: '#FFF8E1', borderRadius: 8, padding: '10px 14px' }}>
+      <Text style={{ fontSize: 16, color: '#5B4A00', lineHeight: 1.45 }}><span style={{fontWeight: 'bold'}}>规则不是没用：</span>关键词规则召回仅 0.386，但精确率 0.551；上线可把“规则命中”作为强特征或人工抽检触发器。</Text>
+    </Box>
+  </Box>
+
+  <Box style={{ position: 'absolute', bottom: 18, left: 60, width: 1160, flexDirection: 'row', justifyContent: 'space-between' }}>
+    <Text style={{ fontSize: 13, color: '#5B6B80' }}>大数据与人工智能 · 分类器建模与评测 · 2026-12-31</Text>
+    <Text style={{ fontSize: 14, color: '#1E4FA8', fontWeight: 'bold' }}>6</Text>
+  </Box>
+</Slide>

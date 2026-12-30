@@ -1,0 +1,36 @@
+<Slide style={{ width: 1280, height: 720, background: '#FFFFFF', padding: 0, position: 'relative', overflow: 'hidden' }}>
+  <Box style={{ position: 'absolute', top: 0, left: 0, width: 1280, height: 8, background: '#1E4FA8' }} />
+  <Box style={{ position: 'absolute', top: 32, left: 60, width: 1160 }}>
+    <Box style={{ flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' }}>
+      <Text style={{ fontSize: 15, color: '#1E4FA8', fontWeight: 'bold', letterSpacing: 1.5 }}>06 / 分组误差审计</Text>
+      <Text style={{ fontSize: 13, color: '#5B6B80' }}>健康养生评论线索分诊 · 分类器建模与评测</Text>
+    </Box>
+    <Text style={{ fontSize: 30, color: '#1A2230', fontWeight: 'bold', marginTop: 6, lineHeight: 1.2 }}>系统性漏报：短评论 57.9% 被漏，低播放视频 60.0% 被漏</Text>
+    <Box style={{ height: 1, background: '#D6DCE5', marginTop: 10 }} />
+  </Box>
+
+  <Box style={{ position: 'absolute', top: 130, left: 60, width: 1160 }}>
+    <Image src="assets/fig_group_audit.png" style={{ width: 1120, height: 315, objectFit: 'contain' }} />
+  </Box>
+  <Box style={{ position: 'absolute', top: 462, left: 60, width: 560, gap: 8 }}>
+    <Box style={{ background: '#FFEBEE', borderLeft: '4px solid #D9534F', borderRadius: 6, padding: '9px 14px' }}>
+      <Text style={{ fontSize: 17, color: '#1A2230', lineHeight: 1.45 }}><span style={{ color: '#B03A2E' }}>短评论：</span>≤20 字 FNR 57.9%（11/19），&gt;20 字 27.5%（14/51）；短评论 FPR 仅 7.9%，说明模型对短文本“宁可放过”。</Text>
+    </Box>
+    <Box style={{ background: '#FFF8E1', borderLeft: '4px solid #FFC107', borderRadius: 6, padding: '9px 14px' }}>
+      <Text style={{ fontSize: 17, color: '#1A2230', lineHeight: 1.45 }}><span style={{ color: '#8A6D00' }}>低体量视频：</span>播放 &lt;18,622 的 FNR 60.0%（9/15），高播放 41.0%（16/39）。小体量视频的评论更短、更口语化，容易被当成闲聊。</Text>
+    </Box>
+  </Box>
+  <Box style={{ position: 'absolute', top: 462, left: 650, width: 570, gap: 8 }}>
+    <Box style={{ background: '#EAF1FB', borderLeft: '4px solid #1E4FA8', borderRadius: 6, padding: '9px 14px' }}>
+      <Text style={{ fontSize: 17, color: '#1A2230', lineHeight: 1.45 }}><span style={{ color: '#0E3F8C' }}>平台外推风险：</span>测试集点评 17 条（16 worthy / 1 insufficient）：唯一负例被误报，FPR 1/1 无统计意义；B 站 FNR 46.3%（25/54）。不能据此认为模型在点评上更好。</Text>
+    </Box>
+    <Box style={{ background: '#F7F9FC', borderLeft: '4px solid #5B6B80', borderRadius: 6, padding: '9px 14px' }}>
+      <Text style={{ fontSize: 17, color: '#1A2230', lineHeight: 1.45 }}><span style={{fontWeight: 'bold'}}>长评论误报更高：</span>FPR 20.6% vs 7.9%。长评里的知识搬运、课程推广、“亲测可行”模板话术容易被判 worthy，需要规则+人工抽检兜底。</Text>
+    </Box>
+  </Box>
+
+  <Box style={{ position: 'absolute', bottom: 18, left: 60, width: 1160, flexDirection: 'row', justifyContent: 'space-between' }}>
+    <Text style={{ fontSize: 13, color: '#5B6B80' }}>大数据与人工智能 · 分类器建模与评测 · 2026-12-31</Text>
+    <Text style={{ fontSize: 14, color: '#1E4FA8', fontWeight: 'bold' }}>8</Text>
+  </Box>
+</Slide>

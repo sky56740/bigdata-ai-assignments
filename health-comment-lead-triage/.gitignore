@@ -29,3 +29,8 @@ results/deck_preview/
 results/*.log
 deck/
 *.tmp
+
+# local IDE / slidep caches
+.workbuddy/
+deck_v2/.cache/
+deck_v2/.slidep/
