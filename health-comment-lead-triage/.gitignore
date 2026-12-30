@@ -1,0 +1,31 @@
+# secrets & local env
+.env
+.env.*
+*.key
+*.pem
+
+# python / node caches
+__pycache__/
+*.pyc
+.venv/
+venv/
+node_modules/
+.pytest_cache/
+
+# model weights (regenerate via scripts/run_eval.py)
+models/*.joblib
+
+# raw / un-desensitized data (kept local only)
+data/raw/
+data/processed/
+templates_from_zip/
+
+# local scratch / archived experiments
+results/archive_v1_random_split/
+results/llm_cache/
+results/llm_cache_v2/
+results/report_preview/
+results/deck_preview/
+results/*.log
+deck/
+*.tmp
