@@ -16,6 +16,6 @@
 ## 仍需人工完成（不影响上述自评，但提交前必须补齐）
 
 1. 组员本人重做 20 条盲测，替换 `blind_test/盲测原始记录_20261230.xlsx` 与 `blind_summary.json` 中的记录（改完重跑 `score_blind.py`、`build_report.py`、`build_deck.py`）。
-2. 填写 姓名 / 学号 / 组号（`DATA_CARD.md`、`MODEL_CARD.md`、报告封面、PPT 封面、`README.md`）。
-3. 推送仓库、创建 Issue #1–#3 与 PR #1–#3，并在 PR 下留自我复查评论；答辩后修订 PR 于 2027-01-01 18:00 前合入 `main`。
+2. ~~填写 姓名 / 学号 / 组号~~：**已完成（2026-12-31）** —— 张先杭 / P251012373 / 第三组，已写入 `DATA_CARD.md`、`MODEL_CARD.md`、报告与 PPT 封面、`README.md`。
+3. ~~推送仓库、创建 Issue #1–#3 与 PR #1–#3~~：**已完成** —— `sky56740/bigdata-ai-assignments` 的 `health-comment-lead-triage/` 子目录，Issue #1–#3 对应 PR #4/#5/#6 均已合并，PR #7 为文档回填；**剩余：答辩后修订 PR 于 2027-01-01 18:00 前合入 `main`。**
 4. 通用大模型新切分对照：因 Pollinations 接口 503 未完成，仓库未写任何未跑出的指标；如接口恢复可补跑 `scripts/compare_llm_v2.py`。

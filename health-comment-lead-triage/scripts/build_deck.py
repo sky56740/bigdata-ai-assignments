@@ -58,7 +58,7 @@ s01 = f"""<Slide style={{{{ width: 1280, height: 720, background: '#FFFFFF', pad
     <Text style={{{{ fontSize: 58, color: '#0E3F8C', fontWeight: 'bold', lineHeight: 1.22, marginTop: 24 }}}}>健康养生评论{'\n'}「线索价值」分诊分类器</Text>
     <Text style={{{{ fontSize: 23, color: '#334155', marginTop: 24, lineHeight: 1.5 }}}}>600 条公开评论 · 按视频/商户分组切分 · 三档阶梯对照{'\n'}分组误差审计 · 20 条匿名盲测</Text>
     <Box style={{{{ width: 110, height: 5, background: '#FFC107', marginTop: 26 }}}} />
-    <Text style={{{{ fontSize: 19, color: '#4A5568', marginTop: 22, lineHeight: 1.6 }}}}>对标岗位：医疗健康新媒体运营专员（评论线索分诊）{'\n'}GitHub：sky56740/bigdata-ai-assignments ｜ 2026 年 12 月 31 日</Text>
+    <Text style={{{{ fontSize: 19, color: '#4A5568', marginTop: 22, lineHeight: 1.6 }}}}>第三组 · 张先杭（学号 P251012373）{'\n'}对标岗位：医疗健康新媒体运营专员（评论线索分诊）{'\n'}GitHub：sky56740/bigdata-ai-assignments ｜ 2026 年 12 月 31 日</Text>
   </Box>
   <Box style={{{{ position: 'absolute', top: 116, left: 930, width: 320, alignItems: 'center' }}}}>
     <Text style={{{{ fontSize: 14, color: '#C9D8F2', letterSpacing: 1 }}}}>锁定测试集 Macro-F1</Text>
@@ -446,7 +446,7 @@ s12 = slide("10 / 复现与协作", "一键复算、单人组 PR 留痕与答辩
       <Text style={{{{ fontSize: 16, color: '#1A2230', lineHeight: 1.6 }}}}>12 月 31 日答辩后修订 PR 于 2027-01-01 18:00 前合入 main</Text>
     </Box>
     <Box style={{{{ background: '#FFF8E1', borderLeft: '4px solid #FFC107', borderRadius: 8, padding: '10px 14px', marginTop: 10 }}}}>
-      <Text style={{{{ fontSize: 15.5, color: '#5B4A00', lineHeight: 1.45 }}}}><b>答辩前待办：</b>①组员本人用 blind_test_form.html 重做 20 条盲测；②填写姓名/学号/组号；③仓库无 API Key、Cookie、原始用户名与大文件（已核对）。</Text>
+      <Text style={{{{ fontSize: 15.5, color: '#5B4A00', lineHeight: 1.45 }}}}><b>答辩前待办：</b>①组员本人用 blind_test_form.html 重做 20 条盲测；②答辩后开修订 PR 并更新学习通链接；③仓库无 API Key、Cookie、原始用户名与大文件（已核对）。</Text>
     </Box>
   </Box>
 """, 12)
