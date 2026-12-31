@@ -1,0 +1,437 @@
+{
+  "split": {
+    "n_train": 404,
+    "n_test": 196,
+    "n_groups_total": 147,
+    "n_groups_train": 102,
+    "n_groups_test": 45,
+    "worthy_rate_train": 0.3589,
+    "worthy_rate_test": 0.3571
+  },
+  "ladder": {
+    "最笨基线（多数类）": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "macro_f1": 0.3913,
+      "accuracy": 0.6429,
+      "worthy_f1": 0.0,
+      "confusion": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 70,
+        "tn": 126
+      },
+      "threshold": null
+    },
+    "关键词规则（补充）": {
+      "precision": 0.551,
+      "recall": 0.3857,
+      "macro_f1": 0.6078,
+      "accuracy": 0.6684,
+      "worthy_f1": 0.4538,
+      "confusion": {
+        "tp": 27,
+        "fp": 22,
+        "fn": 43,
+        "tn": 104
+      },
+      "threshold": null
+    },
+    "仅上下文基线": {
+      "precision": 0.4588,
+      "recall": 0.5571,
+      "macro_f1": 0.5892,
+      "accuracy": 0.6071,
+      "worthy_f1": 0.5032,
+      "confusion": {
+        "tp": 39,
+        "fp": 46,
+        "fn": 31,
+        "tn": 80
+      },
+      "threshold": 0.32
+    },
+    "上下文+文本（最终）": {
+      "precision": 0.7143,
+      "recall": 0.6429,
+      "macro_f1": 0.7553,
+      "accuracy": 0.7806,
+      "worthy_f1": 0.6767,
+      "confusion": {
+        "tp": 45,
+        "fp": 18,
+        "fn": 25,
+        "tn": 108
+      },
+      "threshold": 0.44
+    }
+  },
+  "final": {
+    "n": 196,
+    "confusion": {
+      "tp": 45,
+      "fp": 18,
+      "fn": 25,
+      "tn": 108
+    },
+    "precision": 0.7143,
+    "recall": 0.6429,
+    "macro_f1": 0.7553,
+    "accuracy": 0.7806,
+    "worthy_f1": 0.6767,
+    "insufficient_f1": 0.834,
+    "counts": {
+      "worthy_total": 70,
+      "predicted_worthy": 63,
+      "tp": 45,
+      "fp": 18,
+      "fn": 25,
+      "tn": 108,
+      "precision_num": 45,
+      "precision_den": 63,
+      "recall_num": 45,
+      "recall_den": 70
+    },
+    "per_class": {
+      "insufficient": {
+        "precision": 0.812,
+        "recall": 0.8571,
+        "f1": 0.834,
+        "support": 126
+      },
+      "worthy": {
+        "precision": 0.7143,
+        "recall": 0.6429,
+        "f1": 0.6767,
+        "support": 70
+      }
+    }
+  },
+  "default050": {
+    "n": 196,
+    "confusion": {
+      "tp": 40,
+      "fp": 16,
+      "fn": 30,
+      "tn": 110
+    },
+    "precision": 0.7143,
+    "recall": 0.5714,
+    "macro_f1": 0.731,
+    "accuracy": 0.7653,
+    "worthy_f1": 0.6349,
+    "insufficient_f1": 0.8271,
+    "counts": {
+      "worthy_total": 70,
+      "predicted_worthy": 56,
+      "tp": 40,
+      "fp": 16,
+      "fn": 30,
+      "tn": 110,
+      "precision_num": 40,
+      "precision_den": 56,
+      "recall_num": 40,
+      "recall_den": 70
+    },
+    "per_class": {
+      "insufficient": {
+        "precision": 0.7857,
+        "recall": 0.873,
+        "f1": 0.8271,
+        "support": 126
+      },
+      "worthy": {
+        "precision": 0.7143,
+        "recall": 0.5714,
+        "f1": 0.6349,
+        "support": 70
+      }
+    }
+  },
+  "cv": {
+    "cv_macro_f1": 0.7214,
+    "cv_macro_f1_std": 0.0646,
+    "cv_acc": 0.7597,
+    "cv_acc_std": 0.0528,
+    "fold_macro_f1": [
+      0.7673,
+      0.6558,
+      0.8241,
+      0.696,
+      0.664
+    ]
+  },
+  "cv_context": {
+    "cv_macro_f1": 0.6779,
+    "cv_macro_f1_std": 0.0553,
+    "cv_acc": 0.7305,
+    "cv_acc_std": 0.0394,
+    "fold_macro_f1": [
+      0.7266,
+      0.659,
+      0.7568,
+      0.6091,
+      0.6381
+    ]
+  },
+  "audit": {
+    "rows": [
+      {
+        "dimension": "平台",
+        "subgroup": "B站",
+        "n": 179,
+        "n_worthy": 54,
+        "n_insufficient": 125,
+        "tp": 29,
+        "fp": 17,
+        "fn": 25,
+        "tn": 108,
+        "fpr": 0.136,
+        "fnr": 0.463,
+        "precision": 0.6304,
+        "recall": 0.537,
+        "macro_f1": 0.7086,
+        "accuracy": 0.7654
+      },
+      {
+        "dimension": "平台",
+        "subgroup": "大众点评",
+        "n": 17,
+        "n_worthy": 16,
+        "n_insufficient": 1,
+        "tp": 16,
+        "fp": 1,
+        "fn": 0,
+        "tn": 0,
+        "fpr": 1.0,
+        "fnr": 0.0,
+        "precision": 0.9412,
+        "recall": 1.0,
+        "macro_f1": 0.4848,
+        "accuracy": 0.9412
+      },
+      {
+        "dimension": "评论长度",
+        "subgroup": "短（≤20 字）",
+        "n": 82,
+        "n_worthy": 19,
+        "n_insufficient": 63,
+        "tp": 8,
+        "fp": 5,
+        "fn": 11,
+        "tn": 58,
+        "fpr": 0.0794,
+        "fnr": 0.5789,
+        "precision": 0.6154,
+        "recall": 0.4211,
+        "macro_f1": 0.6894,
+        "accuracy": 0.8049
+      },
+      {
+        "dimension": "评论长度",
+        "subgroup": "长（>20 字）",
+        "n": 114,
+        "n_worthy": 51,
+        "n_insufficient": 63,
+        "tp": 37,
+        "fp": 13,
+        "fn": 14,
+        "tn": 50,
+        "fpr": 0.2063,
+        "fnr": 0.2745,
+        "precision": 0.74,
+        "recall": 0.7255,
+        "macro_f1": 0.76,
+        "accuracy": 0.7632
+      },
+      {
+        "dimension": "视频体量（B站）",
+        "subgroup": "低播放（<18,622）",
+        "n": 56,
+        "n_worthy": 15,
+        "n_insufficient": 41,
+        "tp": 6,
+        "fp": 6,
+        "fn": 9,
+        "tn": 35,
+        "fpr": 0.1463,
+        "fnr": 0.6,
+        "precision": 0.5,
+        "recall": 0.4,
+        "macro_f1": 0.634,
+        "accuracy": 0.7321
+      },
+      {
+        "dimension": "视频体量（B站）",
+        "subgroup": "高播放（≥18,622）",
+        "n": 123,
+        "n_worthy": 39,
+        "n_insufficient": 84,
+        "tp": 23,
+        "fp": 11,
+        "fn": 16,
+        "tn": 73,
+        "fpr": 0.131,
+        "fnr": 0.4103,
+        "precision": 0.6765,
+        "recall": 0.5897,
+        "macro_f1": 0.737,
+        "accuracy": 0.7805
+      }
+    ],
+    "play_median": 18622.0
+  },
+  "blind": {
+    "n": 20,
+    "human_A_accuracy": 0.9,
+    "assisted_B_accuracy": 0.9,
+    "model_alone_accuracy": 0.6,
+    "A_time_s": 10,
+    "B_time_s": 9,
+    "A_avg_s_per_item": 0.5,
+    "B_avg_s_per_item": 0.45,
+    "changed_decisions": 0,
+    "human_corrections": 0,
+    "blind_trust_errors": 0,
+    "rejected_wrong_model": 6,
+    "both_wrong": 2,
+    "A_errors": 2,
+    "B_errors": 2,
+    "model_errors": 8,
+    "cases": [
+      {
+        "blind_id": "B01",
+        "lead": "worthy",
+        "roundA_label": "insufficient",
+        "model_label": "insufficient",
+        "roundB_label": "insufficient",
+        "case": "人机同错"
+      },
+      {
+        "blind_id": "B02",
+        "lead": "worthy",
+        "roundA_label": "worthy",
+        "model_label": "insufficient",
+        "roundB_label": "worthy",
+        "case": "人工坚持正确原判（驳回模型）"
+      },
+      {
+        "blind_id": "B06",
+        "lead": "insufficient",
+        "roundA_label": "insufficient",
+        "model_label": "worthy",
+        "roundB_label": "insufficient",
+        "case": "人工坚持正确原判（驳回模型）"
+      },
+      {
+        "blind_id": "B12",
+        "lead": "worthy",
+        "roundA_label": "worthy",
+        "model_label": "insufficient",
+        "roundB_label": "worthy",
+        "case": "人工坚持正确原判（驳回模型）"
+      },
+      {
+        "blind_id": "B13",
+        "lead": "worthy",
+        "roundA_label": "insufficient",
+        "model_label": "insufficient",
+        "roundB_label": "insufficient",
+        "case": "人机同错"
+      },
+      {
+        "blind_id": "B14",
+        "lead": "worthy",
+        "roundA_label": "worthy",
+        "model_label": "insufficient",
+        "roundB_label": "worthy",
+        "case": "人工坚持正确原判（驳回模型）"
+      },
+      {
+        "blind_id": "B16",
+        "lead": "worthy",
+        "roundA_label": "worthy",
+        "model_label": "insufficient",
+        "roundB_label": "worthy",
+        "case": "人工坚持正确原判（驳回模型）"
+      },
+      {
+        "blind_id": "B20",
+        "lead": "worthy",
+        "roundA_label": "worthy",
+        "model_label": "insufficient",
+        "roundB_label": "worthy",
+        "case": "人工坚持正确原判（驳回模型）"
+      }
+    ]
+  },
+  "error_causes": [
+    {
+      "cause": "泛泛好评/口号感慨/知识搬运",
+      "FN": 0,
+      "FP": 10,
+      "total": 10
+    },
+    {
+      "cause": "短句/省略/上下文依赖",
+      "FN": 8,
+      "FP": 0,
+      "total": 8
+    },
+    {
+      "cause": "口语化/玩梗/情绪化表达",
+      "FN": 6,
+      "FP": 0,
+      "total": 6
+    },
+    {
+      "cause": "标注边界/软广嫌疑",
+      "FN": 2,
+      "FP": 3,
+      "total": 5
+    },
+    {
+      "cause": "非常规疗法/食疗/运动反馈",
+      "FN": 5,
+      "FP": 0,
+      "total": 5
+    },
+    {
+      "cause": "疑问句/关键词触发误报",
+      "FN": 0,
+      "FP": 5,
+      "total": 5
+    },
+    {
+      "cause": "长文/多主题/知识式表述稀释",
+      "FN": 3,
+      "FP": 0,
+      "total": 3
+    },
+    {
+      "cause": "用药安全/不良反应表述隐蔽",
+      "FN": 1,
+      "FP": 0,
+      "total": 1
+    }
+  ],
+  "workload": {
+    "per_day": 1000,
+    "scale": 5.102,
+    "flagged": 321.4,
+    "tp": 229.6,
+    "fp": 91.8,
+    "fn": 127.6,
+    "tn": 551.0,
+    "nonworthy_all": 642.9,
+    "audit_n": 32.1,
+    "review_with_audit": 353.6,
+    "waste_cut_pct": 85.7,
+    "all_hours": 8.33,
+    "model_hours": 2.95,
+    "waste_hours_saved": 4.59,
+    "hours_saved": 5.38
+  },
+  "latency_single_ms": 3.7,
+  "latency_batch196_ms": 41.2
+}

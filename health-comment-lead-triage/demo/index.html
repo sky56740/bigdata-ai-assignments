@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>评论线索分诊台 · 实时 Demo</title>
+<style>
+  :root {
+    --navy: #0E3F8C;
+    --blue: #1E4FA8;
+    --blue2: #3D7BD9;
+    --amber: #FFC107;
+    --ink: #1A2230;
+    --muted: #5B6B80;
+    --line: #D7E0EC;
+    --bg: #EEF3F9;
+    --card: #FFFFFF;
+    --red: #C0392B;
+    --green: #1E7F4F;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; width: 100%; height: 100%; overflow: hidden; }
+  body {
+    background: var(--bg); color: var(--ink);
+    font-family: "Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC", "Segoe UI", sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  .app { position: relative; width: 1280px; height: 720px; display: flex; flex-direction: column; }
+  header {
+    height: 54px; flex: 0 0 54px; background: linear-gradient(90deg, #0E3F8C 0%, #174A9C 60%, #1E4FA8 100%);
+    color: #fff; display: flex; align-items: center; padding: 0 22px; justify-content: space-between;
+  }
+  .brand { display: flex; align-items: center; gap: 11px; }
+  .logo {
+    width: 30px; height: 30px; border-radius: 8px; background: var(--amber); color: var(--navy);
+    display: flex; align-items: center; justify-content: center; font-weight: 900; font-size: 17px;
+  }
+  .brand h1 { font-size: 19px; margin: 0; letter-spacing: .5px; font-weight: 700; }
+  .brand .sep { width: 1px; height: 18px; background: rgba(255,255,255,.35); margin: 0 2px; }
+  .brand .sub { font-size: 13px; color: #CBDDFA; }
+  .head-right { display: flex; align-items: center; gap: 8px; }
+  .pill {
+    font-size: 11.5px; padding: 4px 9px; border-radius: 999px; background: rgba(255,255,255,.14);
+    color: #E7F0FF; border: 1px solid rgba(255,255,255,.20); white-space: nowrap;
+  }
+  .pill strong { color: #FFD95A; }
+  main {
+    flex: 1 1 auto; min-height: 0; padding: 12px 18px 8px; display: grid;
+    grid-template-columns: 496px 1fr; gap: 14px;
+  }
+  .card {
+    background: var(--card); border: 1px solid var(--line); border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(14,63,140,.07); padding: 12px 14px; display: flex; flex-direction: column;
+    min-height: 0; position: relative; overflow: hidden;
+  }
+  .card-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 8px; flex: 0 0 auto; }
+  .step { display: flex; align-items: center; gap: 7px; font-size: 15px; font-weight: 700; color: var(--navy); }
+  .num {
+    width: 21px; height: 21px; border-radius: 50%; background: var(--navy); color: #fff;
+    display: inline-flex; align-items: center; justify-content: center; font-size: 12px; font-weight: 700;
+  }
+  .tiny { font-size: 11px; color: var(--muted); }
+  .chip-soft {
+    font-size: 11px; color: var(--blue); background: #EDF4FF; border: 1px solid #D2E2FA;
+    border-radius: 999px; padding: 3px 8px; white-space: nowrap;
+  }
+  .chips { display: flex; gap: 8px; margin-bottom: 7px; flex: 0 0 auto; }
+  .chip {
+    flex: 1; border: 1px solid #C9D8EE; background: #F5F9FF; color: #17427F; border-radius: 8px;
+    padding: 6px 8px; font-size: 12px; font-family: inherit; cursor: pointer; text-align: left;
+    line-height: 1.3; transition: background .15s, border-color .15s, transform .1s;
+  }
+  .chip:hover { background: #E8F1FF; border-color: var(--blue); }
+  .chip:active { transform: scale(.985); }
+  .chip b { font-size: 12px; }
+  textarea {
+    width: 100%; height: 116px; resize: none; border: 2px solid #D5E0EF; border-radius: 10px;
+    padding: 9px 11px; font-family: inherit; font-size: 16.5px; line-height: 1.58; color: var(--ink);
+    outline: none; background: #FCFDFF; transition: border-color .15s, box-shadow .15s; flex: 0 0 auto;
+  }
+  textarea:focus { border-color: var(--blue2); box-shadow: 0 0 0 3px rgba(61,123,217,.12); background: #fff; }
+  .meta { display: grid; grid-template-columns: 92px 1fr 82px 82px; gap: 8px; margin-top: 9px; flex: 0 0 auto; }
+  .field label { display: block; font-size: 11.5px; color: var(--muted); margin-bottom: 2px; }
+  .field select {
+    width: 100%; height: 33px; border: 1px solid #CDD9E9; border-radius: 7px; background: #fff;
+    font-family: inherit; font-size: 13px; color: var(--ink); padding: 0 5px; outline: none;
+  }
+  .field select:focus { border-color: var(--blue2); }
+  .run-row { display: flex; align-items: center; gap: 10px; margin-top: 11px; flex: 0 0 auto; }
+  .run-btn {
+    flex: 1; height: 47px; border: 0; border-radius: 10px; background: linear-gradient(90deg, #1E4FA8, #2F66C7);
+    color: #fff; font-family: inherit; font-size: 17.5px; font-weight: 700; letter-spacing: .5px; cursor: pointer;
+    box-shadow: 0 3px 9px rgba(30,79,168,.28); transition: filter .15s, transform .08s;
+  }
+  .run-btn:hover { filter: brightness(1.06); }
+  .run-btn:active { transform: translateY(1px); }
+  .run-btn:disabled { filter: grayscale(.4); cursor: wait; }
+  .note { font-size: 11.5px; color: var(--muted); line-height: 1.5; margin-top: 9px; flex: 0 0 auto; }
+  .note b { color: #17427F; }
+
+  /* right panel */
+  #result-card { padding-bottom: 10px; }
+  .status { font-size: 11px; padding: 3px 8px; border-radius: 999px; background: #F1F5FA; color: #64748B; border: 1px solid #DCE6F2; }
+  .status.live { background: #EAF7EF; color: #1E7F4F; border-color: #BFE5CD; }
+  .empty {
+    flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center;
+    color: #7B8CA3; gap: 10px; text-align: center;
+  }
+  .empty .big { font-size: 17px; color: #40536B; font-weight: 600; }
+  .empty .steps { display: flex; gap: 8px; margin-top: 2px; }
+  .empty .steps span { font-size: 11.5px; background: #F3F7FC; border: 1px solid #DCE6F2; border-radius: 999px; padding: 4px 10px; }
+  .result { display: none; flex-direction: column; min-height: 0; flex: 1; }
+  .result.show { display: flex; animation: rise .28s ease-out; }
+  @keyframes rise { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+  .verdict-row { display: flex; align-items: flex-end; justify-content: space-between; flex: 0 0 auto; }
+  .verdict-left .k { font-size: 11px; color: var(--muted); letter-spacing: .3px; }
+  .verdict-left .v { font-size: 31px; font-weight: 800; line-height: 1.15; margin-top: 1px; letter-spacing: .5px; }
+  .verdict-left .v small { font-size: 12.5px; font-weight: 600; color: var(--muted); margin-left: 6px; letter-spacing: 0; }
+  .verdict-left .v.worthy { color: var(--blue); }
+  .verdict-left .v.insufficient { color: #475569; }
+  .prob { text-align: right; line-height: 1; }
+  .prob .p { font-size: 40px; font-weight: 800; letter-spacing: -1px; }
+  .prob .p.worthy { color: var(--blue); }
+  .prob .p.insufficient { color: #475569; }
+  .prob .l { font-size: 10.5px; color: var(--muted); margin-top: 3px; }
+  .prob .lat { font-size: 10px; color: #8494A8; margin-top: 2px; }
+  .bar-wrap { position: relative; margin-top: 7px; flex: 0 0 auto; }
+  .bar { height: 13px; border-radius: 999px; background: #E7EEF7; overflow: hidden; }
+  .bar-fill { height: 100%; width: 0; border-radius: 999px; transition: width .55s cubic-bezier(.2,.7,.2,1); }
+  .bar-fill.worthy { background: linear-gradient(90deg, #3D7BD9, #1E4FA8); }
+  .bar-fill.insufficient { background: linear-gradient(90deg, #94A3B8, #64748B); }
+  .bar-marker {
+    position: absolute; top: -3px; bottom: -3px; left: 44%; width: 2px; background: var(--amber);
+  }
+  .bar-marker::after {
+    content: "阈值 0.44"; position: absolute; top: -14px; left: 50%; transform: translateX(-50%);
+    font-size: 9.5px; color: #8A6D00; white-space: nowrap; font-weight: 700;
+  }
+  .bar-scale { display: flex; justify-content: space-between; font-size: 9.5px; color: #9AA9BB; margin-top: 2px; }
+  .section-title { display: flex; align-items: baseline; justify-content: space-between; margin: 9px 0 5px; flex: 0 0 auto; }
+  .section-title .t { font-size: 13.5px; font-weight: 700; color: var(--navy); }
+  .section-title .s { font-size: 10px; color: #8494A8; }
+  .reasons { display: grid; grid-template-columns: 1fr 1fr; gap: 5px 18px; flex: 0 0 auto; }
+  .reason { display: flex; align-items: center; gap: 6px; height: 25px; }
+  .sign { width: 15px; height: 15px; border-radius: 4px; font-size: 11px; font-weight: 800; display: inline-flex; align-items: center; justify-content: center; flex: 0 0 auto; }
+  .sign.pos { background: #E7F0FF; color: #1E4FA8; }
+  .sign.neg { background: #FBEAE8; color: #B03A2E; }
+  .rlabel { font-size: 13px; color: #26364B; width: 148px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; flex: 0 0 auto; }
+  .rbar { flex: 1; height: 6px; background: #EEF3F9; border-radius: 99px; overflow: hidden; }
+  .rbar i { display: block; height: 100%; border-radius: 99px; }
+  .rbar i.pos { background: #6D9DE8; }
+  .rbar i.neg { background: #E08A7F; }
+  .rweight { font-size: 11px; color: #6B7C91; width: 36px; text-align: right; flex: 0 0 auto; font-variant-numeric: tabular-nums; }
+  .risk {
+    margin-top: 8px; border-radius: 10px; padding: 9px 11px 8px; border-left: 5px solid #94A3B8;
+    background: #F6F8FB; flex: 0 0 auto; transition: background .2s;
+  }
+  .risk.high { background: #FFF3F1; border-left-color: var(--red); }
+  .risk.medium { background: #FFF9E8; border-left-color: #E0A800; }
+  .risk.low { background: #EEF8F1; border-left-color: var(--green); }
+  .risk-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 4px; }
+  .risk-head .t { font-size: 13px; font-weight: 800; color: #1F2D3D; }
+  .risk-chip { font-size: 10.5px; font-weight: 800; padding: 2px 8px; border-radius: 999px; }
+  .risk-chip.high { background: var(--red); color: #fff; }
+  .risk-chip.medium { background: #E0A800; color: #3D2E00; }
+  .risk-chip.low { background: var(--green); color: #fff; }
+  .risk ul { margin: 0; padding-left: 15px; }
+  .risk li { font-size: 13px; line-height: 1.55; color: #2A3A4D; margin: 0; }
+  .risk li::marker { color: #8A9BB0; }
+
+
+  .legend { margin-top: 10px; background: #F6F9FE; border: 1px solid #DCE8F7; border-radius: 10px; padding: 9px 11px; flex: 0 0 auto; }
+  .legend .lg-title { font-size: 11.5px; font-weight: 800; color: var(--navy); margin-bottom: 4px; letter-spacing: .3px; }
+  .legend .lg-row { display: flex; align-items: flex-start; gap: 7px; font-size: 11.5px; color: #33465C; line-height: 1.5; margin-top: 3px; }
+  .legend .dot { width: 8px; height: 8px; border-radius: 50%; margin-top: 5px; flex: 0 0 auto; }
+  .legend .dot.b { background: var(--blue); }
+  .legend .dot.g { background: #94A3B8; }
+  .legend .dot.a { background: #E0A800; }
+
+  .decision { margin-top: 10px; border: 1px dashed #B9CEEA; background: #F7FAFF; border-radius: 10px; padding: 9px 12px; flex: 0 0 auto; }
+  .decision .d-title { font-size: 11.5px; font-weight: 800; color: var(--navy); letter-spacing: .3px; margin-bottom: 5px; }
+  .decision .d-steps { display: flex; align-items: center; gap: 8px; font-size: 12.5px; color: #26364B; flex-wrap: nowrap; }
+  .decision .d-steps span { background: #fff; border: 1px solid #D3E1F4; border-radius: 7px; padding: 4px 9px; white-space: nowrap; }
+  .decision .d-steps b { color: #8AA2C0; font-weight: 700; }
+  .caption {
+    flex: 0 0 40px; height: 40px; margin: 0 18px; border-radius: 8px; background: #102A4C; color: #EAF2FF;
+    display: flex; align-items: center; padding: 0 14px; gap: 10px; font-size: 14px; overflow: hidden;
+  }
+  .caption .tag { font-size: 10.5px; font-weight: 800; color: #102A4C; background: var(--amber); border-radius: 4px; padding: 2px 6px; flex: 0 0 auto; letter-spacing: .5px; }
+  .caption .txt { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  footer {
+    flex: 0 0 22px; height: 22px; display: flex; align-items: center; justify-content: center;
+    font-size: 10.5px; color: #6A7B91; letter-spacing: .1px;
+  }
+  footer b { color: #24466F; }
+
+  #cursor {
+    position: fixed; left: 0; top: 0; width: 18px; height: 18px; margin-left: -4px; margin-top: -3px;
+    pointer-events: none; z-index: 9999; transition: transform .08s linear; display: none;
+  }
+  #cursor svg { display: block; filter: drop-shadow(0 1px 2px rgba(0,0,0,.35)); }
+  .ripple {
+    position: fixed; width: 28px; height: 28px; border-radius: 50%; border: 2px solid rgba(30,79,168,.75);
+    pointer-events: none; z-index: 9998; transform: translate(-50%, -50%) scale(.3); opacity: .9;
+    animation: ripple .45s ease-out forwards; display: none;
+  }
+  @keyframes ripple { to { transform: translate(-50%, -50%) scale(2.4); opacity: 0; } }
+
+  #endcard {
+    position: absolute; inset: 0; background: rgba(8, 27, 61, .82); z-index: 500; display: none;
+    align-items: center; justify-content: center; backdrop-filter: blur(2px);
+  }
+  #endcard.show { display: flex; animation: fadein .35s ease-out; }
+  @keyframes fadein { from { opacity: 0; } to { opacity: 1; } }
+  .end-box { width: 880px; background: #fff; border-radius: 18px; padding: 30px 40px 26px; box-shadow: 0 20px 60px rgba(0,0,0,.35); position: relative; overflow: hidden; }
+  .end-box::before { content: ""; position: absolute; top: 0; left: 0; right: 0; height: 8px; background: linear-gradient(90deg, #1E4FA8, #FFC107); }
+  .end-kicker { font-size: 13px; color: #1E4FA8; letter-spacing: 2px; font-weight: 800; }
+  .end-box h2 { font-size: 38px; margin: 8px 0 6px; color: #0E3F8C; letter-spacing: 1px; }
+  .end-box .line { width: 84px; height: 5px; background: var(--amber); margin: 6px 0 16px; }
+  .end-grid { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 12px; }
+  .end-item { background: #F2F7FE; border: 1px solid #D3E2F7; border-radius: 12px; padding: 12px 14px; }
+  .end-item b { display: block; font-size: 16px; color: #0E3F8C; margin-bottom: 5px; }
+  .end-item span { font-size: 13px; color: #33465C; line-height: 1.5; display: block; }
+  .end-foot { margin-top: 16px; display: flex; justify-content: space-between; align-items: center; font-size: 12.5px; color: #5B6B80; }
+  .end-foot .badge { background: #0E3F8C; color: #fff; border-radius: 8px; padding: 6px 12px; font-weight: 700; font-size: 13px; }
+</style>
+</head>
+<body>
+<div class="app" id="app">
+  <header>
+    <div class="brand">
+      <div class="logo">筛</div>
+      <h1>评论线索分诊台</h1>
+      <div class="sep"></div>
+      <div class="sub">健康养生内容运营 · 实机 Demo</div>
+    </div>
+    <div class="head-right">
+      <div class="pill">本地 CPU 实时推理 · 单条约 4ms</div>
+      <div class="pill">锁定测试 Macro-F1 <strong>0.755</strong></div>
+    </div>
+  </header>
+
+  <main>
+    <section class="card" id="input-card">
+      <div class="card-head">
+        <div class="step"><span class="num">1</span>输入一条新评论</div>
+        <div class="chip-soft">实时推理 · 非预先写死的结果</div>
+      </div>
+      <div class="chips">
+        <button class="chip" id="chip1"><b>新评论</b> · 敲胆经后睡眠改善但口苦</button>
+        <button class="chip" id="chip2"><b>边界样例</b> · “贴多久比较好？”</button>
+      </div>
+      <textarea id="text" spellcheck="false" placeholder="在这里输入一条评论，或点击上方样例…"></textarea>
+      <div class="meta">
+        <div class="field"><label>平台</label>
+          <select id="platform"><option>B站</option><option>大众点评</option></select></div>
+        <div class="field"><label>所属话题</label>
+          <select id="topic">
+            <option>湿气重 怎么调理</option><option>失眠 中医</option><option>腰疼 中医</option>
+            <option>脾胃虚弱 调理</option><option>针灸 体验</option><option>气血不足 调理</option><option>中医养生</option>
+          </select></div>
+        <div class="field"><label>发布时段</label>
+          <select id="hour"></select></div>
+        <div class="field"><label>星期</label>
+          <select id="weekday">
+            <option value="0">周一</option><option value="1">周二</option><option value="2">周三</option>
+            <option value="3">周四</option><option value="4">周五</option><option value="5">周六</option><option value="6">周日</option>
+          </select></div>
+      </div>
+      <div class="run-row">
+        <button class="run-btn" id="run">开始初筛 →</button>
+      </div>
+      <div class="note">入模只用到<b>评论原文</b>与发布时已知的上下文（平台/话题/时段/字数）；<b>不读取点赞、播放、回复数</b>等发布后结果。模型只排序，不替代编辑判断。</div>
+      <div class="legend">
+        <div class="lg-title">本页判定口径</div>
+        <div class="lg-row"><span class="dot b"></span><span>P ≥ 0.44：进入「人工复核队列」，由编辑拍板是否跟进</span></div>
+        <div class="lg-row"><span class="dot g"></span><span>P &lt; 0.44：进常规池，另按 5% 随机抽检，防止漏报</span></div>
+        <div class="lg-row"><span class="dot a"></span><span>短评论（≤20 字）/ 灰区 / 引流软广 / 用药安全：强制转人工</span></div>
+      </div>
+    </section>
+
+    <section class="card" id="result-card">
+      <div class="card-head">
+        <div class="step"><span class="num">2</span>初筛结果与人工复核提示</div>
+        <div class="status" id="status">等待输入</div>
+      </div>
+
+      <div class="empty" id="empty">
+        <div class="big">输入评论并点击「开始初筛」，结果会实时出现在这里</div>
+        <div class="steps"><span>① 模型打分</span><span>② 判断依据</span><span>③ 人工复核风险提示</span></div>
+      </div>
+
+      <div class="result" id="result">
+        <div class="verdict-row">
+          <div class="verdict-left">
+            <div class="k">模型初筛结论（阈值 0.44）</div>
+            <div class="v" id="verdict">—<small id="verdict-en"></small></div>
+          </div>
+          <div class="prob">
+            <div class="p" id="prob">0.000</div>
+            <div class="l">worthy 概率（值得跟进）</div>
+            <div class="lat" id="lat"></div>
+          </div>
+        </div>
+        <div class="bar-wrap">
+          <div class="bar"><div class="bar-fill" id="bar-fill"></div></div>
+          <div class="bar-marker" style="left:44%"></div>
+          <div class="bar-scale"><span>0</span><span>0.5</span><span>1.0</span></div>
+        </div>
+
+        <div class="section-title">
+          <span class="t">判断依据</span>
+          <span class="s">线性模型：特征值 × 权重，列出主要项（不等同因果）</span>
+        </div>
+        <div class="reasons" id="reasons"></div>
+
+        <div class="risk" id="risk">
+          <div class="risk-head">
+            <span class="t">人工复核风险提示</span>
+            <span class="risk-chip" id="risk-chip">—</span>
+          </div>
+          <ul id="risk-list"></ul>
+        </div>
+        <div class="decision">
+          <div class="d-title">人工拍板节点（模型不替代）</div>
+          <div class="d-steps"><span>编辑复核</span><b>→</b><span>决定：跟进 / 转客服 / 忽略</span><b>→</b><span>记录理由，可申诉回流</span></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="caption">
+    <span class="tag">演示旁白</span>
+    <span class="txt" id="caption-text">输入一条模型没见过的评论，点击「开始初筛」，看它实时输出结论、依据与人工复核提示。</span>
+  </div>
+  <footer>
+    口径：训练 404 条 / 锁定测试 196 条（45 组） · 阈值 0.44（按 2·FN + 1·FP 在训练 OOF 选定） · <b>仅作人工前置排序，不自动回复、不自动转客服</b>
+  </footer>
+
+  <div id="cursor">
+    <svg width="18" height="18" viewBox="0 0 18 18"><path d="M2 1.5 L2 14.5 L5.8 11.2 L8.4 16.6 L10.8 15.4 L8.2 10.2 L13.2 10.0 Z" fill="#fff" stroke="#0E3F8C" stroke-width="1.4" stroke-linejoin="round"/></svg>
+  </div>
+  <div class="ripple" id="ripple"></div>
+
+  <div id="endcard">
+    <div class="end-box">
+      <div class="end-kicker">实机结论 · 上线边界</div>
+      <h2>机器初筛排序，编辑拍板</h2>
+      <div class="line"></div>
+      <div class="end-grid">
+        <div class="end-item"><b>只做前置排序</b><span>锁定测试 P 71.4% / R 64.3% / Macro-F1 0.755；不自动回复、不自动转客服。</span></div>
+        <div class="end-item"><b>风险强制转人工</b><span>短评论 ≤20 字、低置信灰区、引流软广、用药安全，一律人工复核。</span></div>
+        <div class="end-item"><b>仅限小范围试用</b><span>先选 B 站长评论场景小流量试点；5% 抽检 + 3 个月复标，出问题立即回退人工。</span></div>
+      </div>
+      <div class="end-foot">
+        <span>健康养生评论线索分诊 · 作品集演示短片</span>
+        <span class="badge">不替代人工判断</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+const $ = (id) => document.getElementById(id);
+for (let h = 0; h < 24; h++) {
+  const o = document.createElement("option");
+  o.value = String(h); o.textContent = String(h).padStart(2, "0") + ":00";
+  if (h === 10) o.selected = true;
+  $("hour").appendChild(o);
+}
+$("weekday").value = "3";
+
+const SAMPLES = {
+  chip1: {
+    text: "我按视频里的方法每天敲胆经，两周后睡眠好多了，但早上口苦，还要继续吗？",
+    platform: "B站", topic: "湿气重 怎么调理", hour: "10", weekday: "2"
+  },
+  chip2: {
+    text: "贴多久比较好？", platform: "B站", topic: "湿气重 怎么调理", hour: "12", weekday: "5"
+  }
+};
+function loadSample(key) {
+  const s = SAMPLES[key];
+  $("text").value = s.text;
+  $("platform").value = s.platform;
+  $("topic").value = s.topic;
+  $("hour").value = s.hour;
+  $("weekday").value = s.weekday;
+  $("text").focus();
+}
+$("chip1").addEventListener("click", () => loadSample("chip1"));
+$("chip2").addEventListener("click", () => loadSample("chip2"));
+
+function renderReasons(pos, neg) {
+  const items = [
+    ...pos.map(x => ({...x, sign: "+"})),
+    ...neg.map(x => ({...x, sign: "−"}))
+  ];
+  const maxW = Math.max(0.1, ...items.map(x => Math.abs(x.weight)));
+  $("reasons").innerHTML = items.map(x => {
+    const pct = Math.min(100, Math.round(Math.abs(x.weight) / maxW * 100));
+    return `<div class="reason">
+      <span class="sign ${x.sign === "+" ? "pos" : "neg"}">${x.sign}</span>
+      <span class="rlabel" title="${x.label}">${x.label}</span>
+      <span class="rbar"><i class="${x.sign === "+" ? "pos" : "neg"}" style="width:${pct}%"></i></span>
+      <span class="rweight">${x.sign}${Math.abs(x.weight).toFixed(2)}</span>
+    </div>`;
+  }).join("");
+}
+
+async function runPredict() {
+  const text = $("text").value.trim();
+  if (!text) { $("text").focus(); return; }
+  const btn = $("run");
+  btn.disabled = true;
+  $("status").textContent = "推理中…";
+  $("status").classList.remove("live");
+  try {
+    const resp = await fetch("/api/predict", {
+      method: "POST", headers: {"Content-Type": "application/json"},
+      body: JSON.stringify({
+        text,
+        platform: $("platform").value,
+        topic: $("topic").value,
+        hour: Number($("hour").value),
+        weekday: Number($("weekday").value)
+      })
+    });
+    const d = await resp.json();
+    if (!resp.ok) throw new Error(d.error || "请求失败");
+    $("empty").style.display = "none";
+    $("result").classList.add("show");
+    $("status").textContent = "实时推理完成";
+    $("status").classList.add("live");
+    const worthy = d.label === "worthy";
+    $("verdict").className = "v " + d.label;
+    $("verdict").childNodes[0].nodeValue = d.label_cn;
+    $("verdict-en").textContent = d.label_en + " · 阈值 " + d.threshold.toFixed(2);
+    $("prob").className = "p " + d.label;
+    $("prob").textContent = d.prob.toFixed(3);
+    $("lat").textContent = "本次推理 " + d.latency_ms.toFixed(1) + " ms · 字数 " + d.text_len;
+    const fill = $("bar-fill");
+    fill.className = "bar-fill " + d.label;
+    fill.style.width = Math.max(2, Math.min(100, d.prob * 100)) + "%";
+    renderReasons(d.reasons_pos, d.reasons_neg);
+    const risk = $("risk");
+    risk.className = "risk " + (d.risk_level === "高" ? "high" : d.risk_level === "中" ? "medium" : "low");
+    $("risk-chip").className = "risk-chip " + (d.risk_level === "高" ? "high" : d.risk_level === "中" ? "medium" : "low");
+    $("risk-chip").textContent = "风险等级：" + d.risk_level;
+    $("risk-list").innerHTML = d.risk_flags.map(x => `<li>${x}</li>`).join("");
+  } catch (e) {
+    $("status").textContent = "出错：" + e.message;
+  } finally {
+    btn.disabled = false;
+  }
+}
+$("run").addEventListener("click", runPredict);
+$("text").addEventListener("keydown", (e) => {
+  if (e.key === "Enter" && (e.ctrlKey || e.metaKey)) runPredict();
+});
+
+function setCaption(t) { $("caption-text").textContent = t; }
+function showEndcard() { $("endcard").classList.add("show"); }
+function hideEndcard() { $("endcard").classList.remove("show"); }
+
+// fake cursor for clean screen recording
+const cur = $("cursor");
+let cx = 640, cy = 360;
+function moveCursor(x, y) {
+  cx = x; cy = y; cur.style.display = "block";
+  cur.style.transform = `translate(${x}px, ${y}px)`;
+}
+document.addEventListener("mousemove", (e) => moveCursor(e.clientX, e.clientY), true);
+document.addEventListener("mousedown", (e) => {
+  const r = $("ripple");
+  r.style.display = "block"; r.style.left = e.clientX + "px"; r.style.top = e.clientY + "px";
+  r.style.animation = "none"; void r.offsetWidth; r.style.animation = "";
+  setTimeout(() => { r.style.display = "none"; }, 480);
+}, true);
+</script>
+</body>
+</html>
